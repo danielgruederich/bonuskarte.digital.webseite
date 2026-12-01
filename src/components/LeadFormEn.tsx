@@ -344,7 +344,7 @@ export default function LeadFormEn({ whatsappUrl }: Props) {
       </button>
 
       <p className="text-xs tracking-widest uppercase text-center text-ink">
-        No risk · No credit card · 90 days free
+        No risk · No credit card · Start free
       </p>
     </form>
   )

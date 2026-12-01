@@ -100,7 +100,7 @@ export const BLOG_UI: Record<'fr' | 'en', {
     relatedAll: 'All →',
     ctaEyebrow: 'For your business',
     ctaTitle: 'Ready for your own digital loyalty card?',
-    ctaText: '90 days free. No credit card. Runs on every smartphone.',
+    ctaText: 'Start free. No credit card. Runs on every smartphone.',
     ctaButton: 'Start for free',
     authorHeading: 'About the author',
     authorRole: 'Founder bonuskarte.digital',
