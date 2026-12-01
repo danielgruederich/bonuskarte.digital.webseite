@@ -4,11 +4,24 @@ import Navbar from '../components/Navbar.astro'
 import Footer from '../components/Footer.astro'
 import Icon from '../components/icons/TrustIcons.astro'
 import LeadFormInline from '../components/LeadFormInline.astro'
+import { TIERS, CORPORATE, LIFETIME, lifetimeActive } from '../data/pricing'
+
+const showLifetime = lifetimeActive()
+
+const receiptItems = TIERS.map(t => ({
+  id: t.id,
+  name: t.name,
+  scope: t.id === 'free'
+    ? `${t.locations} · ${t.templates} · bis 50 Kundenkarten`
+    : `${t.locations} · ${t.templates}`,
+  price: t.priceLabel,
+  period: t.period,
+}))
 
 const faq = [
   {
-    q: 'Was passiert nach den 90 Tagen?',
-    a: 'Du entscheidest, ob du weitermachst. Kein automatischer Übergang, kein versteckter Vertrag. Wir melden uns vorher bei dir.',
+    q: 'Was kostet der Einstieg?',
+    a: 'Du startest kostenlos mit bis zu 50 Kundenkarten. Ab 10 €/Monat bekommst du unbegrenzt Kundenkarten für einen Standort, ab 29 €/Monat bis zu 3 Standorte, ab 49 €/Monat bis zu 10 Standorte. Monatlich kündbar, keine Einrichtungsgebühr.',
   },
   {
     q: 'Was zählt als "Standort"?',
@@ -27,6 +40,10 @@ const faq = [
     a: 'Ja. Monatlich kündbar, keine Mindestlaufzeit, keine Einrichtungsgebühr. Null Risiko.',
   },
   {
+    q: 'Was ist das Lifetime-Angebot?',
+    a: `Bis ${LIFETIME.deadlineLabel} kannst du einmalig zahlen und dauerhaft nutzen: Einstieg ${LIFETIME.tiers[0].priceLabel}, Standard ${LIFETIME.tiers[1].priceLabel}, Premium ${LIFETIME.tiers[2].priceLabel}. ${LIFETIME.definition}`,
+  },
+  {
     q: 'Was ist Push Automation?',
     a: 'Automatische Push-Nachrichten an deine Stammkunden – z. B. wenn jemand länger nicht da war, oder du ein neues Angebot hast.',
   },
@@ -42,8 +59,8 @@ const faq = [
 ---
 
 <BaseLayout
-  title="Preise – digitale Stempelkarte ab 29 €/Monat | bonuskarte.digital"
-  description="Einfache, transparente Preise. Bis zu 3 Standorte für 29 €/Monat – unter 1 € pro Tag. 4–10 Standorte Flatrate für 100 €/Monat. 90 Tage kostenlos testen – keine Kreditkarte."
+  title="Preise – digitale Stempelkarte kostenlos starten | bonuskarte.digital"
+  description="Kostenlos starten mit bis zu 50 Kundenkarten. Danach 10 €/Monat für 1 Standort, 29 €/Monat bis 3 Standorte, 49 €/Monat bis 10 Standorte. Bis 31.12.2026 auch als Lifetime."
   stickyCtaHref="#lead-form"
   alternates={[
     { hreflang: 'de', href: 'https://bonuskarte.digital/preise/' },
@@ -65,193 +82,122 @@ const faq = [
     }))
   })} />
 
-  <Navbar ctaHref="#preise" ctaLabel="Jetzt testen" />
+  <Navbar ctaHref="#preise" ctaLabel="Kostenlos starten" />
 
   <!-- ── HERO ─────────────────────────────────────────────────── -->
-  <section class="relative bg-paper overflow-hidden pt-32 pb-16 px-5 sm:px-8">
+  <section class="relative bg-paper overflow-hidden pt-32 pb-10 px-5 sm:px-8">
     <div class="absolute inset-0 bg-grid-ink"></div>
     <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-amber rounded-full blur-[200px] opacity-5 pointer-events-none"></div>
 
-    <div class="relative max-w-3xl mx-auto text-center">
-      <div class="inline-flex items-center gap-3 border border-amber/50 px-4 py-2 mb-8">
-        <span class="w-1 h-1 bg-amber animate-pulse-slow"></span>
-        <span class="text-amber text-xs font-normal tracking-[0.3em] uppercase">
-          Transparent · Fair · Risikofrei
-        </span>
-      </div>
-
-      <h1 class="text-5xl sm:text-6xl leading-[1.1] tracking-tight mb-6">
-        <span class="font-normal text-ink block mb-3">Einfache</span>
-        <span class="font-bold text-amber block">Preise.</span>
+    <div class="relative max-w-2xl mx-auto text-center">
+      <h1 class="text-5xl sm:text-6xl leading-[1.05] tracking-tight mb-5 text-ink font-bold">
+        Was es kostet.
       </h1>
-      <p class="text-ink text-base font-normal leading-relaxed max-w-lg mx-auto mb-10">
-        Starte 90 Tage kostenlos. Danach ab 29 €/Monat – unter 1 € pro Tag,
-        monatlich kündbar, keine Einrichtungsgebühr. Kommt nur ein Gast pro Monat
-        wegen der Karte einmal mehr, hat es sich schon bezahlt.
+      <p class="text-ink text-base leading-relaxed max-w-md mx-auto">
+        Kostenlos starten. Ab 10 € im Monat wächst der Plan mit deinem Betrieb.
+        Keine Einrichtungsgebühr, monatlich kündbar.
       </p>
-
-      <div class="flex flex-wrap justify-center gap-6">
-        {['✅ 90 Tage kostenlos', '🔒 DSGVO-konform', '⚡ Live in 24h', '📱 Apple & Google Wallet'].map(t => (
-          <span class="text-xs tracking-widest uppercase text-ink">{t}</span>
-        ))}
-      </div>
     </div>
   </section>
 
-  <!-- ── PRICING ─────────────────────────────────────────────── -->
-  <section id="preise" class="py-12 sm:py-16 px-5 sm:px-8 bg-paper">
-    <div class="max-w-4xl mx-auto">
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 items-start">
-
-        <!-- SOLO -->
-        <div class="relative border border-ink/10 hover:border-ink/30 transition-colors p-8 flex flex-col h-full">
-          <p class="text-xs tracking-[0.3em] uppercase text-ink mb-5">Solo</p>
-          <div class="flex items-baseline gap-1.5 mb-1">
-            <span class="text-5xl font-black text-ink">29€</span>
-            <span class="text-sm text-ink font-normal">/ Monat</span>
-          </div>
-          <p class="text-xs text-amber font-medium mb-1">Unter 1 € pro Tag</p>
-          <p class="text-xs text-ink mb-8">1–3 Standorte inklusive · inkl. MwSt.</p>
-
-          <div class="space-y-3.5 flex-1 mb-8">
-            {[
-              'Bis zu 3 Standorte inklusive',
-              'Unbegrenzt viele Kundenkarten',
-              'Push-Nachrichten an Stammkunden',
-              'Live-Statistiken (Karten, Stempel)',
-              'Scanner-App & Mitarbeiter-Zugänge',
-              'Empfehlungsprogramm auf der Karte',
-              'Geo-Push: Nachricht bei Standort-Nähe',
-              'Google-Bewertungen automatisch anfragen',
-              'Eigenes Branding (Logo, Farbe)',
-              'Apple Wallet & Google Wallet',
-              'Setup in unter 24h',
-            ].map(f => (
-              <div class="flex items-start gap-3">
-                <Icon name="diamond" class="w-3.5 h-3.5 text-amber mt-0.5 flex-shrink-0" />
-                <span class="text-sm text-ink font-normal">{f}</span>
-              </div>
-            ))}
-          </div>
-
-          <a href="#lead-form"
-            class="w-full inline-flex items-center justify-center border border-ink/30 hover:border-amber/40 text-ink hover:text-ink px-6 py-4 text-xs font-medium tracking-[0.15em] uppercase transition-all">
-            Kostenlos testen
-          </a>
+  <!-- ── DER KASSENBON ────────────────────────────────────────── -->
+  <section id="preise" class="relative bg-paper px-5 sm:px-8 pt-8 pb-16">
+    <div class="max-w-2xl mx-auto">
+      <div class="receipt">
+        <div class="receipt-head">
+          <span class="receipt-brand">bonuskarte.digital</span>
+          <span class="receipt-doc">Preisliste</span>
         </div>
 
-        <!-- KETTE - highlighted -->
-        <div class="relative border-2 border-amber/60 bg-gradient-to-b from-amber/[0.04] to-transparent shadow-[0_0_80px_rgba(139,115,0,0.1)] p-10 flex flex-col md:scale-105 md:origin-top z-10">
-          <!-- Top gold line -->
-          <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-amber to-transparent"></div>
-
-          <!-- Badge -->
-          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2">
-            <span class="bg-amber text-black text-[9px] font-bold tracking-[0.2em] uppercase px-4 py-1.5 whitespace-nowrap">
-              Meistgewählt
-            </span>
+        {receiptItems.map(item => (
+          <div class="item">
+            <div class="line">
+              <h3 class="name">{item.name}</h3>
+              <span class="leader" aria-hidden="true"></span>
+              <span class="price">
+                {item.price}{item.period && <span class="per">{item.period}</span>}
+              </span>
+            </div>
+            <p class="scope">{item.scope}</p>
           </div>
+        ))}
 
-          <p class="text-xs tracking-[0.3em] uppercase text-amber mb-5">Kette</p>
-          <div class="flex items-baseline gap-1.5 mb-1">
-            <span class="text-5xl font-black text-ink">100€</span>
-            <span class="text-sm text-ink font-normal">/ Monat</span>
+        <div class="rule"></div>
+
+        <div class="item">
+          <div class="line">
+            <h3 class="name">{CORPORATE.name}</h3>
+            <span class="leader" aria-hidden="true"></span>
+            <span class="price">{CORPORATE.priceLabel}</span>
           </div>
-          <p class="text-xs text-ink mb-8">Bis zu 10 Standorte · Flatrate · inkl. MwSt.</p>
-
-          <div class="space-y-3.5 flex-1 mb-8">
-            {[
-              'Alles aus Solo',
-              'Bis zu 10 Standorte',
-              'Automatische Nachrichten (z. B. Geburtstag, längere Abwesenheit der Kunden)',
-            ].map(f => (
-              <div class="flex items-start gap-3">
-                <Icon name="diamond" class="w-3.5 h-3.5 text-amber mt-0.5 flex-shrink-0" />
-                <span class="text-sm text-ink font-normal">{f}</span>
-              </div>
-            ))}
-          </div>
-
-          <a href="#lead-form"
-            class="w-full inline-flex items-center justify-center bg-amber hover:bg-amber-hover text-black px-6 py-4 text-xs font-bold tracking-[0.15em] uppercase transition-all">
-            Jetzt starten
-          </a>
+          <p class="scope">{CORPORATE.locations}</p>
         </div>
 
-        <!-- FRANCHISE -->
-        <div class="relative border border-ink/10 hover:border-ink/30 transition-colors p-8 flex flex-col h-full">
-          <p class="text-xs tracking-[0.3em] uppercase text-ink mb-5">Franchise</p>
-          <div class="flex items-baseline gap-1.5 mb-1">
-            <span class="text-5xl font-black text-ink">250€</span>
-            <span class="text-sm text-ink font-normal">/ Monat</span>
-          </div>
-          <p class="text-xs text-ink mb-8">Franchise-Systeme · inkl. MwSt.</p>
+        <div class="rule"></div>
 
-          <div class="space-y-3.5 flex-1 mb-8">
-            {[
-              'Alles aus Kette',
-              'Ab 11 Standorte',
-              'Eigene Domain',
-              'Automatisierung',
-              'KI Zugang (MCP)',
-              'Anbindung externer Systeme',
-            ].map(f => (
-              <div class="flex items-start gap-3">
-                <Icon name="diamond" class="w-3.5 h-3.5 text-amber mt-0.5 flex-shrink-0" />
-                <span class="text-sm text-ink font-normal">{f}</span>
+        <!-- Startangebot — bewusst unten, nach den Preisen -->
+        {showLifetime && (
+          <div class="lifetime">
+            <div class="stamp">
+              Startangebot<br />bis {LIFETIME.deadlineLabel}
+            </div>
+            <p class="lifetime-intro">{LIFETIME.intro}</p>
+
+            {LIFETIME.tiers.map(t => (
+              <div class="line lifetime-line">
+                <span class="lname">{t.name}</span>
+                <span class="leader" aria-hidden="true"></span>
+                <span class="price">{t.priceLabel}</span>
               </div>
             ))}
+
+            <p class="lifetime-def">{LIFETIME.definition}</p>
           </div>
+        )}
 
-          <a href="https://wa.me/491705594140" target="_blank" rel="noopener noreferrer"
-            class="w-full inline-flex items-center justify-center border border-ink/30 hover:border-amber/40 text-ink hover:text-ink px-6 py-4 text-xs font-medium tracking-[0.15em] uppercase transition-all">
-            Beratung anfragen
-          </a>
+        <div class="receipt-foot">
+          inkl. MwSt. · monatlich kündbar · keine Einrichtungsgebühr
         </div>
-
       </div>
 
-      <!-- Chat CTA -->
-      <div class="mt-8 border border-ink/10 p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <p class="text-ink/60 text-sm font-normal">Nicht sicher welcher Plan passt? Unser Agent antwortet sofort.</p>
-        <button
-          onclick="document.querySelector('[id*=zipchat], [class*=zipchat], .zipchat-launcher, #zipchat-launcher')?.click()"
-          class="flex-shrink-0 inline-flex items-center gap-2 bg-white text-black px-6 py-3 text-xs font-bold tracking-[0.15em] uppercase hover:bg-amber-hover transition-all">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-          Jetzt mit Agent chatten
-        </button>
-      </div>
-
-      <!-- Enterprise -->
-      <div class="mt-8 border border-ink/10 hover:border-ink/30 transition-colors p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-        <div>
-          <p class="text-xs tracking-[0.3em] uppercase text-ink mb-2">Enterprise</p>
-          <p class="text-ink text-lg font-semibold mb-1">Individuelles Angebot für große Ketten & Systemgastro</p>
-          <p class="text-ink text-sm font-normal">Unbegrenzte Standorte · API-Integration · White-Label · SLA-Garantie · Dedizierter Account Manager</p>
-        </div>
-        <a href="https://wa.me/491705594140" target="_blank" rel="noopener noreferrer"
-          class="flex-shrink-0 inline-flex items-center justify-center border border-ink/30 hover:border-amber/40 text-ink hover:text-ink px-8 py-4 text-xs font-medium tracking-[0.15em] uppercase transition-all">
-          Jetzt anfragen
+      <p class="text-center mt-8">
+        <a href="#lead-form" class="inline-flex items-center justify-center bg-amber hover:bg-amber-hover text-black px-8 py-4 text-xs font-bold tracking-[0.15em] uppercase transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-text">
+          Kostenlos starten
         </a>
-      </div>
+      </p>
+    </div>
+  </section>
 
-      <!-- Trust badges -->
-      <div class="mt-8 flex flex-wrap items-center justify-center gap-6">
-        {[
-          '✅ 90 Tage kostenlos',
-          '🔄 Kein automatischer Übergang',
-          '📅 Monatlich kündbar',
-          '🚫 Keine Einrichtungsgebühr',
-        ].map(t => (
-          <span class="text-xs tracking-widest uppercase text-ink">{t}</span>
+  <!-- ── LEISTUNGEN ───────────────────────────────────────────── -->
+  <section class="py-12 sm:py-16 px-5 sm:px-8 bg-paper border-t border-ink/15">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold text-ink tracking-tight mb-10">
+        Was in welcher Stufe steckt
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 lg:divide-x lg:divide-ink/15">
+        {TIERS.map(tier => (
+          <div class="lg:px-6 lg:first:pl-0 lg:last:pr-0">
+            <h3 class="text-lg font-bold text-ink">{tier.name}</h3>
+            <p class="text-sm text-ink/60 mb-4">
+              {tier.priceLabel}{tier.period}
+            </p>
+            <ul class="space-y-2">
+              {tier.features.map(f => (
+                <li class="flex items-start gap-2 text-sm text-ink">
+                  <Icon name="diamond" class="w-3 h-3 text-amber-text mt-1 flex-shrink-0" />
+                  <span>{f}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
         ))}
       </div>
 
-      <p class="text-center text-ink text-xs tracking-wide mt-4">
-        Alle Preise inkl. MwSt. ·
-        <a href="/funktionen/" class="text-amber hover:text-amber-dark transition-colors">Alle Funktionen im Überblick →</a>
-      </p>
+      <div class="mt-10 pt-6 border-t border-ink/15 text-sm text-ink/70">
+        <strong class="text-ink">{CORPORATE.name} ({CORPORATE.locations}):</strong>{' '}
+        {CORPORATE.features.slice(1).join(' · ')}
+      </div>
     </div>
   </section>
 
@@ -273,10 +219,10 @@ const faq = [
             <tr class="border-b border-ink/30">
               <th class="text-left text-ink text-xs tracking-[0.3em] uppercase font-normal pb-4 pr-8">Funktion</th>
               <th class="text-center text-ink text-xs tracking-[0.3em] uppercase font-normal pb-4 px-4">Papierkarte</th>
-              <th class="text-center text-amber text-xs tracking-[0.3em] uppercase font-normal pb-4 pl-4">bonuskarte.digital</th>
+              <th class="text-center text-amber-text text-xs tracking-[0.3em] uppercase font-normal pb-4 pl-4">bonuskarte.digital</th>
             </tr>
           </thead>
-          <tbody class="divide-y divide-white/5">
+          <tbody class="divide-y divide-ink/10">
             {[
               ['Immer beim Gast', '✗', '✓'],
               ['Push-Nachrichten ans Handy', '✗', '✓'],
@@ -286,14 +232,14 @@ const faq = [
               ['Statistiken & Auswertungen', '✗', '✓'],
               ['Karte geht verloren', 'Ständig', 'Nie'],
               ['Hygienisch', '✗', '✓'],
-              ['Kosten', 'Druck + Papier', 'Ab 29 €/Monat'],
+              ['Kosten', 'Druck + Papier', 'Kostenlos starten'],
               ['App-Download für Gäste nötig', '-', 'Nein'],
               ['Setup-Zeit', 'Sofort', 'Unter 24h'],
             ].map(([feature, paper, digital]) => (
               <tr>
                 <td class="py-4 pr-8 text-ink font-normal">{feature}</td>
                 <td class="py-4 px-4 text-center text-ink">{paper}</td>
-                <td class="py-4 pl-4 text-center text-amber font-medium">{digital}</td>
+                <td class="py-4 pl-4 text-center text-amber-text font-medium">{digital}</td>
               </tr>
             ))}
           </tbody>
@@ -326,15 +272,15 @@ const faq = [
   <section class="py-12 sm:py-16 px-5 sm:px-8 bg-paper border-t border-ink/30 relative overflow-hidden">
     <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-amber rounded-full blur-[150px] opacity-5"></div>
     <div class="relative max-w-2xl mx-auto text-center">
-      <p class="text-amber text-xs tracking-[0.4em] uppercase mb-6">Kein Risiko</p>
+      <p class="text-amber-text text-xs tracking-[0.4em] uppercase mb-6">Kein Risiko</p>
       <h2 class="text-4xl sm:text-5xl font-normal text-ink tracking-tight mb-2">
-        90 Tage gratis
+        Kostenlos
       </h2>
       <h2 class="text-4xl sm:text-5xl font-bold text-ink tracking-tight mb-10">
-        ausprobieren.
+        starten.
       </h2>
       <a href="#lead-form"
-        class="group inline-flex items-center gap-3 bg-amber hover:bg-amber-hover text-black px-10 py-5 text-xs font-bold tracking-[0.25em] uppercase transition-all">
+        class="group inline-flex items-center gap-3 bg-amber hover:bg-amber-hover text-black px-10 py-5 text-xs font-bold tracking-[0.25em] uppercase transition-all focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-text">
         Jetzt kostenlos starten
         <svg class="w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
@@ -345,3 +291,129 @@ const faq = [
 
   <Footer />
 </BaseLayout>
+
+<style>
+  .receipt {
+    position: relative;
+    background: #FFFDF8;
+    padding: 2.5rem 1.75rem 1.75rem;
+    filter: drop-shadow(0 18px 28px rgba(26, 20, 16, 0.10));
+  }
+  .receipt::before,
+  .receipt::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 12px;
+    background: radial-gradient(circle at 6px 6px, #FFFDF8 6px, transparent 6.5px) repeat-x;
+    background-size: 12px 12px;
+    pointer-events: none;
+  }
+  .receipt::before { top: -6px; }
+  .receipt::after { bottom: -6px; }
+
+  .receipt-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    font-family: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #1A1410;
+    padding-bottom: 1rem;
+    border-bottom: 1px dashed rgba(26, 20, 16, 0.35);
+  }
+  .receipt-brand { font-weight: 600; }
+  .receipt-doc { color: #B23F12; }
+
+  .item { padding: 0.85rem 0; }
+
+  .line {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+  .name {
+    margin: 0;
+    font-weight: 600;
+    font-size: 1.0625rem;
+    color: #1A1410;
+  }
+  .leader {
+    flex: 1;
+    min-width: 1.5rem;
+    border-bottom: 1px dotted rgba(26, 20, 16, 0.4);
+    transform: translateY(-0.2em);
+  }
+  .price {
+    font-family: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    font-size: 1.0625rem;
+    color: #1A1410;
+    white-space: nowrap;
+  }
+  .per {
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: rgba(26, 20, 16, 0.6);
+  }
+  .scope {
+    margin: 0.2rem 0 0;
+    font-size: 0.8rem;
+    color: rgba(26, 20, 16, 0.65);
+  }
+
+  .rule {
+    border-top: 1px dashed rgba(26, 20, 16, 0.35);
+    margin: 0.4rem 0;
+  }
+
+  .lifetime {
+    margin-top: 1rem;
+    padding-top: 1.25rem;
+    border-top: 1px dashed rgba(26, 20, 16, 0.35);
+  }
+  .stamp {
+    display: inline-block;
+    transform: rotate(-4deg);
+    border: 2px solid #B23F12;
+    color: #B23F12;
+    padding: 0.4rem 0.9rem;
+    font-family: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    line-height: 1.5;
+    text-align: center;
+    margin-bottom: 1rem;
+    box-shadow: inset 0 0 0 2px #FFFDF8, inset 0 0 0 3px #B23F12;
+  }
+  .lifetime-intro {
+    margin: 0 0 0.6rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #1A1410;
+  }
+  .lifetime-line { padding: 0.35rem 0; }
+  .lname { font-weight: 500; color: #1A1410; }
+  .lifetime-def {
+    margin: 0.9rem 0 0;
+    font-size: 0.72rem;
+    line-height: 1.5;
+    color: rgba(26, 20, 16, 0.6);
+  }
+  .receipt-foot {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px dashed rgba(26, 20, 16, 0.35);
+    font-family: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    color: rgba(26, 20, 16, 0.65);
+    text-align: center;
+  }
+</style>

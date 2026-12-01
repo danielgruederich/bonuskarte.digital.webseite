@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro'
 import Navbar from '../components/Navbar.astro'
 import Footer from '../components/Footer.astro'
 import LeadFormInline from '../components/LeadFormInline.astro'
+import { LABEL } from '../data/pricing'
 
 // Video-URLs hier eintragen, sobald verfügbar
 const VIDEO_1_URL = '' // Schritt 1: Karte aufs Smartphone laden
@@ -71,7 +72,7 @@ const faqs = [
   },
   {
     q: 'Was kostet eine digitale Bonuskarte?',
-    a: 'bonuskarte.digital bietet 90 Tage kostenlosen Test ohne Kreditkarte. Danach kostet das Solo-Paket 29 Euro pro Monat – bis zu 3 Standorte inklusive, das sind unter 1 Euro pro Tag, monatlich kündbar, keine Setup-Gebuehr. Kommt nur ein Gast pro Monat wegen der Karte einmal mehr, hat es sich schon bezahlt. Fuer Ketten mit 4 bis 10 Standorten gibt es das Ketten-Paket fuer 100 Euro pro Monat.',
+    a: `bonuskarte.digital startet kostenlos mit bis zu 50 Kundenkarten, ohne Kreditkarte. Danach kostet der Einstieg ${LABEL.entry} pro Monat fuer einen Standort, Standard ${LABEL.standard} fuer bis zu 3 Standorte, Premium ${LABEL.premium} fuer bis zu 10 Standorte – monatlich kuendbar, keine Setup-Gebuehr. Kommt nur ein Gast pro Monat wegen der Karte einmal mehr, hat es sich schon bezahlt.`,
   },
   {
     q: 'Wie schnell kann ich eine digitale Stempelkarte einrichten?',
@@ -87,7 +88,7 @@ const faqs = [
   },
   {
     q: 'Was ist der Unterschied zwischen bonuskarte.digital und Favecard oder anderen Anbieter?',
-    a: 'bonuskarte.digital setzt auf Apple Wallet und Google Wallet statt einer eigenen App. Das bedeutet: keine Installations-Huerde fuer den Kunden, keine DSGVO-Probleme durch eigene App-Stores und direkter Zugang zu Push-Nachrichten ueber das Wallet-System. Der Preis beginnt bei 29 Euro pro Monat – unter 1 Euro pro Tag, ohne Setup-Gebuehr und mit 90 Tagen kostenlosem Test.',
+    a: `bonuskarte.digital setzt auf Apple Wallet und Google Wallet statt einer eigenen App. Das bedeutet: keine Installations-Huerde fuer den Kunden, keine DSGVO-Probleme durch eigene App-Stores und direkter Zugang zu Push-Nachrichten ueber das Wallet-System. Der Preis beginnt bei ${LABEL.entry} pro Monat – ohne Setup-Gebuehr und mit einer dauerhaft kostenlosen Stufe bis 50 Kundenkarten.`,
   },
   {
     q: 'Ist eine digitale Bonuskarte DSGVO-konform?',
@@ -263,7 +264,7 @@ const faqs = [
   <section class="bg-ink py-14 px-5 sm:px-8 border-t border-ink/30">
     <div class="max-w-2xl mx-auto text-center">
       <p class="text-amber text-xs tracking-[0.4em] uppercase mb-4">Kein Risiko</p>
-      <h2 class="text-3xl sm:text-4xl font-normal text-paper tracking-tight mb-2">90 Tage gratis.</h2>
+      <h2 class="text-3xl sm:text-4xl font-normal text-paper tracking-tight mb-2">Kostenlos starten.</h2>
       <h2 class="text-3xl sm:text-4xl font-bold text-paper tracking-tight mb-8">Ueberzeugt dich selbst.</h2>
       <a href="#lead-form"
         class="group inline-flex items-center gap-3 bg-amber hover:bg-amber-hover text-black px-10 py-5 text-sm font-bold tracking-[0.25em] uppercase transition-all">

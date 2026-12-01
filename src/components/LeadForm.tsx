@@ -397,7 +397,7 @@ export default function LeadForm({
       <p className="text-xs tracking-widest uppercase text-center text-ink">
         {mode === 'gruender'
           ? '90 Tage Geld-zurück · Verbindlich erst nach Telefonat · DSGVO'
-          : 'Kein Risiko · Keine Kreditkarte · 90 Tage kostenlos'}
+          : 'Kein Risiko · Keine Kreditkarte · Kostenlos starten'}
       </p>
 
       {bookingUrl && (

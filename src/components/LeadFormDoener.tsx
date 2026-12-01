@@ -235,7 +235,7 @@ export default function LeadFormDoener({ whatsappUrl, niche = 'doener', city = '
       </button>
 
       <p className="text-xs tracking-widest uppercase text-center text-ink">
-        Kein Risiko · Keine Kreditkarte · 90 Tage kostenlos
+        Kein Risiko · Keine Kreditkarte · Kostenlos starten
       </p>
     </form>
   )

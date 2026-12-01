@@ -12,7 +12,7 @@ export const berlinContent: CityContentMap = {
     mitte: {
       metaTitle: 'Digitale Stempelkarte für Cafés in Berlin-Mitte | Wallet',
       metaDescription:
-        'Aus Laufkundschaft am Hackeschen Markt echte Stammgäste machen: digitale Kaffee-Stempelkarte fürs Café in Mitte — Apple & Google Wallet, ohne App. 90 Tage gratis.',
+        'Aus Laufkundschaft am Hackeschen Markt echte Stammgäste machen: digitale Kaffee-Stempelkarte fürs Café in Mitte — Apple & Google Wallet, ohne App. Kostenlos starten.',
       bodyHtml: `
         <h2>Das Frequenz-Problem in Mitte: viel Durchlauf, wenig Wiederkehr</h2>
         <p>Rund um Hackescher Markt, Torstraße und Rosenthaler Platz laufen täglich Tausende an deiner Theke vorbei — Touristen, Büromenschen aus den Agenturen und Startups, Shopping-Publikum. Umsatz ist selten das Problem, Bindung schon: Ein Großteil dieser Menschen kommt genau einmal. Wer in Mitte wächst, muss nicht mehr Laufkundschaft anziehen, sondern aus dem lokalen Kern — den Angestellten und Anwohnern im Umkreis von fünf Gehminuten — verlässliche Wiederkehrer machen.</p>
@@ -35,7 +35,7 @@ export const berlinContent: CityContentMap = {
     'prenzlauer-berg': {
       metaTitle: 'Café-Stempelkarte Prenzlauer Berg | Digital in der Wallet',
       metaDescription:
-        'Kollwitzplatz, Helmholtzplatz, Kastanienallee — in der dichtesten Café-Landschaft Berlins gewinnst du mit Treue. Digitale Stempelkarte fürs Café, ohne App. 90 Tage gratis.',
+        'Kollwitzplatz, Helmholtzplatz, Kastanienallee — in der dichtesten Café-Landschaft Berlins gewinnst du mit Treue. Digitale Stempelkarte fürs Café, ohne App. Kostenlos starten.',
       bodyHtml: `
         <h2>Dichteste Café-Konkurrenz Berlins — Treue entscheidet</h2>
         <p>Zwischen Kollwitzplatz, Helmholtzplatz und der Kastanienallee liegt Café an Café. Für deine Gäste — junge Familien, Freiberufler mit Laptop, die Brunch-Community am Wochenende — ist die Auswahl im Umkreis von 300 Metern erdrückend. Über Qualität allein hebst du dich hier kaum noch ab; alle rösten dritte Welle, alle haben Hafermilch. Was den Unterschied macht, ist ein Grund, immer wieder denselben Laden zu wählen.</p>
@@ -58,7 +58,7 @@ export const berlinContent: CityContentMap = {
     kreuzberg: {
       metaTitle: 'Digitale Café-Stempelkarte in Berlin-Kreuzberg | Wallet',
       metaDescription:
-        'Vom Bergmannkiez bis zur Oranienstraße: Stammgäste statt Zufall. Digitale Kaffee-Stempelkarte fürs Café in Kreuzberg — Apple & Google Wallet, ohne App. 90 Tage gratis.',
+        'Vom Bergmannkiez bis zur Oranienstraße: Stammgäste statt Zufall. Digitale Kaffee-Stempelkarte fürs Café in Kreuzberg — Apple & Google Wallet, ohne App. Kostenlos starten.',
       bodyHtml: `
         <h2>Kreuzberg belohnt, wer den Kiez ernst nimmt</h2>
         <p>Ob im ruhigeren Bergmannkiez oder im wuseligen SO36 rund um Oranien- und Wrangelstraße — Kreuzberger Publikum ist loyal, aber es lässt sich nichts vormachen. Hier funktioniert kein aufgesetztes Marketing, sondern das Gefühl, dass ein Laden zum Viertel gehört. Zwischen Markthalle Neun, Landwehrkanal und den vielen kleinen Röstereien ist die Café-Dichte hoch und das Publikum preisbewusst — aber wer einmal Stammgast ist, bleibt es.</p>
@@ -81,7 +81,7 @@ export const berlinContent: CityContentMap = {
     neukoelln: {
       metaTitle: 'Café-Stempelkarte Neukölln | Digital, ohne App',
       metaDescription:
-        'Reuterkiez, Weserstraße, Schillerkiez: In Berlins schnelllebigstem Café-Viertel bindest du Gäste, bevor sie weiterziehen. Digitale Stempelkarte fürs Café. 90 Tage gratis.',
+        'Reuterkiez, Weserstraße, Schillerkiez: In Berlins schnelllebigstem Café-Viertel bindest du Gäste, bevor sie weiterziehen. Digitale Stempelkarte fürs Café. Kostenlos starten.',
       bodyHtml: `
         <h2>Ein Kiez in Bewegung — Bindung schlägt Neugier</h2>
         <p>Im Reuterkiez und entlang der Weserstraße eröffnet und schließt kaum ein Viertel so schnell wie hier. Das Publikum ist jung, neugierig und immer auf der Suche nach dem nächsten Ort — großartig für die Eröffnungswoche, riskant für den Monat danach. Wer in Neukölln bestehen will, muss aus der Laufkundschaft, die „mal ausprobiert", Gäste machen, die wiederkommen, bevor das nächste neue Café um die Ecke aufmacht.</p>
@@ -104,7 +104,7 @@ export const berlinContent: CityContentMap = {
     friedrichshain: {
       metaTitle: 'Digitale Café-Stempelkarte Friedrichshain | Wallet',
       metaDescription:
-        'Boxhagener Platz, Simon-Dach-Straße, Studierende und Nachtschwärmer: Kaffee-Stempelkarte fürs Café in Friedrichshain, direkt in Apple & Google Wallet. 90 Tage gratis.',
+        'Boxhagener Platz, Simon-Dach-Straße, Studierende und Nachtschwärmer: Kaffee-Stempelkarte fürs Café in Friedrichshain, direkt in Apple & Google Wallet. Kostenlos starten.',
       bodyHtml: `
         <h2>Studierende, Nachtleben, Wochenendbrunch — hohe Frequenz, viel Auswahl</h2>
         <p>Rund um den Boxhagener Platz, die Simon-Dach-Straße und die Warschauer Straße lebt ein junges, kaffeehungriges Publikum: Studierende zwischen Bibliothek und Café, Nachtschwärmer, die sich sonntags über den Boxi-Flohmarkt zum Brunch schleppen. Die natürliche Besuchsfrequenz ist enorm — aber die Auswahl ist es auch. Ohne einen Grund, wiederzukommen, verteilt sich diese Frequenz gleichmäßig auf die Konkurrenz.</p>
@@ -127,7 +127,7 @@ export const berlinContent: CityContentMap = {
     charlottenburg: {
       metaTitle: 'Café-Stempelkarte Charlottenburg | Digital in der Wallet',
       metaDescription:
-        'Savignyplatz, Kantstraße, Ku’damm: Für die qualitätsbewusste West-Berliner Stammkundschaft. Digitale Kaffee-Stempelkarte fürs Café, ohne App. 90 Tage gratis testen.',
+        'Savignyplatz, Kantstraße, Ku’damm: Für die qualitätsbewusste West-Berliner Stammkundschaft. Digitale Kaffee-Stempelkarte fürs Café, ohne App. Kostenlos starten.',
       bodyHtml: `
         <h2>West-Berliner Kaffeehaus-Kultur trifft auf treue Stammgäste</h2>
         <p>Charlottenburg tickt anders als der junge Osten: Rund um Savignyplatz, Kantstraße und den Kurfürstendamm ist das Publikum älter, wohlhabender und qualitätsbewusst — und es hat eine gewachsene Kaffeehaus-Tradition. Diese Gäste wechseln nicht ständig; sie haben ihren Stammladen. Genau das ist die Chance: Wer hier einmal zum festen Anlaufpunkt wird, behält den Gast über Jahre.</p>
@@ -150,7 +150,7 @@ export const berlinContent: CityContentMap = {
     schoeneberg: {
       metaTitle: 'Digitale Café-Stempelkarte in Berlin-Schöneberg | Wallet',
       metaDescription:
-        'Winterfeldtplatz-Markt, Akazienstraße, Nollendorfkiez: Stammgäste fürs Café in Schöneberg gewinnen. Digitale Stempelkarte in Apple & Google Wallet. 90 Tage gratis.',
+        'Winterfeldtplatz-Markt, Akazienstraße, Nollendorfkiez: Stammgäste fürs Café in Schöneberg gewinnen. Digitale Stempelkarte in Apple & Google Wallet. Kostenlos starten.',
       bodyHtml: `
         <h2>Ein Kiez mit festem Wochenrhythmus</h2>
         <p>Schöneberg lebt von Wiederholung: der Wochenmarkt am Winterfeldtplatz mittwochs und samstags, das Bummeln über die Akazienstraße, das gemischte, nachbarschaftliche Publikum rund um Nollendorfplatz und den Bayerischen Platz. Das sind Menschen mit Routinen — und Routinen sind das beste Fundament für Stammkundschaft. Wer den Marktbesuch mit einem Kaffee verbindet, macht das gern immer am selben Ort, wenn es einen Grund dafür gibt.</p>
@@ -165,7 +165,7 @@ export const berlinContent: CityContentMap = {
         },
         {
           q: 'Was passiert nach den 90 Gratis-Tagen?',
-          a: 'Danach kostet der Dienst ab 29 € im Monat — unter einem Euro pro Tag, monatlich kündbar. Kein Knebelvertrag, kein Risiko im Test.',
+          a: 'Danach kostet der Dienst ab 10 € im Monat — unter einem Euro pro Tag, monatlich kündbar. Kein Knebelvertrag, kein Risiko.',
         },
       ],
     },
@@ -173,13 +173,13 @@ export const berlinContent: CityContentMap = {
     wedding: {
       metaTitle: 'Café-Stempelkarte Wedding | Digital, ohne App',
       metaDescription:
-        'Leopoldplatz, Sprengelkiez, „Wedding kommt“: Stammgäste im aufstrebenden Kiez binden. Digitale Kaffee-Stempelkarte fürs Café in Apple & Google Wallet. 90 Tage gratis.',
+        'Leopoldplatz, Sprengelkiez, „Wedding kommt“: Stammgäste im aufstrebenden Kiez binden. Digitale Kaffee-Stempelkarte fürs Café in Apple & Google Wallet. Kostenlos starten.',
       bodyHtml: `
         <h2>„Wedding kommt" — und du kannst früh dabei sein</h2>
         <p>Rund um Leopoldplatz, den Sprengelkiez und die Müllerstraße verändert sich der Wedding spürbar: eine diverse, preisbewusste Stammbevölkerung trifft auf neu zuziehende Kreative und Familien. Die Café-Dichte ist noch niedriger als in Prenzlauer Berg oder Neukölln — ein Vorteil. Wer jetzt zum festen Kaffeepunkt im Kiez wird, besetzt eine Position, um die anderswo längst erbittert gekämpft wird.</p>
         <h2>Früh binden, bevor die Konkurrenz nachzieht</h2>
         <p>Die digitale Stempelkarte hilft, diese Position zu sichern. Für ein preisbewusstes Publikum ist ein Gratis-Kaffee bei jedem zehnten Besuch ein handfestes Argument, und der Stempel per QR-Scan in Apple oder Google Wallet funktioniert ohne App und ohne Hürde. Wer am Leopoldplatz wohnt und dir treu bleibt, weil seine Karte fast voll ist, ist genau der Stammgast, der dich trägt, wenn in ein, zwei Jahren die nächste Café-Welle rollt.</p>
-        <p>Der Test kostet 90 Tage nichts — genug Zeit, um im wachsenden Kiez eine Stammkundschaft aufzubauen, bevor es teurer wird, sie zu gewinnen.</p>
+        <p>Der Start kostet nichts — genug Zeit, um im wachsenden Kiez eine Stammkundschaft aufzubauen, bevor es teurer wird, sie zu gewinnen.</p>
       `,
       faq: [
         {
@@ -196,7 +196,7 @@ export const berlinContent: CityContentMap = {
     steglitz: {
       metaTitle: 'Digitale Café-Stempelkarte in Berlin-Steglitz | Wallet',
       metaDescription:
-        'Schloßstraße, Familien, Alltagspublikum: verlässliche Stammgäste fürs Café in Steglitz. Digitale Stempelkarte in Apple & Google Wallet, ohne App. 90 Tage gratis.',
+        'Schloßstraße, Familien, Alltagspublikum: verlässliche Stammgäste fürs Café in Steglitz. Digitale Stempelkarte in Apple & Google Wallet, ohne App. Kostenlos starten.',
       bodyHtml: `
         <h2>Alltag statt Szene — Steglitz belohnt Verlässlichkeit</h2>
         <p>Steglitz ist weniger Szene, mehr Alltag: die Schloßstraße als eine der wichtigsten Einkaufsmeilen Berlins, ein Publikum aus Familien, Berufstätigen und langjährigen Anwohnern. Hier zählt nicht der neueste Trend, sondern ein Ort, auf den man sich verlässt. Das Café beim Einkaufsbummel, der Kaffee vor der S-Bahn — solche Gewohnheiten sind stabil, wenn man ihnen einen Grund gibt, sich zu wiederholen.</p>
@@ -219,13 +219,13 @@ export const berlinContent: CityContentMap = {
     tempelhof: {
       metaTitle: 'Café-Stempelkarte Tempelhof | Digital in der Wallet',
       metaDescription:
-        'Tempelhofer Feld, ruhige Wohnkieze, Familien: Im café-armen Tempelhof das Stammcafé werden. Digitale Stempelkarte in Apple & Google Wallet, ohne App. 90 Tage gratis.',
+        'Tempelhofer Feld, ruhige Wohnkieze, Familien: Im café-armen Tempelhof das Stammcafé werden. Digitale Stempelkarte in Apple & Google Wallet, ohne App. Kostenlos starten.',
       bodyHtml: `
         <h2>Wenig Konkurrenz, klare Chance</h2>
         <p>Tempelhof ist geprägt vom Tempelhofer Feld und ruhigen Wohnstraßen: ein Publikum aus Familien und Anwohnern, die am Wochenende aufs Feld ziehen und unter der Woche im Kiez bleiben. Die Café-Dichte ist deutlich niedriger als in den Innenstadtbezirken — für dich heißt das: Du konkurrierst nicht mit zwanzig Läden um dieselbe Straße, sondern kannst der Stammplatz eines ganzen Wohnkiezes werden.</p>
         <h2>Vom Feld-Ausflug zum festen Anlaufpunkt</h2>
         <p>Die digitale Stempelkarte hilft, genau diese Rolle zu besetzen. Wer nach dem Spaziergang oder der Radrunde übers Tempelhofer Feld bei dir einkehrt, sammelt Stempel, die per QR-Scan direkt in Apple oder Google Wallet landen — ohne Papier, ohne App. Für Familien, die immer wieder in der Nähe sind, wird die volle Karte zum kleinen Ritual: Der Kaffee gehört zum Ausflug, und der Ausflug führt zu dir.</p>
-        <p>90 Tage kostenlos, monatlich kündbar — genug Zeit, um in einem Kiez mit wenig Wettbewerb eine feste Stammkundschaft aufzubauen.</p>
+        <p>Kostenlos starten, monatlich kündbar — genug Zeit, um in einem Kiez mit wenig Wettbewerb eine feste Stammkundschaft aufzubauen.</p>
       `,
       faq: [
         {

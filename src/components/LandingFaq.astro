@@ -3,10 +3,12 @@
  * FAQ-Sektion für Landing Pages inkl. FAQPage-Schema (JSON-LD).
  * Beantwortet die häufigsten Einwände direkt vor dem Lead-Formular.
  */
+import { LABEL } from '../data/pricing'
+
 const faqs = [
   {
-    q: 'Ist das wirklich 90 Tage kostenlos?',
-    a: 'Ja, komplett. Keine Kreditkarte, keine versteckten Kosten. Nach 90 Tagen entscheidest du, ob du weitermachst – ab 29 €/Monat. Monatlich kündbar.',
+    q: 'Kann ich wirklich kostenlos starten?',
+    a: `Ja. Du startest kostenlos mit bis zu 50 Kundenkarten, ohne Kreditkarte. Brauchst du mehr, geht es ab ${LABEL.entry}/Monat weiter – monatlich kündbar.`,
   },
   {
     q: 'Brauchen meine Kunden eine App?',
@@ -17,8 +19,8 @@ const faqs = [
     a: 'Null. Du füllst ein kurzes Formular aus, wir erstellen deine Karte mit deinem Branding. In unter 24 Stunden bist du live.',
   },
   {
-    q: 'Was kostet es nach der Testphase?',
-    a: 'Ab 29 €/Monat für einen Standort – das sind unter 1 € pro Tag. Unbegrenzt Karten, Push-Nachrichten, Statistiken – alles inklusive. Kommt nur ein Gast pro Monat wegen der Karte einmal mehr, hat es sich schon bezahlt. Keine Setup-Gebühr, monatlich kündbar.',
+    q: 'Was kostet es, wenn ich mehr brauche?',
+    a: `Ab ${LABEL.entry}/Monat für einen Standort mit unbegrenzt Kundenkarten. Bis zu 3 Standorte kosten ${LABEL.standard}/Monat, bis zu 10 Standorte ${LABEL.premium}/Monat. Keine Setup-Gebühr, monatlich kündbar.`,
   },
   {
     q: 'Ist das DSGVO-konform?',

@@ -93,7 +93,7 @@ const gooeyTexts = ['Eiscafé', 'Digitale Stempelkarte', 'Mehr Stammkunden', 'Me
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "EUR",
-      "description": "90 Tage kostenlos testen – keine Kreditkarte, monatlich kündbar"
+      "description": "Kostenlos starten mit bis zu 50 Kundenkarten – keine Kreditkarte, monatlich kündbar"
     }
   })} />
   <Navbar ctaHref="#demo" ctaLabel={nicheData.heroCopy.ctaLabel} />
@@ -281,16 +281,16 @@ const gooeyTexts = ['Eiscafé', 'Digitale Stempelkarte', 'Mehr Stammkunden', 'Me
         <span class="text-xs tracking-[0.4em] uppercase text-ink">Das Angebot</span>
         <div class="h-px flex-1 bg-ink/20"></div>
       </div>
-      <h2 class="text-4xl sm:text-5xl font-normal text-ink tracking-tight mb-2">90 Tage Test.</h2>
-      <h2 class="text-4xl sm:text-5xl font-bold text-amber tracking-tight mb-10">0€ Risiko.</h2>
+      <h2 class="text-4xl sm:text-5xl font-normal text-ink tracking-tight mb-2">Kostenlos starten.</h2>
+      <h2 class="text-4xl sm:text-5xl font-bold text-amber-text tracking-tight mb-10">0 € Risiko.</h2>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
         {[
-          { n: '0€', label: 'Setup-Gebühr',  sub: 'Komplett kostenlos starten' },
-          { n: '90', label: 'Tage gratis',   sub: 'Kein Risiko, kein Druck'    },
-          { n: '∞',  label: 'Stammkunden',   sub: 'Die immer wiederkommen'     },
+          { n: '0 €', label: 'Setup-Gebühr',  sub: 'Komplett kostenlos starten' },
+          { n: '50', label: 'Karten gratis',  sub: 'Dauerhaft kostenlos'        },
+          { n: '∞',  label: 'Stammkunden',    sub: 'Die immer wiederkommen'     },
         ].map(stat => (
           <div class="border border-amber/20 p-6 text-center">
-            <div class="text-4xl font-black text-amber mb-1">{stat.n}</div>
+            <div class="text-4xl font-black text-amber-text mb-1">{stat.n}</div>
             <div class="text-ink font-semibold text-sm mb-1">{stat.label}</div>
             <div class="text-ink text-sm">{stat.sub}</div>
           </div>
@@ -299,7 +299,7 @@ const gooeyTexts = ['Eiscafé', 'Digitale Stempelkarte', 'Mehr Stammkunden', 'Me
       <div class="mt-10">
         <a href="#demo"
           class="group inline-flex items-center gap-3 bg-amber hover:bg-amber-hover text-black px-10 py-5 text-sm font-bold tracking-[0.25em] uppercase transition-all">
-          Jetzt 90 Tage gratis starten
+          Jetzt kostenlos starten
           <svg class="w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
           </svg>
@@ -333,8 +333,8 @@ const gooeyTexts = ['Eiscafé', 'Digitale Stempelkarte', 'Mehr Stammkunden', 'Me
           <LeadFormDoener client:load whatsappUrl={whatsappUrl} niche={nicheData.slug} />
         </div>
         <p class="text-center text-ink text-sm mt-5">
-          Nach 90 Tagen ab 29 €/Monat — unter 1 € pro Tag ·
-          <a href="/preise/" class="text-amber hover:text-amber underline underline-offset-2 transition-colors">Alle Preise ansehen</a>
+          Danach ab 10 €/Monat — monatlich kündbar ·
+          <a href="/preise/" class="text-amber-text hover:text-amber-dark underline underline-offset-2 transition-colors">Alle Preise ansehen</a>
         </p>
       </div>
     </section>
@@ -343,7 +343,7 @@ const gooeyTexts = ['Eiscafé', 'Digitale Stempelkarte', 'Mehr Stammkunden', 'Me
       <div class="max-w-xl mx-auto text-center">
         <p class="text-ink/50 text-sm mb-4">Noch nicht überzeugt?</p>
         <a href="#demo"
-          class="group inline-flex items-center gap-3 border border-amber/40 hover:border-amber text-amber px-8 py-4 text-sm font-medium tracking-[0.15em] uppercase transition-all">
+          class="group inline-flex items-center gap-3 border border-amber/40 hover:border-amber text-amber-text px-8 py-4 text-sm font-medium tracking-[0.15em] uppercase transition-all">
           {nicheData.heroCopy.ctaLabel}
           <svg class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
@@ -357,8 +357,8 @@ const gooeyTexts = ['Eiscafé', 'Digitale Stempelkarte', 'Mehr Stammkunden', 'Me
   <section class="py-12 sm:py-16 px-5 sm:px-8 bg-paper border-t border-ink/30 relative overflow-hidden">
     <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-amber rounded-full blur-[150px] opacity-5"></div>
     <div class="relative max-w-2xl mx-auto text-center">
-      <p class="text-amber text-xs tracking-[0.4em] uppercase mb-6">Kein Risiko</p>
-      <h2 class="text-4xl font-normal text-ink tracking-tight mb-2">90 Tage gratis.</h2>
+      <p class="text-amber-text text-xs tracking-[0.4em] uppercase mb-6">Kein Risiko</p>
+      <h2 class="text-4xl font-normal text-ink tracking-tight mb-2">Kostenlos starten.</h2>
       <h2 class="text-4xl font-bold text-ink tracking-tight mb-10">Überzeug dich selbst.</h2>
       <a href="#demo"
         class="group inline-flex items-center gap-3 bg-amber hover:bg-amber-hover text-black px-10 py-5 text-sm font-bold tracking-[0.25em] uppercase transition-all">

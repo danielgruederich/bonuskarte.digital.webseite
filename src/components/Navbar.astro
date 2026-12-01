@@ -1,10 +1,12 @@
 ---
+import { LABEL } from '../data/pricing'
+
 interface Props {
   ctaHref?: string
   ctaLabel?: string
   dark?: boolean
 }
-const { ctaHref = '#demo', ctaLabel = '90 Tage gratis starten', dark = false } = Astro.props
+const { ctaHref = '#demo', ctaLabel = LABEL.freeHook, dark = false } = Astro.props
 const isCityCta = !ctaHref.startsWith('#')
 ---
 

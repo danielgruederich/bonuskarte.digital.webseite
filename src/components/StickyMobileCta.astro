@@ -3,11 +3,13 @@
  * Sticky CTA-Leiste für Mobile: erscheint nach dem Scrollen am Hero vorbei,
  * versteckt sich, solange das Lead-Formular (#demo) im Viewport ist.
  */
+import { LABEL } from '../data/pricing'
+
 interface Props {
   label?: string
   href?: string
 }
-const { label = 'Jetzt 90 Tage gratis testen', href = '#demo' } = Astro.props
+const { label = LABEL.freeHook, href = '#demo' } = Astro.props
 ---
 <div
   id="sticky-demo-cta"

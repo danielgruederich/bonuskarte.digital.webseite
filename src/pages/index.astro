@@ -6,6 +6,7 @@
 // Alte Startseite archiviert: _index-alt-2026-09.astro (Unterstrich = kein Routing). /v2/ → 301 auf / (.htaccess).
 import BaseLayout from '../layouts/BaseLayout.astro'
 import StampGridV2 from '../components/StampGridV2.astro'
+import { LABEL, PRICE } from '../data/pricing'
 
 const whatsappUrl = 'https://wa.me/491705594140?text=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20bonuskarte.digital'
 
@@ -26,7 +27,7 @@ const faqs = [
   { q: 'Brauchen meine Kund:innen eine App?', a: 'Nein. Die Karte liegt direkt in Apple Wallet oder Google Wallet – beides ist auf jedem Smartphone schon installiert. Ein Tipp, gespeichert. Kein Download, kein Plastik.' },
   { q: 'Müssen sich meine Kund:innen registrieren?', a: 'Ja – aber in unter einer Minute und ohne App-Download. Der Gast scannt den QR-Code, gibt Name, E-Mail oder Handynummer und Geburtsdatum ein – fertig. Danach liegt die Karte direkt in Apple oder Google Wallet.' },
   { q: 'Funktioniert das auch mit älteren Kund:innen?', a: 'Ja. Gerade weil keine neue App nötig ist: Apple und Google Wallet sind auf dem Handy vorinstalliert. Karte antippen, speichern, fertig – kein Technik-Wissen nötig.' },
-  { q: 'Was passiert nach den 90 Tagen?', a: 'Du entscheidest selbst. Keine automatische Verlängerung, kein versteckter Vertrag – wir melden uns vorher. Danach ab 29 € im Monat, monatlich kündbar.' },
+  { q: 'Was passiert nach der kostenlosen Stufe?', a: `Du startest kostenlos mit bis zu 50 Kundenkarten. Brauchst du mehr, geht es ab ${LABEL.entry} im Monat weiter – monatlich kündbar, keine Einrichtungsgebühr.` },
   { q: 'Wie schnell bin ich startklar?', a: 'In der Regel innerhalb von 24 Stunden. Du schickst uns Name, Branche und Kontakt – wir bauen dein Stammkunden-System mit deinem Logo und deiner Belohnung und melden uns.' },
   { q: 'Ist das DSGVO-konform?', a: 'Ja. Server in Deutschland, Datenverarbeitung nach DSGVO. Die Daten gehören dir – nur du kannst sie für deine Marketing-Maßnahmen einsetzen, zum Beispiel für eine automatisierte Geburtstagsnachricht an deine Kund:innen.' },
 ]
@@ -47,7 +48,7 @@ const softwareLd = {
   operatingSystem: 'iOS, Android',
   description: 'Das einfache Stammkunden-System für lokale Betriebe – macht aus Erstbesuchern regelmäßige Kunden, direkt in Apple Wallet und Google Wallet, ohne App-Download.',
   url: 'https://bonuskarte.digital/',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR', description: '90 Tage kostenlos, danach ab 29 € pro Monat für bis zu 3 Standorte, monatlich kündbar' },
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR', description: `Kostenlos starten mit bis zu 50 Kundenkarten, danach ab ${LABEL.entry} pro Monat für einen Standort, monatlich kündbar` },
   publisher: { '@type': 'Organization', name: 'fuerte.digital', brand: 'bonuskarte.digital' },
 }
 const faqLd = {
@@ -62,8 +63,8 @@ const selectChevron = `background-image:url('data:image/svg+xml,%3Csvg xmlns=%22
 ---
 
 <BaseLayout
-  title="Digitale Bonuskarte & Stempelkarte ohne App – fürs Wallet | 90 Tage gratis"
-  description="Digitale Bonuskarte für Cafés, Friseure, Döner & Co.: Stempel direkt in Apple Wallet und Google Wallet, ohne App-Download. Aus Köln, in 24 Stunden startklar, 90 Tage kostenlos, DSGVO-konform."
+  title="Digitale Bonuskarte & Stempelkarte ohne App – fürs Wallet | kostenlos starten"
+  description="Digitale Bonuskarte für Cafés, Friseure, Döner & Co.: Stempel direkt in Apple Wallet und Google Wallet, ohne App-Download. Aus Köln, in 24 Stunden startklar, kostenlos starten, DSGVO-konform."
   canonical="https://bonuskarte.digital/"
   alternates={[
     { hreflang: 'de', href: 'https://bonuskarte.digital/' },
@@ -241,7 +242,7 @@ const selectChevron = `background-image:url('data:image/svg+xml,%3Csvg xmlns=%22
 
             <div style="margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;font-family:var(--font-mono);font-size:14px;letter-spacing:0.04em;color:var(--ink-56)">
               <span>Einrichtung inklusive</span><span class="bk-dot" aria-hidden="true" style="color:var(--accent)">·</span>
-              <span>90 Tage kostenlos</span><span class="bk-dot" aria-hidden="true" style="color:var(--accent)">·</span>
+              <span>Kostenlos starten</span><span class="bk-dot" aria-hidden="true" style="color:var(--accent)">·</span>
               <span>monatlich kündbar</span>
             </div>
           </div>
@@ -685,8 +686,8 @@ const selectChevron = `background-image:url('data:image/svg+xml,%3Csvg xmlns=%22
       <section id="preis" style="padding:clamp(48px,7vw,88px) 24px;border-top:1px solid var(--border)">
         <div style="max-width:760px;margin:0 auto;text-align:center">
           <p style="font-family:var(--font-mono);font-size:14px;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent-text);font-weight:500;margin:0 0 18px">Ehrlicher Preis</p>
-          <p style="font-family:var(--font-serif);font-weight:600;font-size:clamp(30px,5vw,52px);line-height:1.1;letter-spacing:-0.015em;margin:0 0 12px">Ab <span style="color:var(--accent-text)">29 €</span> im Monat.</p>
-          <p style="font-size:20px;line-height:1.6;color:var(--ink-72);margin:0 auto;max-width:44ch">Die ersten 90 Tage kostenlos, ganz ohne Kreditkarte. Keine Einrichtungsgebühr, monatlich kündbar. Kein Kleingedrucktes.</p>
+          <p style="font-family:var(--font-serif);font-weight:600;font-size:clamp(30px,5vw,52px);line-height:1.1;letter-spacing:-0.015em;margin:0 0 12px">Kostenlos <span style="color:var(--accent-text)">starten.</span></p>
+          <p style="font-size:20px;line-height:1.6;color:var(--ink-72);margin:0 auto;max-width:44ch">Bis zu 50 Kundenkarten dauerhaft kostenlos. Danach ab {LABEL.entry} im Monat, keine Einrichtungsgebühr, monatlich kündbar. Kein Kleingedrucktes.</p>
         </div>
       </section>
 
@@ -717,7 +718,7 @@ const selectChevron = `background-image:url('data:image/svg+xml,%3Csvg xmlns=%22
               { href: '/karten/',     t: 'Alle Kartentypen',       d: 'Stempelkarte, Punktekarte, 10er-Karte, Gutschein, Mitgliedskarte, Cashback und Coupon im Vergleich.' },
               { href: '/cafe/',       t: 'Stempelkarte fürs Café', d: 'Das klassische Modell: Stempel pro Besuch, Prämie nach der vollen Karte, direkt im Wallet.' },
               { href: '/funktionen/', t: 'Funktionen',             d: 'Push-Nachrichten, Geo-Push am Laden, Google-Bewertungen sammeln, Empfehlungsprogramm, Statistik.' },
-              { href: '/preise/',     t: 'Preise',                 d: '29 € im Monat für bis zu drei Standorte, 90 Tage kostenlos, monatlich kündbar.' },
+              { href: '/preise/',     t: 'Preise',                 d: `Kostenlos starten, danach ab ${LABEL.entry} im Monat für einen Standort, monatlich kündbar.` },
             ].map(k => (
               <a href={k.href} style="display:block;background:var(--v2-paper);border:1px solid var(--border);border-radius:var(--radius-md);padding:22px 22px 24px;text-decoration:none;color:var(--v2-ink)">
                 <h3 style="font-family:var(--font-serif);font-weight:600;font-size:20px;line-height:1.2;margin:0 0 8px">{k.t} <span aria-hidden="true" style="color:var(--accent)">→</span></h3>
@@ -757,7 +758,7 @@ const selectChevron = `background-image:url('data:image/svg+xml,%3Csvg xmlns=%22
             <h2 style="font-family:var(--font-serif);font-weight:600;font-size:clamp(30px,4.6vw,50px);line-height:1.05;letter-spacing:-0.015em;margin:0 0 18px">Erzähl uns von deinem Laden.</h2>
             <p style="font-size:20px;line-height:1.6;color:var(--ink-72);margin:0 0 20px;max-width:42ch">Drei Felder, zwei Minuten. Wir bauen deine Karte und du hast sie – kostenlos – noch morgen in der Hand.</p>
             <div style="display:flex;flex-wrap:wrap;gap:10px 18px;font-family:var(--font-mono);font-size:14px;letter-spacing:0.04em;color:var(--ink-56)">
-              <span>90 Tage kostenlos</span><span class="bk-dot" aria-hidden="true" style="color:var(--accent)">·</span><span>keine Kreditkarte</span><span class="bk-dot" aria-hidden="true" style="color:var(--accent)">·</span><span>live in 24 h</span>
+              <span>Kostenlos starten</span><span class="bk-dot" aria-hidden="true" style="color:var(--accent)">·</span><span>keine Kreditkarte</span><span class="bk-dot" aria-hidden="true" style="color:var(--accent)">·</span><span>live in 24 h</span>
             </div>
           </div>
 
@@ -869,7 +870,7 @@ const selectChevron = `background-image:url('data:image/svg+xml,%3Csvg xmlns=%22
     <!-- ======================= STICKY MOBILE CTA ======================= -->
     <div id="bk-sticky" class="bk-sticky" style="position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(246,241,232,0.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--border);padding:12px 16px;align-items:center;gap:14px;box-shadow:0 -6px 20px rgba(26,20,16,0.10)">
       <div style="flex:1;line-height:1.2">
-        <div style="font-weight:600;font-size:15px">90 Tage kostenlos</div>
+        <div style="font-weight:600;font-size:15px">Kostenlos starten</div>
         <div style="font-size:14px;color:var(--ink-56)">keine Kreditkarte · live in 24 h</div>
       </div>
       <button type="button" class="bk-btn bk-btn--md" data-scroll-to-form>Demo-Karte ins Wallet holen</button>

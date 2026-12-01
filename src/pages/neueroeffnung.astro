@@ -1,0 +1,257 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import Navbar from '../components/Navbar.astro'
+import Footer from '../components/Footer.astro'
+import Icon from '../components/icons/TrustIcons.astro'
+import LeadFormInline from '../components/LeadFormInline.astro'
+
+const components = [
+  {
+    title: 'Website',
+    desc: 'Individuelle Seite mit Speisekarte, Öffnungszeiten, Anfahrt und Reservierung. Mobil optimiert, schnell, DSGVO-konform.',
+  },
+  {
+    title: 'Google Business + Apple Business Connect',
+    desc: 'Einrichtung und Verifizierung, damit du auf Google Maps und Apple Maps gefunden wirst — mit Fotos, Zeiten und Menü-Link.',
+  },
+  {
+    title: 'Digitale Speisekarte',
+    desc: 'Auch per QR-Code am Tisch. Preise und Gerichte änderst du selbst, ohne Neudruck.',
+  },
+  {
+    title: 'Fotos, 360°-Fotos & VR-Tour',
+    desc: 'Professionelle Aufnahmen deiner Location und ein 360°-Rundgang, den Gäste vor dem Besuch erkunden.',
+  },
+  {
+    title: 'Digitales Kundenbindungsprogramm',
+    desc: 'Digitale Bonuskarte in Apple & Google Wallet: Stempel, Push-Nachrichten und Google-Bewertungen — ohne App-Download.',
+  },
+  {
+    title: 'Follower- & Review-Management + Akquise',
+    desc: 'Laufende Betreuung: Bewertungen im Blick, Social Media bespielt, neue Gäste angesprochen.',
+  },
+]
+
+const faq = [
+  {
+    q: 'Für wen ist das Angebot?',
+    a: 'Für neu eröffnete Restaurants, Cafés und Bars — und für Betriebe, die kurz vor der Eröffnung stehen und ihren digitalen Auftritt von Anfang an richtig aufstellen wollen.',
+  },
+  {
+    q: 'Was kostet es?',
+    a: '450 € einmalig für die Einrichtung, danach 29 € im Monat für die laufende Betreuung. Keine versteckten Kosten.',
+  },
+  {
+    q: 'Wo seid ihr unterwegs?',
+    a: 'In ganz NRW — von Köln und Düsseldorf über Bonn, Essen und Dortmund bis Aachen, Münster und Wuppertal. Sag uns, wo dein Laden steht; die Details klären wir im Gespräch.',
+  },
+  {
+    q: 'Wie lange dauert die Einrichtung?',
+    a: 'Den genauen Ablauf legen wir im Erstgespräch fest — er hängt davon ab, was schon steht (Domain, Fotos, Speisekarte).',
+  },
+  {
+    q: 'Brauche ich eine eigene Domain?',
+    a: 'Nein. Wenn du noch keine hast, richten wir eine ein. Wenn du eine hast, nutzen wir sie weiter.',
+  },
+  {
+    q: 'Kann ich einzelne Bausteine weglassen?',
+    a: 'Das Paket ist als Ganzes gedacht, weil die Bausteine aufeinander aufbauen. Sprich uns an, wenn du einen Teil schon hast — wir passen das Angebot im Gespräch an.',
+  },
+  {
+    q: 'Ist die Bonuskarte monatlich kündbar?',
+    a: 'Ja. Die 29 € im Monat sind monatlich kündbar, keine Mindestlaufzeit. Die Einrichtung wird einmalig berechnet.',
+  },
+]
+---
+
+<BaseLayout
+  title="Neueröffnung in NRW: Website, Google & Bonuskarte für dein Restaurant | bonuskarte.digital"
+  description="Neu eröffnet in NRW? Website, Google Business, digitale Speisekarte, 360°-Fotos, Bonuskarte und Review-Management aus einer Hand. 450 € einmalig, danach 29 € im Monat."
+  stickyCtaHref="#anfrage"
+  alternates={[
+    { hreflang: 'de', href: 'https://bonuskarte.digital/neueroeffnung/' },
+    { hreflang: 'x-default', href: 'https://bonuskarte.digital/neueroeffnung/' },
+  ]}
+>
+  <Navbar ctaHref="#anfrage" ctaLabel="Angebot anfragen" />
+
+  <!-- ── HERO ─────────────────────────────────────────────────── -->
+  <section class="relative bg-paper overflow-hidden pt-32 pb-16 px-5 sm:px-8">
+    <div class="absolute inset-0 bg-grid-ink"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-amber rounded-full blur-[200px] opacity-5 pointer-events-none"></div>
+
+    <div class="relative max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-3 border border-amber/50 px-4 py-2 mb-8">
+        <span class="w-1 h-1 bg-amber animate-pulse-slow"></span>
+        <span class="text-amber-text text-xs font-normal tracking-[0.3em] uppercase">
+          Für neue Gastro in NRW
+        </span>
+      </div>
+
+      <h1 class="text-5xl sm:text-6xl leading-[1.05] tracking-tight mb-6 text-ink font-bold">
+        Neu eröffnet?<br />
+        <span class="text-amber-text">Dann fehlt nur noch das Digitale.</span>
+      </h1>
+      <p class="text-ink text-lg font-medium leading-relaxed max-w-xl mb-6">
+        Website, Google & Apple Business, digitale Speisekarte, Fotos und VR-Tour,
+        Bonuskarte und laufende Betreuung — aus einer Hand, zum Festpreis.
+        Für neue Restaurants, Cafés und Bars in ganz NRW.
+      </p>
+
+      <p class="text-ink/70 text-xs font-medium tracking-wide mb-10">
+        Köln · Düsseldorf · Bonn · Essen · Dortmund · Aachen · Münster · Wuppertal
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+        <a href="#anfrage"
+          class="group inline-flex items-center gap-3 bg-amber hover:bg-amber-hover text-black px-8 py-4 text-xs font-bold tracking-[0.2em] uppercase transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-text">
+          Angebot anfragen
+          <svg class="w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </a>
+        <p class="text-ink/70 text-sm font-normal">
+          <strong class="text-ink">450 €</strong> einmalig · danach <strong class="text-ink">29 €</strong> im Monat
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CHECKLISTE ───────────────────────────────────────────── -->
+  <section class="py-12 sm:py-16 px-5 sm:px-8 bg-paper border-t border-ink/15">
+    <div class="max-w-5xl mx-auto">
+      <div class="max-w-2xl mb-10">
+        <p class="text-amber-text text-xs tracking-[0.3em] uppercase mb-3">Die Eröffnungs-Checkliste</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-ink tracking-tight mb-4">
+          Alles, was (d)ein neuer Laden braucht.
+        </h2>
+        <p class="text-ink/70 text-base leading-relaxed">
+          Sechs Bausteine, die zusammenspielen: gefunden werden, überzeugen, wiederkommen.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-8">
+        {components.map(c => (
+          <div class="flex items-start gap-4">
+            <span class="flex-shrink-0 mt-0.5 w-7 h-7 border border-amber/60 flex items-center justify-center">
+              <Icon name="check-circle" class="w-4 h-4 text-amber-text" />
+            </span>
+            <div>
+              <h3 class="text-ink font-semibold text-lg mb-1">{c.title}</h3>
+              <p class="text-ink/80 text-sm leading-relaxed">{c.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PREIS ────────────────────────────────────────────────── -->
+  <section class="py-12 sm:py-16 px-5 sm:px-8 bg-paper border-t border-ink/15">
+    <div class="max-w-3xl mx-auto">
+      <div class="border border-ink/20 p-8 sm:p-10">
+        <p class="text-amber-text text-xs tracking-[0.3em] uppercase mb-3">Festpreis</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-ink tracking-tight mb-8">
+          Ein Preis für alles.
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+          <div>
+            <div class="flex items-baseline gap-2 mb-2">
+              <span class="text-5xl font-black text-ink">450 €</span>
+              <span class="text-sm text-ink/60">einmalig</span>
+            </div>
+            <p class="text-ink/80 text-sm leading-relaxed">
+              Einrichtung: Website, Google & Apple Business, Speisekarte,
+              Foto-/360°-Produktion und Karten-Setup.
+            </p>
+          </div>
+          <div>
+            <div class="flex items-baseline gap-2 mb-2">
+              <span class="text-5xl font-black text-ink">29 €</span>
+              <span class="text-sm text-ink/60">/ Monat</span>
+            </div>
+            <p class="text-ink/80 text-sm leading-relaxed">
+              Laufende Betreuung: Bonuskarte, Push-Nachrichten,
+              Follower- & Review-Management, Akquise. Monatlich kündbar.
+            </p>
+          </div>
+        </div>
+
+        <p class="text-ink/70 text-xs mt-8">
+          Alle Preise inkl. MwSt. · Keine Mindestlaufzeit · Keine versteckten Kosten
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABLAUF ───────────────────────────────────────────────── -->
+  <section class="py-12 sm:py-16 px-5 sm:px-8 bg-paper border-t border-ink/15">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold text-ink tracking-tight mb-10">
+        So läuft's
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+        {[
+          { n: '1', t: 'Gespräch', d: 'Wir klären, was du schon hast und was fehlt. Du bekommst ein konkretes Angebot.' },
+          { n: '2', t: 'Einrichtung', d: 'Website, Listings, Speisekarte, Fotos und Bonuskarte entstehen — du lieferst Logo und Inhalte.' },
+          { n: '3', t: 'Live & Betreuung', d: 'Alles geht live. Danach kümmern wir uns laufend um Karte, Bewertungen und neue Gäste.' },
+        ].map(s => (
+          <div class="border-t-2 border-amber/60 pt-5">
+            <p class="text-amber-text text-xs tracking-[0.3em] uppercase mb-2">Schritt {s.n}</p>
+            <h3 class="text-ink font-semibold text-lg mb-2">{s.t}</h3>
+            <p class="text-ink/80 text-sm leading-relaxed">{s.d}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ─────────────────────────────────────────────────── -->
+  <section class="py-12 sm:py-16 px-5 sm:px-8 bg-paper border-t border-ink/15">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold text-ink tracking-tight mb-10">
+        Häufige Fragen
+      </h2>
+
+      <div class="space-y-px">
+        {faq.map(item => (
+          <div class="border border-ink/20 p-6">
+            <p class="text-ink text-sm font-semibold mb-2">{item.q}</p>
+            <p class="text-ink/80 text-sm leading-relaxed">{item.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <LeadFormInline
+    source="neueroeffnung"
+    heading="Erzähl uns von deiner Eröffnung."
+    subline="Betrieb, Branche, Name, Kontakt. Wir melden uns mit einem konkreten Angebot innerhalb von 24 Stunden."
+  />
+
+  <!-- ── FINAL CTA ───────────────────────────────────────────── -->
+  <section class="py-12 sm:py-16 px-5 sm:px-8 bg-paper border-t border-ink/30 relative overflow-hidden">
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-amber rounded-full blur-[150px] opacity-5"></div>
+    <div class="relative max-w-2xl mx-auto text-center">
+      <p class="text-amber-text text-xs tracking-[0.4em] uppercase mb-6">Kein Risiko</p>
+      <h2 class="text-4xl sm:text-5xl font-medium text-ink tracking-tight mb-2">
+        Erst reden,
+      </h2>
+      <h2 class="text-4xl sm:text-5xl font-bold text-ink tracking-tight mb-10">
+        dann entscheiden.
+      </h2>
+      <a href="#anfrage"
+        class="group inline-flex items-center gap-3 bg-amber hover:bg-amber-hover text-black px-10 py-5 text-xs font-bold tracking-[0.25em] uppercase transition-all focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-text">
+        Angebot anfragen
+        <svg class="w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <Footer />
+</BaseLayout>
