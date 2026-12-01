@@ -212,7 +212,7 @@ export default function LeadFormFr({ niche, arr }: Props) {
           </>
         ) : (
           <>
-            Tester 90 jours gratuitement
+            Commencer gratuitement
             <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"/>
             </svg>
@@ -241,7 +241,7 @@ export default function LeadFormFr({ niche, arr }: Props) {
       </a>
 
       <p className="text-xs tracking-widest uppercase text-center text-ink/40">
-        Sans engagement · Sans carte bancaire · 90 jours offerts
+        Sans engagement · Sans carte bancaire · Démarrage gratuit
       </p>
     </form>
   )

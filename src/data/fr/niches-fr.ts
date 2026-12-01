@@ -38,15 +38,15 @@ export const nichesFr: NicheDataFr[] = [
     fomoKey: 'boulangerie',
     label: 'Boulangerie',
     emoji: '🥖',
-    seoTitle: 'Carte de fidélité pour boulangerie à {arr} ({cp}) – 90 jours offerts | bonuskarte.digital',
-    seoDescription: 'Programme de fidélité numérique pour votre boulangerie à {arr}. Carte dématérialisée dans Apple & Google Wallet, sans application à télécharger. 90 jours gratuits.',
+    seoTitle: 'Carte de fidélité pour boulangerie à {arr} ({cp}) – Démarrage gratuit | bonuskarte.digital',
+    seoDescription: 'Programme de fidélité numérique pour votre boulangerie à {arr}. Carte dématérialisée dans Apple & Google Wallet, sans application à télécharger. Démarrage gratuit.',
     heroCopy: {
       eyebrow: 'Boulangeries à {arr}',
       headlineLight: 'Fidélisez vos clients du matin.',
       headlineBold: 'Votre boulangerie à {arr}.',
       bodyText: 'Chaque matin, vos clients choisissent leur boulangerie par habitude. Faites de votre établissement leur premier réflexe — avec une carte de fidélité numérique directement dans leur smartphone, sans aucune application à télécharger.',
       fomoText: '{fomoCount} boulangeries à {arr} l\'utilisent déjà.',
-      ctaLabel: 'Tester 90 jours gratuitement',
+      ctaLabel: 'Commencer gratuitement',
     },
     arguments: [
       {
@@ -71,15 +71,15 @@ export const nichesFr: NicheDataFr[] = [
     fomoKey: 'cafe',
     label: 'Café / Salon de thé',
     emoji: '☕',
-    seoTitle: 'Carte de fidélité pour café à {arr} ({cp}) – 90 jours offerts | bonuskarte.digital',
-    seoDescription: 'Programme de fidélité numérique pour votre café ou salon de thé à {arr}. Fidélisez vos habitués avec Apple & Google Wallet, sans application. 90 jours gratuits.',
+    seoTitle: 'Carte de fidélité pour café à {arr} ({cp}) – Démarrage gratuit | bonuskarte.digital',
+    seoDescription: 'Programme de fidélité numérique pour votre café ou salon de thé à {arr}. Fidélisez vos habitués avec Apple & Google Wallet, sans application. Démarrage gratuit.',
     heroCopy: {
       eyebrow: 'Cafés & salons de thé à {arr}',
       headlineLight: 'Plus de clients réguliers.',
       headlineBold: 'Votre café à {arr}.',
       bodyText: 'La fidélisation client est le premier levier de rentabilité pour un café. Avec une carte de fidélité numérique dans le Wallet de vos clients, transformez chaque passage en visite régulière — sans papier, sans application.',
       fomoText: '{fomoCount} cafés à {arr} l\'utilisent déjà.',
-      ctaLabel: 'Tester 90 jours gratuitement',
+      ctaLabel: 'Commencer gratuitement',
     },
     arguments: [
       {
@@ -104,15 +104,15 @@ export const nichesFr: NicheDataFr[] = [
     fomoKey: 'restaurant',
     label: 'Restaurant',
     emoji: '🍽️',
-    seoTitle: 'Carte de fidélité pour restaurant à {arr} ({cp}) – 90 jours offerts | bonuskarte.digital',
-    seoDescription: 'Programme de fidélité numérique pour votre restaurant à {arr}. Remplissez vos tables avec Apple & Google Wallet, sans application. 90 jours gratuits.',
+    seoTitle: 'Carte de fidélité pour restaurant à {arr} ({cp}) – Démarrage gratuit | bonuskarte.digital',
+    seoDescription: 'Programme de fidélité numérique pour votre restaurant à {arr}. Remplissez vos tables avec Apple & Google Wallet, sans application. Démarrage gratuit.',
     heroCopy: {
       eyebrow: 'Restaurants à {arr}',
       headlineLight: 'Des tables pleines.',
       headlineBold: 'Des habitués à {arr}.',
       bodyText: 'Des centaines de restaurants se disputent les mêmes clients à {arr}. Faites revenir les vôtres avec un programme de fidélité dématérialisé, directement dans leur smartphone — sans application à télécharger, sans carte papier à perdre.',
       fomoText: '{fomoCount} restaurants à {arr} l\'utilisent déjà.',
-      ctaLabel: 'Tester 90 jours gratuitement',
+      ctaLabel: 'Commencer gratuitement',
     },
     arguments: [
       {
@@ -137,15 +137,15 @@ export const nichesFr: NicheDataFr[] = [
     fomoKey: 'coiffeur',
     label: 'Coiffeur',
     emoji: '💈',
-    seoTitle: 'Carte de fidélité pour coiffeur à {arr} ({cp}) – 90 jours offerts | bonuskarte.digital',
-    seoDescription: 'Programme de fidélité numérique pour votre salon de coiffure à {arr}. Fidélisez vos clients récurrents avec Apple & Google Wallet, sans application. 90 jours gratuits.',
+    seoTitle: 'Carte de fidélité pour coiffeur à {arr} ({cp}) – Démarrage gratuit | bonuskarte.digital',
+    seoDescription: 'Programme de fidélité numérique pour votre salon de coiffure à {arr}. Fidélisez vos clients récurrents avec Apple & Google Wallet, sans application. Démarrage gratuit.',
     heroCopy: {
       eyebrow: 'Coiffeurs & barbiers à {arr}',
       headlineLight: 'Agenda complet.',
       headlineBold: 'Votre salon à {arr}.',
       bodyText: 'Vos clients reviennent toutes les 4 à 6 semaines. Avec une carte de fidélité numérique dans leur Wallet, assurez-vous qu\'ils pensent à vous avant tout autre salon du quartier — sans inscription, sans application.',
       fomoText: '{fomoCount} coiffeurs à {arr} l\'utilisent déjà.',
-      ctaLabel: 'Tester 90 jours gratuitement',
+      ctaLabel: 'Commencer gratuitement',
     },
     arguments: [
       {
@@ -170,15 +170,15 @@ export const nichesFr: NicheDataFr[] = [
     fomoKey: 'kebab',
     label: 'Kebab',
     emoji: '🥙',
-    seoTitle: 'Carte de fidélité pour kebab à {arr} ({cp}) – 90 jours offerts | bonuskarte.digital',
-    seoDescription: 'Programme de fidélité numérique pour votre kebab à {arr}. Devenez l\'adresse incontournable du quartier avec Apple & Google Wallet, sans application. 90 jours gratuits.',
+    seoTitle: 'Carte de fidélité pour kebab à {arr} ({cp}) – Démarrage gratuit | bonuskarte.digital',
+    seoDescription: 'Programme de fidélité numérique pour votre kebab à {arr}. Devenez l\'adresse incontournable du quartier avec Apple & Google Wallet, sans application. Démarrage gratuit.',
     heroCopy: {
       eyebrow: 'Kebabs à {arr}',
       headlineLight: 'Devenez l\'adresse du quartier.',
       headlineBold: 'Votre kebab à {arr}.',
       bodyText: 'Il y a des dizaines de kebabs à {arr}. Faites en sorte que vos clients reviennent toujours chez vous — avec une carte de fidélité numérique directement dans leur smartphone. Un regard sur leur téléphone, et c\'est votre enseigne qu\'ils choisissent.',
       fomoText: '{fomoCount} kebabs à {arr} l\'utilisent déjà.',
-      ctaLabel: 'Tester 90 jours gratuitement',
+      ctaLabel: 'Commencer gratuitement',
     },
     arguments: [
       {
@@ -203,15 +203,15 @@ export const nichesFr: NicheDataFr[] = [
     fomoKey: 'pizzeria',
     label: 'Pizzeria',
     emoji: '🍕',
-    seoTitle: 'Carte de fidélité pour pizzeria à {arr} ({cp}) – 90 jours offerts | bonuskarte.digital',
-    seoDescription: 'Programme de fidélité numérique pour votre pizzeria à {arr}. Plus de commandes régulières avec Apple & Google Wallet, sans application. 90 jours gratuits.',
+    seoTitle: 'Carte de fidélité pour pizzeria à {arr} ({cp}) – Démarrage gratuit | bonuskarte.digital',
+    seoDescription: 'Programme de fidélité numérique pour votre pizzeria à {arr}. Plus de commandes régulières avec Apple & Google Wallet, sans application. Démarrage gratuit.',
     heroCopy: {
       eyebrow: 'Pizzerias à {arr}',
       headlineLight: 'Plus de commandes.',
       headlineBold: 'Votre pizzeria à {arr}.',
       bodyText: 'La pizza, il y en a à tous les coins de rue à {arr}. Faites en sorte que vos clients commandent toujours chez vous — sur place ou à emporter — grâce à une carte de fidélité numérique dans leur Wallet.',
       fomoText: '{fomoCount} pizzerias à {arr} l\'utilisent déjà.',
-      ctaLabel: 'Tester 90 jours gratuitement',
+      ctaLabel: 'Commencer gratuitement',
     },
     arguments: [
       {
@@ -236,15 +236,15 @@ export const nichesFr: NicheDataFr[] = [
     fomoKey: 'glacier',
     label: 'Glacier',
     emoji: '🍦',
-    seoTitle: 'Carte de fidélité pour glacier à {arr} ({cp}) – 90 jours offerts | bonuskarte.digital',
-    seoDescription: 'Programme de fidélité numérique pour votre glacier à {arr}. Fidélisez vos clients avec Apple & Google Wallet, sans application. 90 jours gratuits.',
+    seoTitle: 'Carte de fidélité pour glacier à {arr} ({cp}) – Démarrage gratuit | bonuskarte.digital',
+    seoDescription: 'Programme de fidélité numérique pour votre glacier à {arr}. Fidélisez vos clients avec Apple & Google Wallet, sans application. Démarrage gratuit.',
     heroCopy: {
       eyebrow: 'Glaciers à {arr}',
       headlineLight: 'Chaque boule compte.',
       headlineBold: 'Votre glacier à {arr}.',
       bodyText: 'Avec une carte de fidélité numérique, vos clients reviennent toujours vers vous pour la prochaine glace — directement dans leur smartphone, sans papier, sans application à télécharger.',
       fomoText: '{fomoCount} glaciers à {arr} l\'utilisent déjà.',
-      ctaLabel: 'Tester 90 jours gratuitement',
+      ctaLabel: 'Commencer gratuitement',
     },
     arguments: [
       {
@@ -269,15 +269,15 @@ export const nichesFr: NicheDataFr[] = [
     fomoKey: 'fleuriste',
     label: 'Fleuriste',
     emoji: '💐',
-    seoTitle: 'Carte de fidélité pour fleuriste à {arr} ({cp}) – 90 jours offerts | bonuskarte.digital',
-    seoDescription: 'Programme de fidélité numérique pour votre fleuriste à {arr}. Fidélisez vos clients réguliers avec Apple & Google Wallet, sans application. 90 jours gratuits.',
+    seoTitle: 'Carte de fidélité pour fleuriste à {arr} ({cp}) – Démarrage gratuit | bonuskarte.digital',
+    seoDescription: 'Programme de fidélité numérique pour votre fleuriste à {arr}. Fidélisez vos clients réguliers avec Apple & Google Wallet, sans application. Démarrage gratuit.',
     heroCopy: {
       eyebrow: 'Fleuristes à {arr}',
       headlineLight: 'Des clients qui reviennent.',
       headlineBold: 'Votre fleuriste à {arr}.',
       bodyText: 'Les occasions de s\'offrir ou d\'offrir des fleurs sont nombreuses — mais encore faut-il que vos clients pensent à votre boutique. Avec une carte de fidélité numérique dans leur Wallet, votre enseigne est toujours présente au bon moment.',
       fomoText: '{fomoCount} fleuristes à {arr} l\'utilisent déjà.',
-      ctaLabel: 'Tester 90 jours gratuitement',
+      ctaLabel: 'Commencer gratuitement',
     },
     arguments: [
       {
@@ -302,15 +302,15 @@ export const nichesFr: NicheDataFr[] = [
     fomoKey: 'salle_de_sport',
     label: 'Salle de sport',
     emoji: '🏋️',
-    seoTitle: 'Carte de fidélité pour salle de sport à {arr} ({cp}) – 90 jours offerts | bonuskarte.digital',
-    seoDescription: 'Programme de fidélité numérique pour votre salle de sport à {arr}. Carte membre dans Apple & Google Wallet, sans application. 90 jours gratuits.',
+    seoTitle: 'Carte de fidélité pour salle de sport à {arr} ({cp}) – Démarrage gratuit | bonuskarte.digital',
+    seoDescription: 'Programme de fidélité numérique pour votre salle de sport à {arr}. Carte membre dans Apple & Google Wallet, sans application. Démarrage gratuit.',
     heroCopy: {
       eyebrow: 'Salles de sport à {arr}',
       headlineLight: 'Plus de membres actifs.',
       headlineBold: 'Votre salle à {arr}.',
       bodyText: 'La carte membre numérique de votre salle directement dans le Wallet de vos adhérents. Fini les cartes plastique oubliées à la maison — votre accueil devient plus fluide, et vos membres restent engagés.',
       fomoText: '{fomoCount} salles de sport à {arr} l\'utilisent déjà.',
-      ctaLabel: 'Tester 90 jours gratuitement',
+      ctaLabel: 'Commencer gratuitement',
     },
     arguments: [
       {
@@ -335,15 +335,15 @@ export const nichesFr: NicheDataFr[] = [
     fomoKey: 'institut_de_beaute',
     label: 'Institut de beauté',
     emoji: '💅',
-    seoTitle: 'Carte de fidélité pour institut de beauté à {arr} ({cp}) – 90 jours offerts | bonuskarte.digital',
-    seoDescription: 'Programme de fidélité numérique pour votre institut de beauté à {arr}. Fidélisez vos clientes avec Apple & Google Wallet, sans application. 90 jours gratuits.',
+    seoTitle: 'Carte de fidélité pour institut de beauté à {arr} ({cp}) – Démarrage gratuit | bonuskarte.digital',
+    seoDescription: 'Programme de fidélité numérique pour votre institut de beauté à {arr}. Fidélisez vos clientes avec Apple & Google Wallet, sans application. Démarrage gratuit.',
     heroCopy: {
       eyebrow: 'Instituts de beauté à {arr}',
       headlineLight: 'Des clientes fidèles.',
       headlineBold: 'Votre institut à {arr}.',
       bodyText: 'Vos clientes reviennent régulièrement — soin du visage, épilation, onglerie. Récompensez cette fidélité avec une carte de fidélité numérique élégante, directement dans leur Wallet, sans application à télécharger.',
       fomoText: '{fomoCount} instituts de beauté à {arr} l\'utilisent déjà.',
-      ctaLabel: 'Tester 90 jours gratuitement',
+      ctaLabel: 'Commencer gratuitement',
     },
     arguments: [
       {

@@ -75,7 +75,7 @@ export const BLOG_UI: Record<'fr' | 'en', {
     relatedAll: 'Tous →',
     ctaEyebrow: 'Pour votre commerce',
     ctaTitle: 'Prêt pour votre carte de fidélité numérique ?',
-    ctaText: '90 jours gratuits. Sans carte bancaire. Fonctionne sur chaque smartphone.',
+    ctaText: 'Démarrage gratuit. Sans carte bancaire. Fonctionne sur chaque smartphone.',
     ctaButton: 'Commencer gratuitement',
     authorHeading: "À propos de l'auteur",
     authorRole: 'Fondateur bonuskarte.digital',

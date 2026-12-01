@@ -12,12 +12,12 @@ export function getStaticPaths() {
 const { arr } = Astro.params
 const data = getArrondissement(arr) ?? fallbackArrondissement
 
-const trustItems = ['✅ 90 jours gratuits', '🔒 RGPD', '⚡ En ligne en 24h', '📱 Apple & Google Wallet']
+const trustItems = ['✅ Démarrage gratuit', '🔒 RGPD', '⚡ En ligne en 24h', '📱 Apple & Google Wallet']
 ---
 
 <BaseLayout
   title={`Carte de fidélité numérique à ${data.name} (${data.cp}) | bonuskarte.digital`}
-  description={`Fidélisez vos clients dans le ${data.arrLong} (${data.cp}). Choisissez votre secteur et démarrez 90 jours gratuits — Apple & Google Wallet, sans application.`}
+  description={`Fidélisez vos clients dans le ${data.arrLong} (${data.cp}). Choisissez votre secteur et démarrez gratuitement — Apple & Google Wallet, sans application.`}
   lang="fr"
   locale="fr_FR"
 >
