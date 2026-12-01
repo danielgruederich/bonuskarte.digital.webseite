@@ -137,6 +137,6 @@ Der Discounter kann beim Preis gewinnen. Aber er kann nicht stempeln. Er kann ke
 
 Das können nur Sie.
 
-**bonuskarte.digital** – 90 Tage kostenlos testen, in 24 Stunden live.
+**bonuskarte.digital** – kostenlos testen, in 24 Stunden live.
 
 [Jetzt kostenlos starten →](/koeln/nippes/baeckerei/)

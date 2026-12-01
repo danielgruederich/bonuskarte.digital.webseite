@@ -17,7 +17,7 @@ faqItems:
   - q: "Wie wird Betrug bei digitalen Stempelkarten verhindert?"
     a: "Jeder digitale Stempel ist verschlüsselt und an das Gerät des Kunden gebunden. Ein Stempel kann nicht nachträglich manuell eingetragen werden, und eine Karte lässt sich nicht kopieren oder weitergeben."
   - q: "Was kostet die Umstellung auf eine digitale Stempelkarte?"
-    a: "Die Druckkosten für Papierkarten fallen weg. bonuskarte.digital kostet nach dem 90-tägigen Testzeitraum ab 29 Euro pro Monat. Es gibt keine Einrichtungsgebühr, keinen Vertrag mit langer Laufzeit und du kannst jederzeit kündigen."
+    a: "Die Druckkosten für Papierkarten fallen weg. bonuskarte.digital kostet nach der kostenlosen Stufe ab 10 Euro pro Monat. Es gibt keine Einrichtungsgebühr, keinen Vertrag mit langer Laufzeit und du kannst jederzeit kündigen."
 ---
 
 **Kurz zusammengefasst:** Papier-Stempelkarten kosten wenig, bringen aber auch wenig – digitale Karten liegen dauerhaft im Wallet, schicken Push-Nachrichten und zeigen dir wann Kunden zuletzt da waren.
@@ -61,7 +61,7 @@ Gerade in belebten Kölner Vierteln wie Ehrenfeld, Nippes oder der Südstadt kom
 | Kundendaten | Keine | Optional (E-Mail, Name) |
 | Standortbasierte Erinnerung | ✗ | ✓ automatisch |
 | Skalierbarkeit auf mehrere Veedel | Begrenzt | Unbegrenzt |
-| 90 Tage gratis testen | ✗ | ✓ |
+| kostenlos testen | ✗ | ✓ |
 
 ## Wann kann eine Papier-Karte in Köln noch sinnvoll sein?
 
@@ -77,7 +77,7 @@ Das sind Randgruppen. Der typische Café-Gast in Ehrenfeld, der Mittags-Stammkun
 
 Viele Kölner Betriebe, die mit **bonuskarte.digital** starten, behalten anfangs die Papier-Karte parallel. Das ist ein guter Übergang. Erfahrungsgemäß zeigen sich nach wenigen Wochen klare Tendenzen: Die digitalen Karten werden häufiger mitgenommen, öfter genutzt und häufiger eingelöst.
 
-Der Wechsel kostet keine Einführungsgebühr und keine technischen Kenntnisse. Die ersten 90 Tage sind gratis.
+Der Wechsel kostet keine Einführungsgebühr und keine technischen Kenntnisse. Der Start ist gratis.
 
 ## Häufig gestellte Fragen
 
@@ -95,10 +95,10 @@ Jeder digitale Stempel ist verschlüsselt und an das Gerät des Kunden gebunden.
 
 ### Was kostet die Umstellung auf eine digitale Stempelkarte?
 
-Die Druckkosten für Papierkarten fallen weg. bonuskarte.digital kostet nach dem 90-tägigen Testzeitraum ab 29 Euro pro Monat. Es gibt keine Einrichtungsgebühr, keinen Vertrag mit langer Laufzeit und du kannst jederzeit kündigen.
+Die Druckkosten für Papierkarten fallen weg. bonuskarte.digital kostet nach der kostenlosen Stufe ab 10 Euro pro Monat. Es gibt keine Einrichtungsgebühr, keinen Vertrag mit langer Laufzeit und du kannst jederzeit kündigen.
 
 ## Fazit
 
 Papier-Stempelkarten funktionieren – aber sie arbeiten nicht für Sie. Gerade in einer Stadt wie Köln, wo Stammkunden von Veedel zu Veedel wandern und die Konkurrenz im gleichen Block sitzt, macht der Unterschied aus. Digitale Stempelkarten über **bonuskarte.digital** sammeln Daten, senden Erinnerungen und begleiten Ihre Kölner Kunden überall hin.
 
-Die ersten 90 Tage sind gratis. Es gibt keinen besseren Zeitpunkt zum Starten – [jetzt kostenlos testen](/koeln/ehrenfeld/cafes/).
+Der Start ist gratis. Es gibt keinen besseren Zeitpunkt zum Starten – [jetzt kostenlos testen](/koeln/ehrenfeld/cafes/).

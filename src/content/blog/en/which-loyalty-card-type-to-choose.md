@@ -89,4 +89,4 @@ Many businesses combine two types — a gym with a membership card for access an
 
 ## The bottom line
 
-There's no universally "best" loyalty card — only the best fit for how your customers actually buy. Match the mechanism to your frequency, your pricing, and what you're rewarding, and the program starts working on its own. Every type here lives in Apple Wallet and Google Wallet with no app to download, and you can test whichever fits free for 90 days before committing to anything.
+There's no universally "best" loyalty card — only the best fit for how your customers actually buy. Match the mechanism to your frequency, your pricing, and what you're rewarding, and the program starts working on its own. Every type here lives in Apple Wallet and Google Wallet with no app to download, and you can test whichever fits free to start before committing to anything.

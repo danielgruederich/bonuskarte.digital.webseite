@@ -17,7 +17,7 @@ faqItems:
   - q: "Wie nutze ich die Veedel-Identität in Köln für meine Kundenbindung?"
     a: "Indem du deinen Laden als das Stammlokal des Viertels positionierst. Kölner sind stolz auf ihr Veedel und kaufen dort, wo sie sich zugehörig fühlen. Eine Stempelkarte, die auf dem Homescreen präsent ist, macht dich sichtbar, ohne dass du Werbung schalten musst."
   - q: "Was kostet mich eine digitale Stempelkarte für mein Kölner Lokal?"
-    a: "Die ersten 90 Tage sind kostenlos. Danach ab 29 Euro pro Monat, ohne Umsatzanteil und ohne versteckte Gebühren. Du zahlst eine Monatspauschale, egal wie viele Stempel vergeben werden."
+    a: "Der Start ist kostenlos. Danach ab 10 Euro pro Monat, ohne Umsatzanteil und ohne versteckte Gebühren. Du zahlst eine Monatspauschale, egal wie viele Stempel vergeben werden."
 ---
 
 In Köln ist die Gastronomieszene so lebendig wie kaum anderswo in Deutschland. Allein in Ehrenfeld gibt es mehr Cafés und Bars pro Straße als in manchen Kleinstädten insgesamt. In Nippes konkurrieren Dönerläden, Bistros und Pizzerien oft auf einem einzigen Block. Und in der Kölner Innenstadt kämpft jedes Mittagslokal täglich um dieselben Bürogäste.
@@ -98,12 +98,12 @@ Indem du deinen Laden als das Stammlokal des Viertels positionierst. Kölner sin
 
 ### Was kostet mich eine digitale Stempelkarte für mein Kölner Lokal?
 
-Die ersten 90 Tage sind kostenlos. Danach ab 29 Euro pro Monat, ohne Umsatzanteil und ohne versteckte Gebühren. Du zahlst eine Monatspauschale, egal wie viele Stempel vergeben werden.
+Der Start ist kostenlos. Danach ab 10 Euro pro Monat, ohne Umsatzanteil und ohne versteckte Gebühren. Du zahlst eine Monatspauschale, egal wie viele Stempel vergeben werden.
 
 ## Fazit
 
 Kundenbindung in der Kölner Gastronomie ist keine Raketenwissenschaft. Es braucht ein einfaches Versprechen, ein zuverlässiges System und die Bereitschaft, Kunden aktiv anzusprechen.
 
-Digitale Stempelkarten über [bonuskarte.digital](/koeln/ehrenfeld/cafes/) machen genau das möglich – ohne IT-Kenntnisse, auf jedem Smartphone, 90 Tage kostenlos.
+Digitale Stempelkarten über [bonuskarte.digital](/koeln/ehrenfeld/cafes/) machen genau das möglich – ohne IT-Kenntnisse, auf jedem Smartphone, kostenlos.
 
 Ihre Stammkunden sind bereits in Ihrem Veedel. Geben Sie ihnen einen Grund zu bleiben.

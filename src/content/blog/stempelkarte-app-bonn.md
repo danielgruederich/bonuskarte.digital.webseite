@@ -18,7 +18,7 @@ faqItems:
   - q: "Bonn ist eine Universitätsstadt mit vielen Datenschutz-sensiblen Zielgruppen. Welche Daten werden gesammelt?"
     a: "Die Grundkarte sammelt keine personenbezogenen Daten. Der Gast fügt die Karte anonym hinzu – ohne Name, E-Mail oder Telefonnummer. Der Betrieb sieht nur aggregierte Statistiken: wie viele Karten aktiv sind, wie viele Stempel vergeben wurden. Für Betriebe, die freiwillig Kundendaten erfassen möchten, gibt es eine optionale Opt-in-Funktion."
   - q: "Was kostet bonuskarte.digital und wie lange ist die Testphase?"
-    a: "Die ersten 90 Tage sind kostenlos – ohne Kreditkarte, ohne automatische Verlängerung. Das reicht, um in einem vollen Bonner Semester auszuprobieren, ob die Karte funktioniert. Danach gibt es ein transparentes Abo-Modell ohne versteckte Kosten."
+    a: "Der Start ist kostenlos – ohne Kreditkarte, ohne automatische Verlängerung. Das reicht, um in einem vollen Bonner Semester auszuprobieren, ob die Karte funktioniert. Danach gibt es ein transparentes Abo-Modell ohne versteckte Kosten."
 ---
 
 „Habt ihr eine App?" – Diese Frage hören Betreiber, die eine digitale Stempelkarte einführen wollen, von ihren Mitarbeitenden, Steuerberatern und manchmal sogar von Kunden. Die Antwort überrascht oft: Nein. Keine App. Kein App-Store-Eintrag, keine Installation, kein Update. Die Stempelkarte lebt direkt in Apple Wallet oder Google Wallet – also in der Anwendung, die auf jedem iPhone und Android-Smartphone bereits vorinstalliert ist.
@@ -93,7 +93,7 @@ Die Grundkarte sammelt keine personenbezogenen Daten. Der Gast fügt die Karte a
 
 ### Was kostet bonuskarte.digital und wie lange ist die Testphase?
 
-Die ersten 90 Tage sind kostenlos – ohne Kreditkarte, ohne automatische Verlängerung. Das reicht, um in einem vollen Bonner Semester auszuprobieren, ob die Karte funktioniert. Danach gibt es ein transparentes Abo-Modell ohne versteckte Kosten.
+Der Start ist kostenlos – ohne Kreditkarte, ohne automatische Verlängerung. Das reicht, um in einem vollen Bonner Semester auszuprobieren, ob die Karte funktioniert. Danach gibt es ein transparentes Abo-Modell ohne versteckte Kosten.
 
 ---
 

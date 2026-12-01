@@ -130,11 +130,11 @@ Die Antwort hängt von drei Fragen ab:
 
 Viele Betriebe kombinieren auch zwei Typen: Ein Fitnessstudio kann eine Mitgliedskarte für den Zugang nutzen und zusätzlich eine 10er-Karte für Personal Training anbieten.
 
-## Wie kann ich 90 Tage kostenlos testen?
+## Wie kann ich kostenlos testen?
 
 Sie wissen jetzt, welcher Kartentyp zu Ihrem Betrieb passt. Der nächste Schritt? Ausprobieren – ohne Risiko.
 
-Mit bonuskarte.digital richten wir Ihre digitale Karte innerhalb von 24 Stunden ein. Kein Vertrag, keine Einrichtungsgebühr, keine Kreditkarte nötig. 90 Tage lang kostenlos testen – und erst danach entscheiden, ob es sich lohnt.
+Mit bonuskarte.digital richten wir Ihre digitale Karte innerhalb von 24 Stunden ein. Kein Vertrag, keine Einrichtungsgebühr, keine Kreditkarte nötig. dauerhaft kostenlos testen – und erst danach entscheiden, ob es sich lohnt.
 
 **[Jetzt kostenlos starten →](/koeln/ehrenfeld/cafes/)**
 

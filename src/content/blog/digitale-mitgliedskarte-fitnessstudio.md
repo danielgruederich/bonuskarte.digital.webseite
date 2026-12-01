@@ -120,6 +120,6 @@ Jede Karte ist personalisiert und an ein Gerät gebunden. Eine Weitergabe ist te
 
 Der Umstieg von Plastik auf digital klingt nach einem großen Projekt – ist es aber nicht. Mit bonuskarte.digital ist Ihre digitale Mitgliedskarte innerhalb von 24 Stunden einsatzbereit.
 
-Kein Vertrag, keine Einrichtungsgebühr. 90 Tage kostenlos testen, mit echten Mitgliedern, im echten Betrieb. Erst danach entscheiden.
+Kein Vertrag, keine Einrichtungsgebühr. kostenlos testen, mit echten Mitgliedern, im echten Betrieb. Erst danach entscheiden.
 
 **[Jetzt kostenlos starten →](/koeln/ehrenfeld/fitnessstudio/)**

@@ -92,4 +92,4 @@ Oui. Selon Bain & Company, les clients réguliers dépensent en moyenne 67 % de 
 
 La question n'est pas vraiment « est-ce rentable ? » mais « est-ce bien exécuté ? ». Les données de Bain, Antavo et du DACH Loyalty Report 2026 montrent un potentiel élevé : coût de rétention bien inférieur à l'acquisition, effet démultiplicateur sur les profits, panier moyen plus élevé, ROI moyen de 6,2 fois. À vous de le concrétiser par une adoption simple, une équipe régulière et une récompense crédible.
 
-**Envie de vérifier ces chiffres dans votre établissement ?** [Essayez bonuskarte.digital gratuitement pendant 90 jours](/) : sans risque, sans carte bancaire.
+**Envie de vérifier ces chiffres dans votre établissement ?** [Essayez bonuskarte.digital gratuitement](/) : sans risque, sans carte bancaire.

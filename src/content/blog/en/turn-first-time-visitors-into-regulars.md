@@ -80,4 +80,4 @@ A digital card gives you a dashboard: how many first-timers came back, which wee
 
 The math is simple and it's in your favour. Roughly seven in ten first-timers vanish by default, but every visit you engineer more than doubles the odds of a lasting regular — and each regular spends far more than the new customer you'd otherwise chase. Give people a reason to return, put it somewhere they can't lose it, and remind them at the right moment. That's the entire game.
 
-A digital loyalty card does all three at once, and you can test it free for 90 days — long enough to watch your own second-visit rate climb before you decide.
+A digital loyalty card does all three at once, and you can test it for free — long enough to watch your own second-visit rate climb before you decide.

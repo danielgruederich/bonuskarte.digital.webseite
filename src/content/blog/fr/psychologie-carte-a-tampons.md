@@ -87,4 +87,4 @@ Elle les rend permanents. Une carte dans Apple Wallet ou Google Wallet ne se per
 
 Une carte à tampons n'est pas un gadget : c'est un dispositif qui active trois mécanismes psychologiques solides. En rendant la progression visible, en offrant une avance de départ et en s'appuyant sur la présence permanente du numérique, vous transformez une simple promotion en véritable habitude de retour.
 
-**Envie de voir ce qu'une carte à tampons numérique peut faire pour votre établissement ?** [Essayez bonuskarte.digital gratuitement pendant 90 jours](/) : sans risque, sans carte bancaire.
+**Envie de voir ce qu'une carte à tampons numérique peut faire pour votre établissement ?** [Essayez bonuskarte.digital gratuitement](/) : sans risque, sans carte bancaire.

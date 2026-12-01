@@ -16,7 +16,7 @@ faqItems:
   - q: "Wie lange hält der Effekt einer Stempelkarte bei einer Eisdiele in Nippes?"
     a: "Solange die Saison läuft und der Anreiz greifbar bleibt. Wer im April anfängt, hat bis September sechs Monate, um echte Stammkunden aufzubauen. Familien aus dem Blücherpark-Umfeld, die einmal gesammelt haben, kommen im nächsten Frühling gezielt zurück, weil sie den Fortschritt auf dem Handy sehen."
   - q: "Was kostet eine digitale Stempelkarte für meine Eisdiele?"
-    a: "Die ersten 90 Tage sind komplett kostenlos, kein Risiko und keine Kreditkarte nötig. Du testest mit allen Funktionen und siehst selbst, wie viele Stammkunden du in einer Saison aufbauen kannst. Danach gibt es flexible Tarife abhängig von der Kundenzahl."
+    a: "Der Start ist komplett kostenlos, kein Risiko und keine Kreditkarte nötig. Du testest mit allen Funktionen und siehst selbst, wie viele Stammkunden du in einer Saison aufbauen kannst. Danach gibt es flexible Tarife abhängig von der Kundenzahl."
   - q: "Was passiert mit Kunden, die ihre Papierstempelkarte verloren haben?"
     a: "Gar nichts, im negativen Sinne. Der gesamte Fortschritt ist weg, und der Kunde fängt von vorne an, wenn er Lust hat, oder wechselt direkt zur Eisdiele nebenan. Mit einer digitalen Karte im Handy passiert das nicht, sie kann nicht verloren gehen."
 ---
@@ -82,7 +82,7 @@ Die Einrichtung dauert keine 15 Minuten. Du brauchst kein iPad, keine Kasse, kei
 
 ## Wie viel kostet das?
 
-90 Tage lang gar nichts. Null Euro. Du testest die digitale Stempelkarte komplett kostenlos — mit allen Features, ohne Einschränkungen. Danach entscheidest du, ob es sich für dich lohnt.
+Dauerhaft gar nichts. Null Euro. Du testest die digitale Stempelkarte komplett kostenlos — mit allen Features, ohne Einschränkungen. Danach entscheidest du, ob es sich für dich lohnt.
 
 Kein Umsatzanteil. Keine versteckten Kosten. Keine Vertragsbindung.
 
@@ -106,10 +106,10 @@ Solange die Saison läuft und der Anreiz greifbar bleibt. Wer im April anfängt,
 
 ### Was kostet eine digitale Stempelkarte für meine Eisdiele?
 
-Die ersten 90 Tage sind komplett kostenlos, kein Risiko und keine Kreditkarte nötig. Du testest mit allen Funktionen und siehst selbst, wie viele Stammkunden du in einer Saison aufbauen kannst. Danach gibt es flexible Tarife abhängig von der Kundenzahl.
+Der Start ist komplett kostenlos, kein Risiko und keine Kreditkarte nötig. Du testest mit allen Funktionen und siehst selbst, wie viele Stammkunden du in einer Saison aufbauen kannst. Danach gibt es flexible Tarife abhängig von der Kundenzahl.
 
 ### Was passiert mit Kunden, die ihre Papierstempelkarte verloren haben?
 
 Gar nichts, im negativen Sinne. Der gesamte Fortschritt ist weg, und der Kunde fängt von vorne an, wenn er Lust hat, oder wechselt direkt zur Eisdiele nebenan. Mit einer digitalen Karte im Handy passiert das nicht, sie kann nicht verloren gehen.
 
-[Oder starte direkt mit deiner eigenen Karte — 90 Tage kostenlos →](/koeln/nippes/eiscafe/#demo)
+[Oder starte direkt mit deiner eigenen Karte — kostenlos →](/koeln/nippes/eiscafe/#demo)

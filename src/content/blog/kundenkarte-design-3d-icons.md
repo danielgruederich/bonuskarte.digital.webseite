@@ -114,7 +114,7 @@ Vermeide diese drei Dinge, und dein Design bleibt sauber.
 
 ## Wie testest du es mit deiner eigenen Karte?
 
-Das Beste daran: Du musst nichts davon riskieren, um es zu sehen. Mit bonuskarte.digital gestaltest du deine eigene digitale Kundenkarte, lädst deine Icons hoch und siehst sofort, wie sie im Wallet aussieht – 90 Tage lang kostenlos, ohne Vertrag, ohne Kreditkarte.
+Das Beste daran: Du musst nichts davon riskieren, um es zu sehen. Mit bonuskarte.digital gestaltest du deine eigene digitale Kundenkarte, lädst deine Icons hoch und siehst sofort, wie sie im Wallet aussieht – dauerhaft kostenlos, ohne Vertrag, ohne Kreditkarte.
 
 Schnapp dir ein 3D-Icon, das zu deinem Laden passt, und schau, wie viel hochwertiger deine Karte plötzlich wirkt.
 

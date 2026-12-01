@@ -106,4 +106,4 @@ Oui, pour une mise en place standard. La configuration du modèle prend une à d
 
 Lancer un programme de fidélité n'est plus un projet de plusieurs semaines. En une journée bien structurée, vous passez de l'idée à une carte active dans le téléphone de vos clients. L'essentiel n'est pas la technique, réglée pour vous, mais la clarté de l'offre et la constance de votre équipe à la proposer.
 
-**Prêt à lancer votre carte aujourd'hui ?** [Essayez bonuskarte.digital gratuitement pendant 90 jours](/) : sans risque, sans carte bancaire.
+**Prêt à lancer votre carte aujourd'hui ?** [Essayez bonuskarte.digital gratuitement](/) : sans risque, sans carte bancaire.

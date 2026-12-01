@@ -84,4 +84,4 @@ En gardant les opérations réellement limitées et variées. Si tout est « en 
 
 Les opérations à durée limitée sont un moyen simple et efficace de rythmer les visites, à condition de respecter deux équilibres : communiquer assez souvent, une fréquence hebdomadaire est attendue par la grande majorité des consommateurs, tout en gardant l'urgence crédible. La carte de fidélité et ses notifications push sont le canal idéal pour orchestrer ces rendez-vous au bon moment.
 
-**Envie de rythmer vos visites avec des offres à durée limitée ?** [Essayez bonuskarte.digital gratuitement pendant 90 jours](/) : sans risque, sans carte bancaire.
+**Envie de rythmer vos visites avec des offres à durée limitée ?** [Essayez bonuskarte.digital gratuitement](/) : sans risque, sans carte bancaire.

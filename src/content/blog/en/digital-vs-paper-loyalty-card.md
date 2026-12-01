@@ -18,7 +18,7 @@ faqItems:
   - q: "How is fraud prevented with digital stamp cards?"
     a: "Every digital stamp is encrypted and tied to the customer's device. A stamp can't be added manually after the fact, and a card can't be copied, screenshotted into value, or passed around. Paper punch cards, by contrast, are trivial to forge with any hole punch."
   - q: "How much does switching to a digital loyalty card cost?"
-    a: "You drop your print costs entirely. bonuskarte.digital is free for the first 90 days, then starts at a fixed monthly price with no setup fee and no long contract. You can cancel any time, so the switch carries almost no risk."
+    a: "You drop your print costs entirely. bonuskarte.digital is free to start, then starts at a fixed monthly price with no setup fee and no long contract. You can cancel any time, so the switch carries almost no risk."
 ---
 
 **In short:** Paper loyalty cards are cheap but passive — they sit in a drawer and do nothing, while digital cards live in the customer's Wallet, send reminders, and hand you real data about who comes back and when.
@@ -85,7 +85,7 @@ These are edge cases. Your typical regular already has their phone in their hand
 
 Many businesses that start with a digital card keep the paper version around for the first few weeks. That's a sensible bridge, not a failure. In practice, clear patterns show up fast: the digital cards get carried more, used more, and redeemed more — because they're always there and they remind people to come back.
 
-The switch has no setup fee and needs no technical skill. The first 90 days are free, so you can watch the difference in your own dashboard before you decide.
+The switch has no setup fee and needs no technical skill. The start is free, so you can watch the difference in your own dashboard before you decide.
 
 ## The bottom line
 

@@ -128,6 +128,6 @@ Der aufgebaute Fortschritt auf der Stempelkarte ist ein echter Anreiz, im Kiez z
 
 Berlin belohnt Betriebe, die ihre Kiez-Stammkunden ernst nehmen. Digitale Stempelkarten sind das einfachste Tool dafür – kein App-Download, kein Registrierungsformular, kein IT-Aufwand.
 
-**bonuskarte.digital** gibt Berliner Cafés eine professionelle Kundenkarte in 15 Minuten – 90 Tage kostenlos.
+**bonuskarte.digital** gibt Berliner Cafés eine professionelle Kundenkarte in 15 Minuten – kostenlos.
 
 [Jetzt kostenlos für Ihr Berliner Café starten →](/berlin/mitte/cafes/)

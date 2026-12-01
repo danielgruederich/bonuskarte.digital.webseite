@@ -106,6 +106,6 @@ Du hinterlegst deine Betriebsadresse in der Karte. Wenn ein Stammgast in der Nä
 
 In einer familiengeprägten, überschaubaren Stadt wie Hürth ist der persönliche Kontakt der wichtigste Wettbewerbsvorteil lokaler Gastrobetriebe. Digitale Stempelkarten ergänzen diesen Kontakt mit einem technischen System, das Loyalität messbar und belohnbar macht.
 
-**bonuskarte.digital** hilft Hürther Gastrobetrieben, in unter 15 Minuten loszulegen – 90 Tage kostenlos, ohne IT-Aufwand.
+**bonuskarte.digital** hilft Hürther Gastrobetrieben, in unter 15 Minuten loszulegen – kostenlos, ohne IT-Aufwand.
 
 [Jetzt kostenlos für Ihren Hürther Betrieb starten →](/huerth/huerth-mitte/cafes/)

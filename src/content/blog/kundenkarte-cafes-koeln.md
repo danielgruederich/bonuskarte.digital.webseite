@@ -79,7 +79,7 @@ Ja. Apple Wallet existiert seit iOS 6. Wer ein iPhone hat, hat Wallet. Und die E
 Nein. Sie stempeln per QR-Code-Scan mit jedem Smartphone. Kein Gerät, keine App nötig.
 
 **"Was kostet das?"**
-bonuskarte.digital ist 90 Tage kostenlos. Danach günstige Monatspauschale – kein Umsatzanteil, keine versteckten Kosten.
+bonuskarte.digital ist kostenlos. Danach günstige Monatspauschale – kein Umsatzanteil, keine versteckten Kosten.
 
 ## Fazit
 
@@ -89,7 +89,7 @@ Eine Kundenkarte für Ihr Kölner Café funktioniert dann, wenn sie:
 3. Aktiv eingeführt wird (Ansprechen, QR-Code sichtbar)
 4. Die Veedel-Identität nutzt (Stammcafé-Gefühl)
 
-**bonuskarte.digital** bietet Kölner Cafés genau das – fertig eingerichtet in unter 15 Minuten, 90 Tage kostenlos.
+**bonuskarte.digital** bietet Kölner Cafés genau das – fertig eingerichtet in unter 15 Minuten, kostenlos.
 
 [Jetzt kostenlos starten →](/koeln/innenstadt/cafes/)
 

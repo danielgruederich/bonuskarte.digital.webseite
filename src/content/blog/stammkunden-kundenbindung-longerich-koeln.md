@@ -16,7 +16,7 @@ faqItems:
   - q: "Funktioniert eine digitale Stempelkarte in einem kleinen Veedel wie Longerich?"
     a: "Gerade dort. Longerich ist kein anonymer Markt, hier kaufen Menschen bei denselben Läden, weil sie in der Nachbarschaft leben. Eine Stempelkarte passt exakt in diese Logik: Sie macht das persönliche Band sichtbar und gibt dem Kunden einen handfesten Grund, den Handschlag an der Theke fortzusetzen."
   - q: "Was kostet eine digitale Stempelkarte für meinen Laden in Longerich?"
-    a: "Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Keine Kreditkarte nötig zum Starten, kein Vertrag."
+    a: "Der Start ist kostenlos, danach ab 10 Euro im Monat. Keine Kreditkarte nötig zum Starten, kein Vertrag."
 ---
 
 ## Warum sind Stammkunden in Longerich mehr wert?
@@ -81,4 +81,4 @@ Gerade dort. Longerich ist kein anonymer Markt, hier kaufen Menschen bei denselb
 
 ### Was kostet eine digitale Stempelkarte für meinen Laden in Longerich?
 
-Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Keine Kreditkarte nötig zum Starten, kein Vertrag.
+Der Start ist kostenlos, danach ab 10 Euro im Monat. Keine Kreditkarte nötig zum Starten, kein Vertrag.

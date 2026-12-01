@@ -18,7 +18,7 @@ faqItems:
   - q: "Ist der Datenschutz bei der Wallet-Karte DSGVO-konform?"
     a: "Die Karte speichert keine persönlichen Daten außer einem anonymen Token für den Besuchsfortschritt. Kein Name, keine E-Mail-Adresse, keine Zahlungsdaten. Das ist einer der Hauptgründe, warum die Lösung gerade in Berlin gut angenommen wird."
   - q: "Was kostet die Einführung – und rechnet sie sich für ein kleines Studio?"
-    a: "bonuskarte.digital ist 90 Tage kostenlos testbar. Danach liegt der Monatsbeitrag in einem Bereich, der sich bereits ab einer Handvoll Stammschülerinnen mehr rechnet als Papier-Karten. Ein einzelner Schüler, der wegen der Karte zweimal öfter pro Monat kommt, deckt die Kosten."
+    a: "bonuskarte.digital ist kostenlos testbar. Danach liegt der Monatsbeitrag in einem Bereich, der sich bereits ab einer Handvoll Stammschülerinnen mehr rechnet als Papier-Karten. Ein einzelner Schüler, der wegen der Karte zweimal öfter pro Monat kommt, deckt die Kosten."
 ---
 
 Berlin ist Deutschlands Yoga-Hauptstadt. In Prenzlauer Berg gibt es mehr Yoga-Studios pro Straßenabschnitt als in mancher Großstadt insgesamt. In Mitte haben Boutique-Studios mit Holzboden und handgemachten Matten längst die klassischen Fitness-Ketten verdrängt. Und Kreuzberg hat seinen eigenen Vibe entwickelt: politisch, gemeinschaftsorientiert, bewusst – genau wie seine Yoga-Community.
@@ -106,7 +106,7 @@ Die Karte speichert keine persönlichen Daten außer einem anonymen Token für d
 
 ### Was kostet die Einführung – und rechnet sie sich für ein kleines Studio?
 
-bonuskarte.digital ist 90 Tage kostenlos testbar. Danach liegt der Monatsbeitrag in einem Bereich, der sich bereits ab einer Handvoll Stammschülerinnen mehr rechnet als Papier-Karten. Ein einzelner Schüler, der wegen der Karte zweimal öfter pro Monat kommt, deckt die Kosten.
+bonuskarte.digital ist kostenlos testbar. Danach liegt der Monatsbeitrag in einem Bereich, der sich bereits ab einer Handvoll Stammschülerinnen mehr rechnet als Papier-Karten. Ein einzelner Schüler, der wegen der Karte zweimal öfter pro Monat kommt, deckt die Kosten.
 
 ## Fazit
 

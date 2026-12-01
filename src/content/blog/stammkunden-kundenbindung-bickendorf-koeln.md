@@ -16,7 +16,7 @@ faqItems:
   - q: "Brauchen meine Kunden in Bickendorf eine App, um die digitale Stempelkarte zu nutzen?"
     a: "Nein. Die Karte wird direkt in Apple Wallet oder Google Wallet gespeichert, die auf jedem Smartphone bereits vorinstalliert sind. Dein Kunde scannt einmal den QR-Code an der Theke, die Karte ist sofort gespeichert."
   - q: "Was kostet eine digitale Stempelkarte für meinen Betrieb in Bickendorf?"
-    a: "Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Keine Einrichtungsgebühr, kein Vertrag, keine Kreditkarte nötig zum Starten."
+    a: "Der Start ist kostenlos, danach ab 10 Euro im Monat. Keine Einrichtungsgebühr, kein Vertrag, keine Kreditkarte nötig zum Starten."
 ---
 
 ## Warum fehlt Bickendorf der Laufkunden-Luxus?
@@ -71,4 +71,4 @@ Nein. Die Karte wird direkt in Apple Wallet oder Google Wallet gespeichert, die 
 
 ### Was kostet eine digitale Stempelkarte für meinen Betrieb in Bickendorf?
 
-Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Keine Einrichtungsgebühr, kein Vertrag, keine Kreditkarte nötig zum Starten.
+Der Start ist kostenlos, danach ab 10 Euro im Monat. Keine Einrichtungsgebühr, kein Vertrag, keine Kreditkarte nötig zum Starten.

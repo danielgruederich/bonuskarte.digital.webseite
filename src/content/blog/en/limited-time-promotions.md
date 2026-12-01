@@ -90,4 +90,4 @@ Keep the deadline real, keep the offer occasional enough to feel special, and ti
 
 A limited-time promotion works because it makes now feel different from later, using scarcity and loss aversion to convert loose intentions into visits. Keep the deadline honest, tie each offer to a real reason, send them at the weekly rhythm customers actually want, and deliver them straight to the wallet where they land instantly.
 
-Want to reach your regulars on their lock screen this weekend? [Try bonuskarte.digital free for 90 days.](/)
+Want to reach your regulars on their lock screen this weekend? [Try bonuskarte.digital free to start.](/)

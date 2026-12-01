@@ -103,7 +103,7 @@ Du bestimmst den Preis. 19 Euro für Studenten, 29 Euro für alle, 39 Euro für 
 
 **„Ich weiß nicht, ob meine Kunden das mitmachen."**
 
-Dafür gibt es den Test. 90 Tage kostenlos. Du stellst das Abo ein, erzählst deinen besten Stammkunden davon, und schaust was passiert. Wenn nach einem Monat niemand zugreift, hast du nichts verloren. Wenn 20 Leute zugreifen, hast du gerade 580 Euro Monatseinnahmen gesichert.
+Dafür gibt es den Test. kostenlos. Du stellst das Abo ein, erzählst deinen besten Stammkunden davon, und schaust was passiert. Wenn nach einem Monat niemand zugreift, hast du nichts verloren. Wenn 20 Leute zugreifen, hast du gerade 580 Euro Monatseinnahmen gesichert.
 
 ## Wie startest du die Eisflatrate in 15 Minuten?
 
@@ -121,7 +121,7 @@ Du willst sehen, wie die Community Card funktioniert? Installier dir die Testkar
 
 Und dann frag dich: Wie viele deiner Stammkunden in Sülz würden sofort zugreifen, wenn du ihnen morgen eine Eisflatrate anbietest?
 
-[Starte jetzt — 90 Tage kostenlos →](/koeln/suelz/eiscafe/#demo)
+[Starte jetzt — kostenlos →](/koeln/suelz/eiscafe/#demo)
 
 ## Häufig gestellte Fragen
 

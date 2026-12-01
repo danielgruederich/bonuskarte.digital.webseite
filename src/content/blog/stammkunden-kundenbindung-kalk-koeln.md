@@ -16,7 +16,7 @@ faqItems:
   - q: "Muss ich für eine digitale Stempelkarte in Kalk ein IT-Profi sein?"
     a: "Nein. Einrichten dauert unter zehn Minuten. Deine Kunden brauchen keine App-Installation, nur eine Handykamera zum Scannen des QR-Codes. Das war es."
   - q: "Was kostet eine digitale Stempelkarte für meinen Betrieb in Kalk?"
-    a: "Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Kein Vertrag, keine Einrichtungsgebühr."
+    a: "Der Start ist kostenlos, danach ab 10 Euro im Monat. Kein Vertrag, keine Einrichtungsgebühr."
 ---
 
 ## Welche Stammkundschaft hat Kalk wirklich?
@@ -75,5 +75,5 @@ Nein. Einrichten dauert unter zehn Minuten. Deine Kunden brauchen keine App-Inst
 
 ### Was kostet eine digitale Stempelkarte für meinen Betrieb in Kalk?
 
-Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Kein Vertrag, keine Einrichtungsgebühr.
+Der Start ist kostenlos, danach ab 10 Euro im Monat. Kein Vertrag, keine Einrichtungsgebühr.
 

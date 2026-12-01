@@ -82,7 +82,7 @@ Kurz: Jeder Kölner Betrieb, bei dem Kunden regelmäßig wiederkommen und eine k
 Nein. Apple Wallet und Google Wallet sind auf nahezu jedem Smartphone bereits vorinstalliert.
 
 **Was kostet bonuskarte.digital?**
-Die ersten 90 Tage sind vollständig kostenlos – keine Kreditkarte nötig. Danach gibt es flexible Tarife je nach Kundenzahl.
+Der Start ist vollständig kostenlos – keine Kreditkarte nötig. Danach gibt es flexible Tarife je nach Kundenzahl.
 
 **Brauche ich technisches Wissen?**
 Nein. Die Einrichtung dauert wenige Minuten. Kein Code, kein Design-Wissen nötig – ideal für Kölner Gastronomen, die sich auf ihr Kerngeschäft konzentrieren wollen.
@@ -91,4 +91,4 @@ Nein. Die Einrichtung dauert wenige Minuten. Kein Code, kein Design-Wissen nöti
 
 Digitale Stempelkarten sind die logische Weiterentwicklung eines Systems, das in Köln seit Jahrzehnten funktioniert. Mit [bonuskarte.digital](/koeln/ehrenfeld/cafes/) machen Kölner Betriebe den Schritt von der Papier-Karte zum smarten Kundenbindungs-Tool.
 
-Die ersten 90 Tage sind kostenlos. Kein Risiko, kein Aufwand – nur mehr Stammkunden in Ihrem Kölner Lokal.
+Der Start ist kostenlos. Kein Risiko, kein Aufwand – nur mehr Stammkunden in Ihrem Kölner Lokal.

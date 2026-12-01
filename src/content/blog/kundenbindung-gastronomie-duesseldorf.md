@@ -17,7 +17,7 @@ faqItems:
   - q: "Brauchen meine Gäste eine App, um die Kundenkarte zu nutzen?"
     a: "Nein. Die Karte wird direkt in Apple Wallet oder Google Wallet gespeichert. Jedes iPhone und jedes aktuelle Android-Smartphone unterstützt das, ohne Download, ohne Registrierung."
   - q: "Ab wann lohnt sich eine digitale Stempelkarte für einen Düsseldorfer Gastrobetrieb?"
-    a: "Sobald du Stammkunden hast, die du nicht verlieren willst. Die Einrichtung dauert etwa 15 Minuten, die ersten 90 Tage sind kostenlos. Ob 30 oder 300 aktive Kunden, der Aufwand bleibt gleich."
+    a: "Sobald du Stammkunden hast, die du nicht verlieren willst. Die Einrichtung dauert etwa 15 Minuten, der Start ist kostenlos. Ob 30 oder 300 aktive Kunden, der Aufwand bleibt gleich."
 ---
 
 Düsseldorf hat eine der lebendigsten Gastronomieszenen in Deutschland. Die Altstadt – von Einheimischen stolz als "längste Theke der Welt" bezeichnet – zieht täglich Tausende Besucher an. Aber zwischen Touristen-Laufkundschaft und echten Stammkunden liegt ein fundamentaler Unterschied.
@@ -109,12 +109,12 @@ Nein. Die Karte wird direkt in Apple Wallet oder Google Wallet gespeichert. Jede
 
 ### Ab wann lohnt sich eine digitale Stempelkarte für einen Düsseldorfer Gastrobetrieb?
 
-Sobald du Stammkunden hast, die du nicht verlieren willst. Die Einrichtung dauert etwa 15 Minuten, die ersten 90 Tage sind kostenlos. Ob 30 oder 300 aktive Kunden, der Aufwand bleibt gleich.
+Sobald du Stammkunden hast, die du nicht verlieren willst. Die Einrichtung dauert etwa 15 Minuten, der Start ist kostenlos. Ob 30 oder 300 aktive Kunden, der Aufwand bleibt gleich.
 
 ## Fazit: Düsseldorf belohnt Betriebe, die ihre Stammkunden kennen
 
 In einer Stadt mit hoher Gastronomiedichte und kaufkräftigem Publikum macht Kundenbindung den Unterschied zwischen einem vollen Lokal und einem leeren Tisch. Digitale Stempelkarten sind das einfachste und effektivste Tool dafür.
 
-**bonuskarte.digital** hilft Düsseldorfer Gastronomiebetrieben, in 15 Minuten eine professionelle digitale Kundenkarte einzurichten – 90 Tage kostenlos, ohne IT-Kenntnisse.
+**bonuskarte.digital** hilft Düsseldorfer Gastronomiebetrieben, in 15 Minuten eine professionelle digitale Kundenkarte einzurichten – kostenlos, ohne IT-Kenntnisse.
 
 [Jetzt für Ihr Düsseldorfer Lokal starten →](/duesseldorf/altstadt/cafes/)

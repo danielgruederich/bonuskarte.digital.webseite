@@ -18,12 +18,12 @@ faqItems:
   - q: "Kann ich die digitale Stempelkarte für mein Café in Gleuel und meinen zweiten Standort in Hürth-Mitte gleichzeitig nutzen?"
     a: "Ja. Mehrere Standorte können über dasselbe System verwaltet werden. Die Kunden können an beiden Standorten stempeln, und die Stempel laufen auf dieselbe Karte ein. Das ist besonders relevant für Betriebe, die in mehr als einem Hürther Stadtteil aktiv sind."
   - q: "Was passiert nach den 90 kostenlosen Tagen?"
-    a: "Nach dem Testzeitraum entscheidet der Betrieb, ob er weitermacht. Wenn die Ergebnisse überzeugen, läuft das System mit einem monatlichen Betrag weiter – vergleichbar mit einer Vereinsmitgliedschaft oder einem Streaming-Abo. Wenn nicht, ist nach 90 Tagen nichts verloren und nichts verpflichtet. Alle aufgebauten Kunden und Stempel gehören dem Betrieb."
+    a: "Nach der kostenlosen Stufe entscheidet der Betrieb, ob er weitermacht. Wenn die Ergebnisse überzeugen, läuft das System mit einem monatlichen Betrag weiter – vergleichbar mit einer Vereinsmitgliedschaft oder einem Streaming-Abo. Wenn nicht, ist nach dem kostenlosen Start nichts verloren und nichts verpflichtet. Alle aufgebauten Kunden und Stempel gehören dem Betrieb."
 ---
 
 "Ich bin doch kein IT-Unternehmen." Dieser Satz fällt häufig, wenn man Inhaber kleiner Betriebe in Hürth auf digitale Kundenkarten anspricht. Der Bäcker in Efferen, die Friseurin in Hermülheim, der Café-Betreiber in Gleuel – sie alle kennen das Thema, haben schon davon gehört und winken meistens ab. Zu kompliziert. Zu teuer. Braucht man eine App.
 
-Alle drei Annahmen sind falsch. Digitale Stempelkarten für Hürther Betriebe sind heute so aufgebaut, dass die Einrichtung unter 15 Minuten dauert, keine App nötig ist – weder für den Betreiber noch für den Kunden – und die Kosten für die ersten 90 Tage bei null liegen. Dieser Beitrag räumt mit den häufigsten Missverständnissen auf und zeigt, wie der Start konkret aussieht.
+Alle drei Annahmen sind falsch. Digitale Stempelkarten für Hürther Betriebe sind heute so aufgebaut, dass die Einrichtung unter 15 Minuten dauert, keine App nötig ist – weder für den Betreiber noch für den Kunden – und die Kosten für der kostenlose Start bei null liegen. Dieser Beitrag räumt mit den häufigsten Missverständnissen auf und zeigt, wie der Start konkret aussieht.
 
 ## Wie funktioniert digitale Kundenbindung – ohne App?
 
@@ -43,7 +43,7 @@ Berechtigt ist auch die Sorge vor Technik-Ausfällen. Was passiert, wenn das Sca
 
 ## Wie richtet man eine digitale Stempelkarte in Hürth ein?
 
-**Schritt 1: Account anlegen.** Auf bonuskarte.digital registrieren – E-Mail, Passwort, fertig. Die ersten 90 Tage sind vollständig kostenlos, keine Kreditkarte erforderlich.
+**Schritt 1: Account anlegen.** Auf bonuskarte.digital registrieren – E-Mail, Passwort, fertig. Der Start ist vollständig kostenlos, keine Kreditkarte erforderlich.
 
 **Schritt 2: Karte konfigurieren.** Name des Betriebs eingeben, Logo hochladen, Farbe wählen. Stempelanzahl festlegen: z. B. 8 Stempel → 1 Gratisprodukt. Beschreibungstext für die Karte schreiben. Das dauert insgesamt 10-12 Minuten.
 
@@ -75,6 +75,6 @@ Ja. Mehrere Standorte können über dasselbe System verwaltet werden. Die Kunden
 
 ### Was passiert nach den 90 kostenlosen Tagen?
 
-Nach dem Testzeitraum entscheidet der Betrieb, ob er weitermacht. Wenn die Ergebnisse überzeugen, läuft das System mit einem monatlichen Betrag weiter – vergleichbar mit einer Vereinsmitgliedschaft oder einem Streaming-Abo. Wenn nicht, ist nach 90 Tagen nichts verloren und nichts verpflichtet. Alle aufgebauten Kunden und Stempel gehören dem Betrieb.
+Nach der kostenlosen Stufe entscheidet der Betrieb, ob er weitermacht. Wenn die Ergebnisse überzeugen, läuft das System mit einem monatlichen Betrag weiter – vergleichbar mit einer Vereinsmitgliedschaft oder einem Streaming-Abo. Wenn nicht, ist nach dem kostenlosen Start nichts verloren und nichts verpflichtet. Alle aufgebauten Kunden und Stempel gehören dem Betrieb.
 
-Digitale Stempelkarten sind kein Technikprojekt – sie sind ein einfaches Werkzeug für loyalere Stammkundschaft. Hürther Betriebe, die jetzt starten, haben 90 Tage Zeit, das selbst zu erleben: [bonuskarte.digital/huerth/huerth-mitte/cafes](/huerth/huerth-mitte/cafes/)
+Digitale Stempelkarten sind kein Technikprojekt – sie sind ein einfaches Werkzeug für loyalere Stammkundschaft. Hürther Betriebe, die jetzt starten, haben Zeit, das selbst zu erleben: [bonuskarte.digital/huerth/huerth-mitte/cafes](/huerth/huerth-mitte/cafes/)

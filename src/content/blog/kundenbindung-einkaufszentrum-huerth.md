@@ -18,7 +18,7 @@ faqItems:
   - q: "Müssen meine Kunden technisch versiert sein?"
     a: "Nein. Apple Wallet und Google Wallet sind auf jedem modernen Smartphone vorinstalliert. Die Karte wird per QR-Code-Scan in wenigen Sekunden gespeichert – ohne Registrierung, ohne App-Download, ohne Passwort. In der Praxis haben sich auch Kunden über 60 problemlos damit zurechtgefunden."
   - q: "Was kostet das für einen kleinen Hürther Betrieb?"
-    a: "bonuskarte.digital bietet 90 Tage kostenlosen Testzeitraum. In dieser Zeit kann der Betrieb das System vollständig testen, Stammkunden ansprechen und erste Ergebnisse beobachten – ohne finanzielle Verpflichtung und ohne Kreditkarte beim Start."
+    a: "bonuskarte.digital bietet einen kostenlosen Start. In dieser Zeit kann der Betrieb das System vollständig testen, Stammkunden ansprechen und erste Ergebnisse beobachten – ohne finanzielle Verpflichtung und ohne Kreditkarte beim Start."
 ---
 
 Das Rhein-Center Hürth ist eines der größten Einkaufszentren im Kölner Umland. Es zieht Kunden aus Hürth, Brühl, Erftstadt und dem gesamten Rhein-Erft-Kreis an – mit über 120 Geschäften, kostenlosen Parkplätzen und allem, was eine Kette bieten kann. Für lokale Betriebe in Hürth-Mitte, Hermülheim oder Efferen klingt das nach einer schwierigen Ausgangslage.
@@ -73,6 +73,6 @@ Nein. Apple Wallet und Google Wallet sind auf jedem modernen Smartphone vorinsta
 
 ### Was kostet das für einen kleinen Hürther Betrieb?
 
-bonuskarte.digital bietet 90 Tage kostenlosen Testzeitraum. In dieser Zeit kann der Betrieb das System vollständig testen, Stammkunden ansprechen und erste Ergebnisse beobachten – ohne finanzielle Verpflichtung und ohne Kreditkarte beim Start.
+bonuskarte.digital bietet einen kostenlosen Start. In dieser Zeit kann der Betrieb das System vollständig testen, Stammkunden ansprechen und erste Ergebnisse beobachten – ohne finanzielle Verpflichtung und ohne Kreditkarte beim Start.
 
-Lokale Betriebe in Hürth haben einen strukturellen Vorteil gegenüber Ketten im Rhein-Center: echte Beziehungen. Digitale Stempelkarten machen diesen Vorteil sichtbar und dauerhaft. Jetzt 90 Tage kostenlos starten: [bonuskarte.digital/huerth/huerth-mitte/cafes](/huerth/huerth-mitte/cafes/)
+Lokale Betriebe in Hürth haben einen strukturellen Vorteil gegenüber Ketten im Rhein-Center: echte Beziehungen. Digitale Stempelkarten machen diesen Vorteil sichtbar und dauerhaft. Jetzt kostenlos starten: [bonuskarte.digital/huerth/huerth-mitte/cafes](/huerth/huerth-mitte/cafes/)

@@ -87,4 +87,4 @@ It uses the same principles but removes the biggest weakness of paper: the lost 
 
 A stamp card is not a discount. It is an open loop the brain wants to close, a head start people do not want to waste, and a growing investment they do not want to lose. Get those three working together, and the free tenth coffee is almost beside the point.
 
-Want to see it in action for your business? [Try bonuskarte.digital free for 90 days](/) with no card and no risk.
+Want to see it in action for your business? [Try bonuskarte.digital free to start](/) with no card and no risk.

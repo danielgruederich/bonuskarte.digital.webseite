@@ -89,4 +89,4 @@ Oui, énormément. Chaque étape supplémentaire fait perdre des clients en rout
 
 Collecter des avis Google ne devrait pas reposer sur la mémoire de votre équipe. En automatisant l'invitation au moment où le client débloque sa récompense, avec un lien direct et un message honnête, vous captez la satisfaction à son pic, tout en respectant les règles de Google. Le résultat : un flux régulier d'avis récents, sans effort quotidien.
 
-**Envie d'automatiser vos avis via votre carte de fidélité ?** [Essayez bonuskarte.digital gratuitement pendant 90 jours](/) : sans risque, sans carte bancaire.
+**Envie d'automatiser vos avis via votre carte de fidélité ?** [Essayez bonuskarte.digital gratuitement](/) : sans risque, sans carte bancaire.

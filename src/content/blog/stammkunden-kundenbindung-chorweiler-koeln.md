@@ -16,7 +16,7 @@ faqItems:
   - q: "Wie schnell merken Kunden in Chorweiler einen Effekt durch eine digitale Stempelkarte?"
     a: "Oft schon beim ersten Gespräch. Wer einem Stammgast zeigt, dass er zwei Stempel hat und noch drei bis zum Gratis-Döner fehlen, schafft sofort einen konkreten Grund wiederzukommen. Das Gespräch dauert zehn Sekunden und sitzt."
   - q: "Was kostet eine digitale Stempelkarte für einen Laden in Chorweiler?"
-    a: "Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Keine Einrichtungsgebühr und kein Vertrag."
+    a: "Der Start ist kostenlos, danach ab 10 Euro im Monat. Keine Einrichtungsgebühr und kein Vertrag."
 ---
 
 ## Welchen Vorteil hat Chorweiler, den die meisten nicht nutzen?
@@ -75,4 +75,4 @@ Oft schon beim ersten Gespräch. Wer einem Stammgast zeigt, dass er zwei Stempel
 
 ### Was kostet eine digitale Stempelkarte für einen Laden in Chorweiler?
 
-Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Keine Einrichtungsgebühr und kein Vertrag.
+Der Start ist kostenlos, danach ab 10 Euro im Monat. Keine Einrichtungsgebühr und kein Vertrag.

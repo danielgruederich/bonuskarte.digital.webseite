@@ -86,4 +86,4 @@ You have already paid to acquire an existing customer once. Bringing them back c
 
 The question is not really "does loyalty pay off." The data has answered that. The real question is whether you would rather pay five to twenty-five times over to keep replacing customers, or a fraction of that to keep the ones you have. A stamp card is simply the simplest way to choose the cheaper side of that equation.
 
-Want to put the math to work? [Try bonuskarte.digital free for 90 days.](/)
+Want to put the math to work? [Try bonuskarte.digital free to start.](/)

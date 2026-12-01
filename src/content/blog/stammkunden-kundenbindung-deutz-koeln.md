@@ -16,7 +16,7 @@ faqItems:
   - q: "Wie helfen Push-Benachrichtigungen einem Döner-Imbiss in Deutz?"
     a: "Wer einen Mittagsgast täglich hat, kann ihn gezielt kurz vor der Prämie erinnern. Eine automatische Benachrichtigung bei Stempel 9 von 10 bringt ihn am nächsten Tag zuverlässig wieder. Das ist kein Trick, das ist das Vergessen aktiv stopfen."
   - q: "Was kostet eine digitale Stempelkarte für einen Betrieb in Deutz?"
-    a: "Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Keine Einrichtungsgebühr, kein Vertrag."
+    a: "Der Start ist kostenlos, danach ab 10 Euro im Monat. Keine Einrichtungsgebühr, kein Vertrag."
 ---
 
 ## Warum funktioniert Kundenbindung in Deutz anders?
@@ -73,5 +73,5 @@ Wer einen Mittagsgast täglich hat, kann ihn gezielt kurz vor der Prämie erinne
 
 ### Was kostet eine digitale Stempelkarte für einen Betrieb in Deutz?
 
-Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Keine Einrichtungsgebühr, kein Vertrag.
+Der Start ist kostenlos, danach ab 10 Euro im Monat. Keine Einrichtungsgebühr, kein Vertrag.
 

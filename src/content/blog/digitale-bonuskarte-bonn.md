@@ -16,8 +16,8 @@ faqItems:
     a: "Nein. Der Gast scannt einmal den QR-Code oder klickt auf den Link, und die Karte landet automatisch in seiner Apple Wallet oder Google Wallet. Kein Account, kein Passwort, keine App. Der einzige aktive Schritt auf deiner Seite ist der Hinweis beim Bezahlen: \"Haben Sie schon unsere Bonuskarte?\""
   - q: "Welche Stempel-Mechanik eignet sich für Bonner Cafés am besten?"
     a: "Bewährt hat sich 8 Getränke, 1 gratis Heißgetränk. Diese Anzahl ist hoch genug, dass du nichts verschenkst, und niedrig genug, dass Kunden das Ziel realistisch vor Augen haben. Für Studenten im Uni-Viertel, die oft mehrfach pro Woche kommen, kann auch ein kleinerer Schwellenwert gut funktionieren."
-  - q: "Was kostet die digitale Bonuskarte nach den ersten 90 Tagen?"
-    a: "Nach dem kostenlosen Testzeitraum startet der Preis bei 29 Euro pro Monat. Es gibt keinen Vertrag mit langer Laufzeit, du kannst monatlich kündigen."
+  - q: "Was kostet die digitale Bonuskarte danach?"
+    a: "Nach der kostenlosen Stufe startet der Preis bei 29 Euro pro Monat. Es gibt keinen Vertrag mit langer Laufzeit, du kannst monatlich kündigen."
 ---
 
 Bonn ist keine Großstadt – und genau das ist die Stärke. Als frühere Bundeshauptstadt, Universitätsstadt und gemütliche Rheinmetropole hat Bonn eine treue, lokale Gastrokultur entwickelt, die andere Städte in dieser Form nicht kennen.
@@ -101,14 +101,14 @@ Nein. Der Gast scannt einmal den QR-Code oder klickt auf den Link, und die Karte
 
 Bewährt hat sich 8 Getränke, 1 gratis Heißgetränk. Diese Anzahl ist hoch genug, dass du nichts verschenkst, und niedrig genug, dass Kunden das Ziel realistisch vor Augen haben. Für Studenten im Uni-Viertel, die oft mehrfach pro Woche kommen, kann auch ein kleinerer Schwellenwert gut funktionieren.
 
-### Was kostet die digitale Bonuskarte nach den ersten 90 Tagen?
+### Was kostet die digitale Bonuskarte danach?
 
-Nach dem kostenlosen Testzeitraum startet der Preis bei 29 Euro pro Monat. Es gibt keinen Vertrag mit langer Laufzeit, du kannst monatlich kündigen.
+Nach der kostenlosen Stufe startet der Preis bei 29 Euro pro Monat. Es gibt keinen Vertrag mit langer Laufzeit, du kannst monatlich kündigen.
 
 ## Fazit
 
 Bonn ist eine Stadt, in der Stammkunden der echte Unternehmenswert sind. Digitale Bonuskarten machen aus Gelegenheitsgästen treue Stammkunden – schnell, ohne IT-Aufwand, und ohne monatliche Werbekosten.
 
-**bonuskarte.digital** richtet Ihre digitale Kundenkarte für Ihren Bonner Betrieb in unter 15 Minuten ein – 90 Tage kostenlos.
+**bonuskarte.digital** richtet Ihre digitale Kundenkarte für Ihren Bonner Betrieb in unter 15 Minuten ein – kostenlos.
 
 [Jetzt für Ihren Bonner Betrieb starten →](/bonn/innenstadt/cafes/)

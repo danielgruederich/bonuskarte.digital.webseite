@@ -71,4 +71,4 @@ The best part for a local shop: none of this needs a custom app. Loyalty cards i
 
 ## The bottom line
 
-Push notifications are the payoff of going digital. A loyalty card gets people to join; notifications are what actually bring them back. Customers have told us they want to hear from the businesses they like — at least weekly, personalised, and relevant to where they are. Respect that, keep every message worth reading, and you turn a passive card into a steady stream of repeat visits. You can test the whole thing free for 90 days and watch which notifications your customers actually respond to.
+Push notifications are the payoff of going digital. A loyalty card gets people to join; notifications are what actually bring them back. Customers have told us they want to hear from the businesses they like — at least weekly, personalised, and relevant to where they are. Respect that, keep every message worth reading, and you turn a passive card into a steady stream of repeat visits. You can test the whole thing free to start and watch which notifications your customers actually respond to.

@@ -87,4 +87,4 @@ For most local businesses, the Google listing is the storefront people see befor
 
 You do not get more Google reviews by hoping. You get them by asking your happiest customers at their happiest moment, making it a one-tap job, and letting automation ensure it happens every single time. A loyalty program gives you all three for free, because it already knows who your fans are and exactly when they are pleased.
 
-Want to turn happy regulars into a steady stream of reviews? [Try bonuskarte.digital free for 90 days.](/)
+Want to turn happy regulars into a steady stream of reviews? [Try bonuskarte.digital free to start.](/)

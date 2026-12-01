@@ -104,4 +104,4 @@ Keep it simple for launch: eight to ten stamps for one clear, popular reward. A 
 
 Launching in 24 hours is realistic because the technology is no longer the hard part. The card is built in minutes. The day is really about the offer, the script, and the signage, the human details that decide whether the program fills wallets or sits unused.
 
-Ready to start the clock? [Try bonuskarte.digital free for 90 days.](/)
+Ready to start the clock? [Try bonuskarte.digital free to start.](/)

@@ -99,4 +99,4 @@ Viele Betriebe verkaufen im Dezember Gutscheine. Wer dafür eine digitale Varian
 
 Das Weihnachtsgeschäft ist die Zeit mit den meisten neuen Gesichtern – und die Zeit mit den wenigsten Gelegenheiten für ein ruhiges Gespräch. Eine digitale Bonuskarte ersetzt das Gespräch nicht, aber sie nimmt den Kontakt mit in den Januar. Wer vor dem 11.11. festlegt, was der Gast im neuen Jahr bekommt, und sein Team einen einzigen Satz üben lässt, hat das Wichtigste getan.
 
-Wenn du die digitale Bonuskarte vor der Adventszeit testen willst: 90 Tage kostenlos, ohne App für deine Gäste. Der Einstieg ist in unserem [Starter-Guide](/koeln/blog/erste-schritte-guide/) beschrieben.
+Wenn du die digitale Bonuskarte vor der Adventszeit testen willst: kostenlos, ohne App für deine Gäste. Der Einstieg ist in unserem [Starter-Guide](/koeln/blog/erste-schritte-guide/) beschrieben.

@@ -15,8 +15,8 @@ faqItems:
     a: "Ohne System gar nicht. Mit einer digitalen Stempelkarte siehst du, wann ein Gast das letzte Mal aktiv war. Wer drei Wochen pausiert, ist kein Stammkunde mehr, er ist auf dem Weg zur Konkurrenz. Das System kann dann automatisch eine Erinnerung schicken, noch bevor der Verlust endgültig ist."
   - q: "Lohnt sich eine digitale Stempelkarte schon für kleine Betriebe in Nippes?"
     a: "Gerade für kleine Betriebe. Große Ketten haben Budgets und Apps, aber kein Kiez-Gefühl. Ein kleiner Laden in Nippes, der seine 30 häufigsten Gäste kennt und wertschätzt, schlägt jede Kette bei der Kundenloyalität, wenn er ein einfaches System nutzt. Der Vorteil kostet hier keine Investition, nur den Einstieg."
-  - q: "Wie lange dauert es, bis man nach 90 Tagen wirklich einen Unterschied sieht?"
-    a: "Nach 90 Tagen ist die Stammkundenrate messbar statt gefühlt. Du siehst, an welchen Wochentagen die Frequenz schwächelt, welche Gäste regelmäßig kommen und wer seit Wochen ausgeblieben ist. Das sind Daten, die kein Bauchgefühl ersetzen kann."
+  - q: "Wie lange dauert es, bis man nach dem kostenlosen Start wirklich einen Unterschied sieht?"
+    a: "Nach den ersten drei Monaten ist die Stammkundenrate messbar statt gefühlt. Du siehst, an welchen Wochentagen die Frequenz schwächelt, welche Gäste regelmäßig kommen und wer seit Wochen ausgeblieben ist. Das sind Daten, die kein Bauchgefühl ersetzen kann."
 ---
 
 # Kundenbindung Nippes Köln: Der stille Wettbewerbsvorteil
@@ -41,9 +41,9 @@ Das Florastraßen-Flair ersetzt kein System. Ein Kiez-Feeling bindet, solange ke
 
 Eine digitale Stempelkarte entsteht beim Bezahlen — kein extra Schritt, keine App die der Gast erst herunterladen muss. Der Bezahlmoment ist der Touchpoint, weil er ohnehin schon passiert. Für die Gürtel-nahen Betriebe in Nippes ist das besonders relevant: Der Bereich hat eine hohe Fluktuation junger Zielgruppen — viele Zugezogene, viele die gerade schauen, wo sie sich regelmäßig aufhalten. Wer in diesem Entscheidungsfenster sichtbar bleibt, gewinnt.
 
-Genau diese Gruppe entscheidet in den ersten 90 Tagen, ob sie Stammkunde wird oder nicht. Wer in diesem Fenster einen Grund zum Wiederkommen bekommt — einen kleinen Bonus, eine Erinnerung nach zehn Tagen Pause — **der bleibt**. Die [Cafés in Nippes](/koeln/nippes/cafes/) und [Bäckereien in Nippes](/koeln/nippes/baeckerei/), die das heute schon einsetzen, bauen einen Vorsprung auf, der sich nicht sofort zeigt — aber nach drei Monaten kaum mehr aufholbar ist.
+Genau diese Gruppe entscheidet in der kostenlosen Zeit, ob sie Stammkunde wird oder nicht. Wer in diesem Fenster einen Grund zum Wiederkommen bekommt — einen kleinen Bonus, eine Erinnerung nach zehn Tagen Pause — **der bleibt**. Die [Cafés in Nippes](/koeln/nippes/cafes/) und [Bäckereien in Nippes](/koeln/nippes/baeckerei/), die das heute schon einsetzen, bauen einen Vorsprung auf, der sich nicht sofort zeigt — aber nach drei Monaten kaum mehr aufholbar ist.
 
-## Was ist nach 90 Tagen mit Stempelkarte anders?
+## Was ist nach dem kostenlosen Start mit Stempelkarte anders?
 
 Nach drei Monaten mit einem echten System ist die Stammkundenrate **messbar statt gefühlt**. Du siehst, an welchem Wochentag die Frequenz schwächelt. Du siehst, welche Gäste seit Wochen nicht mehr da waren — und kannst reagieren, bevor sie dauerhaft wegbleiben. Das ist der Unterschied zwischen Bauchgefühl und Betrieb.
 
@@ -67,9 +67,9 @@ Ohne System gar nicht. Mit einer digitalen Stempelkarte siehst du, wann ein Gast
 
 Gerade für kleine Betriebe. Große Ketten haben Budgets und Apps, aber kein Kiez-Gefühl. Ein kleiner Laden in Nippes, der seine 30 häufigsten Gäste kennt und wertschätzt, schlägt jede Kette bei der Kundenloyalität, wenn er ein einfaches System nutzt. Der Vorteil kostet hier keine Investition, nur den Einstieg.
 
-### Wie lange dauert es, bis man nach 90 Tagen wirklich einen Unterschied sieht?
+### Wie lange dauert es, bis man nach dem kostenlosen Start wirklich einen Unterschied sieht?
 
-Nach 90 Tagen ist die Stammkundenrate messbar statt gefühlt. Du siehst, an welchen Wochentagen die Frequenz schwächelt, welche Gäste regelmäßig kommen und wer seit Wochen ausgeblieben ist. Das sind Daten, die kein Bauchgefühl ersetzen kann.
+Nach den ersten drei Monaten ist die Stammkundenrate messbar statt gefühlt. Du siehst, an welchen Wochentagen die Frequenz schwächelt, welche Gäste regelmäßig kommen und wer seit Wochen ausgeblieben ist. Das sind Daten, die kein Bauchgefühl ersetzen kann.
 
 ---
 

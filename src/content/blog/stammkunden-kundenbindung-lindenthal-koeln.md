@@ -16,7 +16,7 @@ faqItems:
   - q: "Brauche ich ein CRM-System oder reicht eine digitale Stempelkarte für mein Café in Lindenthal?"
     a: "Für die meisten lokalen Betriebe reicht eine digitale Stempelkarte vollständig aus. Sie zeigt dir, wer wie oft kommt, wann jemand zuletzt da war und wer kurz vor der Prämie steht. Ein CRM im fünfstelligen Bereich ist für ein Café an der Dürener Straße Overkill."
   - q: "Was kostet eine digitale Stempelkarte in Lindenthal?"
-    a: "Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Kein Vertrag, keine Einrichtungsgebühr, kein IT-Aufwand."
+    a: "Der Start ist kostenlos, danach ab 10 Euro im Monat. Kein Vertrag, keine Einrichtungsgebühr, kein IT-Aufwand."
 ---
 
 ## Wie täuscht dich das Viertel Lindenthal?
@@ -81,4 +81,4 @@ Für die meisten lokalen Betriebe reicht eine digitale Stempelkarte vollständig
 
 ### Was kostet eine digitale Stempelkarte in Lindenthal?
 
-Die ersten 90 Tage sind kostenlos, danach ab 29 Euro im Monat. Kein Vertrag, keine Einrichtungsgebühr, kein IT-Aufwand.
+Der Start ist kostenlos, danach ab 10 Euro im Monat. Kein Vertrag, keine Einrichtungsgebühr, kein IT-Aufwand.

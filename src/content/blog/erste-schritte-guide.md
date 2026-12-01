@@ -28,11 +28,11 @@ Dieser Guide führt Sie in fünf konkreten Schritten durch den Start. Sie brauch
 
 ## Wie registriere ich mich kostenlos?
 
-Gehen Sie auf **bonuskarte.digital** und klicken Sie auf „90 Tage gratis starten". Keine Kreditkarte nötig – nur Name, E-Mail und Betriebsname.
+Gehen Sie auf **bonuskarte.digital** und klicken Sie auf „kostenlos starten". Keine Kreditkarte nötig – nur Name, E-Mail und Betriebsname.
 
 Nach der Registrierung landen Sie direkt im Dashboard. Hier verwalten Sie Ihre Karten, sehen Stempelaktivitäten und erstellen neue Aktionen.
 
-> **Kölner Tipp:** Nutzen Sie die 90 Tage konsequent. Das reicht locker, um echte Ergebnisse zu sehen – gerade in einem aktiven Viertel wie Ehrenfeld oder Nippes sehen viele Betriebe schon nach zwei Wochen messbare Aktivität.
+> **Kölner Tipp:** Nutzen Sie die kostenlose Zeit konsequent. Das reicht locker, um echte Ergebnisse zu sehen – gerade in einem aktiven Viertel wie Ehrenfeld oder Nippes sehen viele Betriebe schon nach zwei Wochen messbare Aktivität.
 
 ## Wie gestalte ich meine digitale Kundenkarte?
 
@@ -124,6 +124,6 @@ Frag aktiv beim Zahlen: "Haben Sie schon unsere digitale Bonuskarte?" Das ist in
 
 Egal ob Café in Ehrenfeld, Dönerladen in Nippes, Restaurant in Deutz oder Pizzeria in Kalk – die digitale Stempelkarte läuft überall in Köln und auf jedem Smartphone Ihrer Gäste.
 
-Die Einrichtung dauert keine 10 Minuten. Die ersten 90 Tage sind kostenlos.
+Die Einrichtung dauert keine 10 Minuten. Der Start ist kostenlos.
 
 Bereit? [Starten Sie jetzt.](/koeln/ehrenfeld/cafes/)

@@ -53,7 +53,7 @@ Ein Stammkunde kommt statistisch sechsmal so oft wie ein Neukunde. Die Innenstad
 
 Wettbewerbsvorteil entsteht nicht durch besseres Essen oder günstigere Preise. Beide Hebel kosten Marge. Er entsteht durch ein besseres Gedächtnis — und das ist skalierbar. [Restaurants in der Innenstadt](/koeln/innenstadt/restaurant/), [Pizzerien](/koeln/innenstadt/pizza/) und [Friseursalons](/koeln/innenstadt/friseur/) stehen vor exakt dem gleichen strukturellen Problem der **Kundenbindung in der Kölner Innenstadt** und lösen es auf die gleiche Art.
 
-Wer jetzt anfängt, baut in 90 Tagen eine Datenbasis, die kein Mitbewerber hat — weil der noch gerade überlegt, ob er die Papier-Stempelkarten nachbestellt.
+Wer jetzt anfängt, baut in der kostenlosen Zeit eine Datenbasis, die kein Mitbewerber hat — weil der noch gerade überlegt, ob er die Papier-Stempelkarten nachbestellt.
 
 ---
 
