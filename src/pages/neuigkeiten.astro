@@ -52,100 +52,120 @@ const filters = [
 
   <Navbar ctaHref="#lead-form" ctaLabel="Gratis testen" />
 
-  <!-- HERO -->
   <main>
+    <!-- HERO -->
     <section class="bg-paper pt-28 pb-12 px-5 sm:px-8 border-b border-ink/30">
       <div class="max-w-4xl mx-auto">
-        <nav class="flex items-center gap-1.5 text-xs text-ink/40 mb-8 tracking-wide" aria-label="Brotkrümelnavigation">
+        <nav class="flex items-center gap-1.5 text-xs text-ink/40 mb-10 tracking-wide" aria-label="Brotkrümelnavigation">
           <a href="/" class="hover:text-ink/60 transition-colors">Home</a>
           <span aria-hidden="true">›</span>
           <span class="text-ink/60">Was ist neu</span>
         </nav>
-        <div class="inline-flex items-center gap-3 border border-amber/50 px-4 py-2 mb-6">
-          <span class="w-1 h-1 bg-amber animate-pulse-slow"></span>
-          <span class="text-amber text-xs font-normal tracking-[0.3em] uppercase">Changelog · November 2026</span>
-        </div>
-        <h1 class="text-4xl sm:text-5xl font-normal text-ink tracking-tight mb-4">
+
+        <p class="text-amber-text text-[10px] font-bold tracking-[0.32em] uppercase mb-5">
+          Changelog
+        </p>
+        <h1 class="text-4xl sm:text-5xl font-normal text-ink tracking-tight mb-5 max-w-2xl">
           Jede Woche<br />
           <span class="font-bold text-amber">ein Stück besser.</span>
         </h1>
-        <p class="text-ink/60 text-base leading-relaxed max-w-2xl">
+        <p class="text-ink/65 text-base leading-relaxed max-w-2xl">
           Die Plattform hinter bonuskarte.digital wird laufend weiterentwickelt. Neue Funktionen
           erscheinen automatisch in deinem Konto, ohne Aufpreis. Hier steht chronologisch, was
           dazugekommen ist, was besser wurde und welche Fehler wir behoben haben — nur die
           Änderungen, die du im Alltag siehst.
+        </p>
+
+        <p class="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-[10px] font-medium tracking-[0.22em] uppercase text-ink/60">
+          <span>{total} Änderungen</span>
+          <span class="w-px h-3 bg-ink/20" aria-hidden="true"></span>
+          <span>{releases.length} Releases</span>
+          <span class="w-px h-3 bg-ink/20" aria-hidden="true"></span>
+          <span>Stand {latest.date}</span>
         </p>
       </div>
     </section>
 
     <!-- FILTER -->
     <div class="sticky top-16 z-30 bg-paper/95 backdrop-blur-md border-b border-ink/20">
-      <div class="max-w-4xl mx-auto px-5 sm:px-8 py-3 flex flex-wrap items-center gap-2">
-        <span class="text-[10px] tracking-[0.3em] uppercase text-ink/40 whitespace-nowrap mr-2">Filter</span>
+      <div class="max-w-4xl mx-auto px-5 sm:px-8 flex flex-wrap items-center gap-x-7">
+        <span class="py-3 text-[10px] tracking-[0.3em] uppercase text-ink/50">Filter</span>
         {filters.map(f => (
           <button
             type="button"
             data-filter={f.key}
             aria-pressed={f.key === 'alle' ? 'true' : 'false'}
-            class="filter-chip whitespace-nowrap border px-3 py-1.5 text-[10px] font-bold tracking-[0.18em] uppercase transition-colors border-ink/20 text-ink/60 hover:border-amber hover:text-ink aria-pressed:bg-amber aria-pressed:border-amber aria-pressed:text-black"
+            class="filter-tab whitespace-nowrap py-3 -mb-px border-b-2 border-transparent text-[10px] font-bold tracking-[0.18em] uppercase text-ink/50 hover:text-ink transition-colors aria-pressed:border-amber aria-pressed:text-ink"
           >
             {f.label}
-            <span class="ml-1.5 font-normal opacity-60">{f.count}</span>
+            <span class="ml-1.5 font-normal text-ink/50">{f.count}</span>
           </button>
         ))}
       </div>
     </div>
 
     <!-- RELEASES -->
-    <section class="bg-paper py-14 px-5 sm:px-8">
+    <section class="bg-paper py-16 px-5 sm:px-8">
       <div class="max-w-4xl mx-auto">
-        <ol class="flex flex-col gap-14">
+        <ol class="flex flex-col gap-16">
           {releases.map((release, idx) => (
-            <li class="release" data-release>
-              <div class="grid grid-cols-1 md:grid-cols-[150px_1fr] gap-4 md:gap-10">
-              <div class="md:sticky md:top-32 md:self-start">
-                <div class="flex items-center gap-3 md:block">
-                  <span class="text-[10px] tracking-[0.3em] uppercase text-amber whitespace-nowrap">
-                    {idx === 0 ? 'Aktuell' : 'Update'}
-                  </span>
-                  <div class="h-px flex-1 bg-ink/20 md:hidden"></div>
-                </div>
-                <time datetime={release.iso} class="block text-ink text-sm font-bold tracking-tight mt-1 md:mt-2">
-                  {release.date}
-                </time>
-              </div>
+            <li class="release scroll-mt-32" id={release.iso} data-release>
+              <div class="grid grid-cols-1 md:grid-cols-[160px_1fr] gap-4 md:gap-12">
 
-              <div class="border-t border-ink/20">
-                {release.items.map(item => (
-                  <article
-                    class="change border-b border-ink/10 py-6 first:pt-5"
-                    data-kind={item.kind}
-                  >
-                    <div class="flex items-start gap-4">
-                      <span
-                        class:list={[
-                          'badge flex-shrink-0 mt-0.5 w-auto md:w-[92px] text-center px-2 py-0.5 text-[9px] font-bold tracking-[0.18em] uppercase',
-                          item.kind === 'neu' && 'bg-amber text-black',
-                          item.kind === 'verbessert' && 'border border-ink/30 text-ink/70',
-                          item.kind === 'behoben' && 'border border-ink/20 text-ink/60',
-                        ]}
-                      >
-                        {KIND_LABEL[item.kind]}
-                      </span>
-                      <div class="min-w-0">
-                        <h2 class="text-ink text-base font-semibold leading-snug mb-1.5">{item.title}</h2>
-                        <p class="text-ink/60 text-sm leading-relaxed">{item.text}</p>
+                <div class="md:sticky md:top-32 md:self-start">
+                  <div class="flex items-baseline justify-between gap-3 md:block">
+                    <time datetime={release.iso} class="block text-ink text-sm font-bold tracking-tight">
+                      {release.date}
+                    </time>
+                    <span class="md:hidden text-[10px] tracking-[0.2em] uppercase text-ink/60">
+                      {release.items.length} Änderungen
+                    </span>
+                  </div>
+                  <p class="hidden md:block mt-1.5 text-[10px] tracking-[0.2em] uppercase text-ink/60">
+                    {release.items.length} Änderungen
+                  </p>
+                  {idx === 0 && (
+                    <p class="hidden md:inline-block mt-3 border border-amber/50 px-2 py-0.5 text-[9px] font-bold tracking-[0.2em] uppercase text-amber-text">
+                      Aktuell
+                    </p>
+                  )}
+                </div>
+
+                <div class="border-t border-ink/25">
+                  {release.items.map(item => (
+                    <article
+                      class="change border-b border-ink/10 py-6 first:pt-5"
+                      data-kind={item.kind}
+                    >
+                      <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-5">
+                        <span class="flex items-center gap-2 flex-shrink-0 mt-1 md:w-[96px] text-[10px] font-bold tracking-[0.16em] uppercase">
+                          <span
+                            class:list={[
+                              'w-1.5 h-1.5 rounded-full flex-shrink-0',
+                              item.kind === 'neu' && 'bg-amber',
+                              item.kind === 'verbessert' && 'bg-ink/40',
+                              item.kind === 'behoben' && 'bg-ink/25',
+                            ]}
+                            aria-hidden="true"
+                          ></span>
+                          <span class:list={[item.kind === 'neu' ? 'text-amber-text' : 'text-ink/65']}>
+                            {KIND_LABEL[item.kind]}
+                          </span>
+                        </span>
+                        <div class="min-w-0">
+                          <h2 class="text-ink text-base font-semibold leading-snug mb-1.5">{item.title}</h2>
+                          <p class="text-ink/65 text-sm leading-relaxed">{item.text}</p>
+                        </div>
                       </div>
-                    </div>
-                  </article>
-                ))}
-              </div>
+                    </article>
+                  ))}
+                </div>
               </div>
             </li>
           ))}
         </ol>
 
-        <p class="text-ink/40 text-xs leading-relaxed mt-12 max-w-2xl">
+        <p class="text-ink/50 text-xs leading-relaxed mt-14 pt-6 border-t border-ink/15 max-w-2xl">
           Wir listen hier die Änderungen, die Händler im Konto sehen. Reine Entwickler- und
           Agentur-Themen lassen wir weg. Fragen zu einer Funktion? Schreib uns — wir richten sie
           dir ein.
@@ -157,14 +177,14 @@ const filters = [
     <section id="lead-form" class="py-12 sm:py-16 px-5 sm:px-8 bg-paper border-t border-ink/30 relative overflow-hidden">
       <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-amber rounded-full blur-[150px] opacity-5" aria-hidden="true"></div>
       <div class="relative max-w-2xl mx-auto text-center">
-        <p class="text-amber text-xs tracking-[0.4em] uppercase mb-6">Alles inklusive</p>
+        <p class="text-amber-text text-[10px] font-bold tracking-[0.32em] uppercase mb-6">Alles inklusive</p>
         <h2 class="text-4xl sm:text-5xl font-normal text-ink tracking-tight mb-2">
           Neue Funktionen
         </h2>
         <h2 class="text-4xl sm:text-5xl font-bold text-ink tracking-tight mb-10">
           ohne neuen Preis.
         </h2>
-        <p class="text-ink/60 text-sm leading-relaxed mb-8 max-w-xl mx-auto">
+        <p class="text-ink/65 text-sm leading-relaxed mb-8 max-w-xl mx-auto">
           Jede Verbesserung landet automatisch auf deiner Karte. Kostenlos starten,
           danach ab 10 € im Monat.
         </p>
@@ -183,12 +203,12 @@ const filters = [
 </BaseLayout>
 
 <script>
-  const chips = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-filter]'))
+  const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-filter]'))
   const changes = Array.from(document.querySelectorAll<HTMLElement>('[data-kind]'))
   const releaseNodes = Array.from(document.querySelectorAll<HTMLElement>('[data-release]'))
 
   function applyFilter(key: string) {
-    chips.forEach(c => c.setAttribute('aria-pressed', String(c.dataset.filter === key)))
+    tabs.forEach(t => t.setAttribute('aria-pressed', String(t.dataset.filter === key)))
     changes.forEach(el => {
       const show = key === 'alle' || el.dataset.kind === key
       el.hidden = !show
@@ -200,7 +220,7 @@ const filters = [
     })
   }
 
-  chips.forEach(chip => {
-    chip.addEventListener('click', () => applyFilter(chip.dataset.filter ?? 'alle'))
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => applyFilter(tab.dataset.filter ?? 'alle'))
   })
 </script>

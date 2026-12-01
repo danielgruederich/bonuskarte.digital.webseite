@@ -1,0 +1,140 @@
+---
+// Aufsteller-Mockup im Stil des Döner-Rads: Goldring, Verlaufssegmente, LED-Punkte.
+// DIN A4, A5 oder A6, Klarsichtständer.
+
+const cx = 100
+const cy = 100
+const r = 84
+
+const felder = [
+  { kurz: '1 Jahr', gewicht: 4,  fill: '#F6D784', stroke: '#8F6A1C', schrift: '#4A2E04', mega: true },
+  { kurz: 'Gewinn', gewicht: 84, fill: '#DC4F43', stroke: '#8E1A13', schrift: '#FFF6E5' },
+  { kurz: 'Trost',  gewicht: 42, fill: '#FFFAEE', stroke: '#EAD5A8', schrift: '#8B1A12' },
+  { kurz: 'Gewinn', gewicht: 84, fill: '#C0362B', stroke: '#6E120D', schrift: '#FFF6E5' },
+  { kurz: 'Niete',  gewicht: 20, fill: '#5A5450', stroke: '#2A2622', schrift: '#E8E6E3' },
+  { kurz: 'Trost',  gewicht: 42, fill: '#FFFAEE', stroke: '#EAD5A8', schrift: '#8B1A12' },
+  { kurz: 'Gewinn', gewicht: 84, fill: '#DC4F43', stroke: '#8E1A13', schrift: '#FFF6E5' },
+]
+
+const summe = felder.reduce((s, f) => s + f.gewicht, 0)
+let w = 0
+const segmente = felder.map(f => {
+  const spanne = (f.gewicht / summe) * 360
+  const s = { ...f, von: w, bis: w + spanne, mitte: w + spanne / 2 }
+  w += spanne
+  return s
+})
+
+const polar = (rr: number, grad: number) => {
+  const rad = ((grad - 90) * Math.PI) / 180
+  return [cx + rr * Math.cos(rad), cy + rr * Math.sin(rad)]
+}
+const pfad = (rr: number, von: number, bis: number) => {
+  const [x1, y1] = polar(rr, von)
+  const [x2, y2] = polar(rr, bis)
+  const gross = bis - von > 180 ? 1 : 0
+  return `M ${cx} ${cy} L ${x1} ${y1} A ${rr} ${rr} 0 ${gross} 1 ${x2} ${y2} Z`
+}
+const leds = Array.from({ length: 24 }, (_, i) => (i * 360) / 24)
+---
+
+<div class="w-full">
+  <div class="relative mx-auto" style="max-width: 620px;">
+
+    <!-- Aufsteller -->
+    <div class="relative aspect-[7/5] w-full rounded-[3px] overflow-hidden"
+         style="background: linear-gradient(160deg, #211a15 0%, #14100c 100%); box-shadow: 0 30px 60px -20px rgba(26,20,16,0.55);">
+
+      <!-- Innenrahmen -->
+      <div class="absolute inset-[3%] border border-[#E5BC4F]/25"></div>
+
+      <div class="absolute inset-0 grid grid-cols-[38%_62%]">
+
+        <!-- Rad -->
+        <div class="relative flex items-center justify-center p-[6%]">
+          <svg viewBox="0 0 200 200" class="w-full h-auto drop-shadow-[0_6px_16px_rgba(0,0,0,0.5)]">
+            <defs>
+              <linearGradient id="gold-aufsteller" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFF0B8" />
+                <stop offset="50%" stop-color="#E5BC4F" />
+                <stop offset="100%" stop-color="#8F6A1C" />
+              </linearGradient>
+            </defs>
+
+            <circle cx={cx} cy={cy} r={r + 11} fill="url(#gold-aufsteller)" />
+            <circle cx={cx} cy={cy} r={r + 6} fill="#14100c" />
+
+            {leds.map((grad, i) => {
+              const [x, y] = polar(r + 8.5, grad)
+              return <circle cx={x} cy={y} r="1.5" fill={i % 2 ? '#FFF0B8' : '#E5BC4F'} opacity="0.9" />
+            })}
+
+            {segmente.map(s => (
+              <g>
+                <path d={pfad(r, s.von, s.bis)} fill={s.fill} stroke={s.stroke} stroke-width="0.6" />
+                {!s.mega && s.bis - s.von > 20 && (
+                  <text
+                    x={polar(r * 0.66, s.mitte)[0]}
+                    y={polar(r * 0.66, s.mitte)[1]}
+                    fill={s.schrift}
+                    font-size="7.5"
+                    font-weight="700"
+                    text-anchor="middle"
+                    dominant-baseline="middle"
+                    transform={`rotate(${s.mitte} ${polar(r * 0.66, s.mitte)[0]} ${polar(r * 0.66, s.mitte)[1]})`}
+                  >{s.kurz}</text>
+                )}
+              </g>
+            ))}
+
+            <circle cx={cx} cy={cy} r="17" fill="url(#gold-aufsteller)" stroke="#8F6A1C" stroke-width="0.8" />
+            <text x={cx} y={cy} fill="#2a1500" font-size="7" font-weight="800" text-anchor="middle" dominant-baseline="middle">DREH</text>
+
+            <polygon points="100,1 94,16 106,16" fill="url(#gold-aufsteller)" stroke="#8F6A1C" stroke-width="0.6" />
+          </svg>
+
+          <!-- Mega-Feld beschriften, außerhalb des Segments -->
+          <div class="absolute bottom-[4%] left-1/2 -translate-x-1/2 whitespace-nowrap">
+            <span class="bg-[#F6D784] text-[#4A2E04] text-[7px] font-bold tracking-[0.12em] uppercase px-1.5 py-[2px]">
+              Café Flatrate · 1 Jahr
+            </span>
+          </div>
+        </div>
+
+        <!-- Text und QR -->
+        <div class="relative flex flex-col justify-center pr-[6%] pl-[2%]">
+          <div class="text-[#E5BC4F] text-[8px] font-semibold tracking-[0.28em] uppercase mb-2">
+            Eine kleine Überraschung
+          </div>
+          <div class="text-[#FFF6E5] font-extrabold leading-[0.95] tracking-tight mb-2"
+               style="font-size: clamp(16px, 3.6vw, 30px);">
+            GEWINN DIR<br />WAS SCHÖNES
+          </div>
+          <div class="text-[#E8E6E3]/70 text-[9px] leading-snug mb-3 max-w-[85%]">
+            Scanne den Code, dreh am Rad und sichere dir deinen Preis.
+          </div>
+
+          <div class="flex items-center gap-3">
+            <!-- QR-Platzhalter -->
+            <div class="w-[26%] aspect-square border-2 border-dashed border-[#E5BC4F]/50 flex items-center justify-center">
+              <span class="text-[#E5BC4F]/60 text-[8px] font-bold tracking-widest uppercase">QR</span>
+            </div>
+            <div>
+              <div class="text-[#FFF6E5] text-[9px] font-bold tracking-[0.2em] uppercase">Am Rad drehen</div>
+              <div class="text-[#E5BC4F] text-[8px] tracking-[0.2em] uppercase mt-1">Scan &amp; Spiel</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Acrylständer -->
+    <div class="mx-auto mt-[-2px] h-3 w-[92%] rounded-b-[4px]"
+         style="background: linear-gradient(180deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0.06) 60%, rgba(0,0,0,0.18) 100%);"></div>
+    <div class="mx-auto h-2 w-[70%] rounded-full blur-md bg-ink/20"></div>
+  </div>
+
+  <p class="text-ink/40 text-xs text-center mt-6">
+    Mockup, DIN A4/A5/A6 im Klarsichtständer. Design, Farben und Preise werden je Betrieb angepasst.
+  </p>
+</div>

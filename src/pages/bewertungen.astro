@@ -1,0 +1,230 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import Navbar from '../components/Navbar.astro'
+import Footer from '../components/Footer.astro'
+import LeadFormInline from '../components/LeadFormInline.astro'
+import BewertungsRad from '../components/BewertungsRad.tsx'
+import AufstellerMockup from '../components/AufstellerMockup.astro'
+
+const faqs = [
+  {
+    q: 'Ist das erlaubt?',
+    a: 'Ja, weil der Preis nicht an der Bewertung hängt. Jeder Gast dreht am Rad, ob er bewertet oder nicht — der Gewinn ist in beiden Fällen derselbe. Google untersagt Anreize für Bewertungen; wir belohnen den Besuch, nicht die Bewertung.'
+  },
+  {
+    q: 'Muss der Gast bewerten, um zu drehen?',
+    a: 'Nein. Die Bewertung wird vor dem Dreh angeboten, aber der zweite Knopf „Ohne Bewertung drehen" steht immer da. Niemand wird zu einer Bewertung gedrängt, und niemand verliert seinen Preis, weil er keine schreibt.'
+  },
+  {
+    q: 'Was kostet es?',
+    a: '49 € einmalig für den Aufsteller inklusive Design und Druck, dazu 200 € einmalig für die Lifetime-Nutzung von bonuskarte.digital — Wallet-Karte, Stempel, Push und die Statistik. Kein Abo, keine Folgekosten. Mengenrabatt auf Anfrage.'
+  },
+  {
+    q: 'Wie lange dauert es, bis der Aufsteller steht?',
+    a: 'Nach der Bestellung bekommst du den Entwurf per E-Mail zur Freigabe. Sobald du ihn freigibst, wird gedruckt und der Aufsteller bei dir vorbeigebracht oder verschickt.'
+  },
+  {
+    q: 'Brauche ich Zugriff auf mein Google-Profil?',
+    a: 'Für den Start nicht. Der Bewertungslink funktioniert ohne. Für die Auswertung im Backend ist eine Verbindung zu deinem Google-Unternehmensprofil nötig.'
+  },
+  {
+    q: 'Was passiert mit den Gutscheinen?',
+    a: 'Der Gast bekommt seinen Gewinn als Gutschein in Apple Wallet oder Google Wallet. Beim Einlösen wird daraus seine Stempelkarte — aus einem Besuch wird ein Stammgast.'
+  }
+]
+---
+
+<BaseLayout
+  title="Mehr Google-Bewertungen mit dem Aufsteller | bonuskarte.digital"
+  description="Aufsteller mit Glücksrad: Gäste scannen, bewerten freiwillig und drehen. 49 € einmalig für den Aufsteller, dazu 200 € Lifetime für bonuskarte.digital."
+  ogImage="/screens/phone-1.jpg"
+>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "bonuskarte.digital", "item": "https://bonuskarte.digital/" },
+      { "@type": "ListItem", "position": 2, "name": "Bewertungen" }
+    ]
+  })} />
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map(f => ({
+      "@type": "Question",
+      "name": f.q,
+      "acceptedAnswer": { "@type": "Answer", "text": f.a }
+    }))
+  })} />
+
+  <Navbar ctaHref="/koeln/" ctaLabel="Jetzt starten" />
+
+  <!-- HERO -->
+  <section class="bg-paper pt-28 pb-14 px-5 sm:px-8 border-b border-ink/30">
+    <div class="max-w-4xl mx-auto">
+      <nav class="flex items-center gap-1.5 text-xs text-ink/40 mb-8 tracking-wide">
+        <a href="/" class="hover:text-ink/60 transition-colors">Home</a>
+        <span>›</span>
+        <span class="text-ink/60">Bewertungen</span>
+      </nav>
+      <div class="inline-flex items-center gap-3 border border-amber/50 px-4 py-2 mb-6">
+        <span class="w-1 h-1 bg-amber animate-pulse-slow"></span>
+        <span class="text-amber text-xs font-normal tracking-[0.3em] uppercase">Neu · Aufsteller mit Glücksrad</span>
+      </div>
+      <h1 class="text-4xl sm:text-5xl font-normal text-ink tracking-tight mb-4">
+        Mehr Google-Bewertungen,<br />
+        <span class="font-bold text-amber">ohne dass jemand fragen muss.</span>
+      </h1>
+      <p class="text-ink/60 text-base leading-relaxed max-w-2xl mb-8">
+        Der Aufsteller steht auf dem Tisch, der Gast scannt ihn, lässt eine Bewertung da — und dreht am Rad.
+        Du zahlst einmal 49 € für den Aufsteller und 200 € für die Lifetime-Nutzung von bonuskarte.digital.
+      </p>
+      <a href="#anfrage" class="inline-block bg-ink text-paper px-7 py-3 text-sm font-medium tracking-wide hover:bg-amber hover:text-black transition-colors">
+        Aufsteller anfragen
+      </a>
+    </div>
+  </section>
+
+  <!-- WIE ES FUNKTIONIERT -->
+  <section class="bg-paper py-16 px-5 sm:px-8 border-b border-ink/30">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-normal text-ink tracking-tight mb-10">So läuft es ab.</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <div class="text-amber text-xs font-bold tracking-[0.3em] uppercase mb-3">01</div>
+          <h3 class="text-ink text-lg font-bold mb-2">Aufsteller auf den Tisch</h3>
+          <p class="text-ink/60 text-sm leading-relaxed">
+            DIN A4, A5 oder A6, im Klarsichtständer, mit deinem Logo und deinen Farben. Ein Aufsteller pro Tisch, wenn du das Maximum willst.
+          </p>
+        </div>
+        <div>
+          <div class="text-amber text-xs font-bold tracking-[0.3em] uppercase mb-3">02</div>
+          <h3 class="text-ink text-lg font-bold mb-2">Gast scannt und bewertet</h3>
+          <p class="text-ink/60 text-sm leading-relaxed">
+            Der QR-Code öffnet die Seite mit der Bewertungsfrage. Wer bewerten will, wird zu Google geführt. Wer nicht will, dreht trotzdem.
+          </p>
+        </div>
+        <div>
+          <div class="text-amber text-xs font-bold tracking-[0.3em] uppercase mb-3">03</div>
+          <h3 class="text-ink text-lg font-bold mb-2">Gewinn landet im Wallet</h3>
+          <p class="text-ink/60 text-sm leading-relaxed">
+            Das Rad verteilt Gutscheine für den nächsten Besuch. Beim Einlösen wird aus dem Gutschein die Stempelkarte — aus einem Besuch wird ein Stammgast.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAS RAD -->
+  <section class="bg-paper py-16 px-5 sm:px-8 border-b border-ink/30">
+    <div class="max-w-4xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-normal text-ink tracking-tight mb-5">
+            Aus Bewertungen wird ein Spiel,<br />
+            <span class="font-bold text-amber">das deine Gäste lieben.</span>
+          </h2>
+          <p class="text-ink/60 text-base leading-relaxed mb-5">
+            Sieben Felder: drei Gewinne, zwei Trostpreise, eine Niete — und der Hauptgewinn.
+            Der ist absichtlich schmal und fällt trotzdem auf, weil er als Einziger in Gold steht.
+          </p>
+          <p class="text-ink/60 text-base leading-relaxed mb-5">
+            Es funktioniert, weil Menschen gern spielen — nicht, weil jemand bettelt.
+          </p>
+          <p class="text-ink/40 text-sm leading-relaxed">
+            Gäste entscheiden frei, ob sie bewerten. Genau das macht es unbedenklich.
+          </p>
+        </div>
+        <BewertungsRad client:load />
+      </div>
+    </div>
+  </section>
+
+  <!-- DER AUFSTELLER -->
+  <section class="bg-paper py-16 px-5 sm:px-8 border-b border-ink/30">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-normal text-ink tracking-tight mb-4">
+        So steht er auf dem Tisch.
+      </h2>
+      <p class="text-ink/60 text-base leading-relaxed max-w-2xl mb-10">
+        DIN A4, A5 oder A6, Klarsichtständer, dein Logo und deine Farben.
+        Ein Aufsteller pro Tisch, wenn du das Maximum willst.
+      </p>
+      <AufstellerMockup />
+    </div>
+  </section>
+
+  <!-- WAS ENTHALTEN IST -->
+  <section class="bg-paper py-16 px-5 sm:px-8 border-b border-ink/30">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-normal text-ink tracking-tight mb-10">Was du bekommst.</h2>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-5">
+        {[
+          'Aufsteller mit deinem Design und deinem QR-Code',
+          'Glücksrad mit sieben Feldern — Quoten nach deiner Vorgabe',
+          'Gutscheine direkt in Apple Wallet und Google Wallet',
+          'Stempelkarte für jeden, der seinen Gutschein einlöst',
+          'Push-Nachricht nach dem Besuch',
+          'Statistik: Scans, Drehungen, erstellte Karten'
+        ].map(item => (
+          <li class="flex items-start gap-3">
+            <span class="text-amber mt-0.5">—</span>
+            <span class="text-ink/70 text-sm leading-relaxed">{item}</span>
+          </li>
+        ))}
+      </ul>
+      <p class="text-ink/50 text-sm leading-relaxed max-w-2xl mt-8">
+        Wie viele Gäste bewerten, entscheiden die Gäste. Deshalb steht hier keine Zahl.
+      </p>
+    </div>
+  </section>
+
+  <!-- PREIS -->
+  <section class="bg-paper py-16 px-5 sm:px-8 border-b border-ink/30">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-normal text-ink tracking-tight mb-10">Was es kostet.</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div class="border border-amber/40 p-8">
+          <div class="text-amber text-xs font-bold tracking-[0.3em] uppercase mb-4">Einmalig</div>
+          <div class="text-4xl font-bold text-ink mb-2">49 €</div>
+          <p class="text-ink/60 text-sm leading-relaxed">
+            Der Aufsteller: Design in deinen Farben, Druck, Anlage. Danach gehört er dir.
+          </p>
+        </div>
+        <div class="border border-ink/15 p-8">
+          <div class="text-ink/40 text-xs font-bold tracking-[0.3em] uppercase mb-4">Lifetime</div>
+          <div class="text-4xl font-bold text-ink mb-2">200 €</div>
+          <p class="text-ink/60 text-sm leading-relaxed">
+            Einmalig für bonuskarte.digital: Wallet-Karte, Stempel, Push und Statistik — dauerhaft, ohne Abo.
+          </p>
+        </div>
+      </div>
+      <p class="text-ink/40 text-xs mt-6">DIN A4, A5 oder A6 — gleicher Preis. Mehrere Aufsteller? Mengenrabatt auf Anfrage.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-paper py-16 px-5 sm:px-8 border-b border-ink/30">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-normal text-ink tracking-tight mb-10">Häufige Fragen.</h2>
+      <div class="divide-y divide-ink/10">
+        {faqs.map(f => (
+          <details class="group py-5">
+            <summary class="flex items-center justify-between cursor-pointer list-none">
+              <span class="text-ink text-base font-medium pr-6">{f.q}</span>
+              <span class="text-amber text-xl group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-ink/60 text-sm leading-relaxed mt-3 max-w-2xl">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ANFRAGE -->
+  <section id="anfrage" class="bg-paper py-16 px-5 sm:px-8">
+    <LeadFormInline source="bewertungen" heading="Aufsteller anfragen" subline="Wir melden uns mit dem Entwurf. Bezahlt wird erst, wenn er dir gefällt." />
+  </section>
+
+  <Footer />
+</BaseLayout>
