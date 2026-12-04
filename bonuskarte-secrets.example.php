@@ -15,7 +15,10 @@
  */
 return [
     // Boomerang Cards — Dashboard auf digitalwallet.cards → API
+    // Altkonto fuerte.digital (4061): Döner-Demo + Fallback.
     'boomerang_api_key'   => 'HIER_BOOMERANG_API_KEY',
+    // Demo-Sub-Account 287445 (demo.bonuskarte.digital): alle übrigen Nischen.
+    'boomerang_demo_api_key' => 'HIER_BOOMERANG_DEMO_API_KEY',
 
     // Salesflare — Settings → API Keys
     'salesflare_api_key'  => 'HIER_SALESFLARE_API_KEY',

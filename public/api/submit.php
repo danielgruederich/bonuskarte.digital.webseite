@@ -47,6 +47,9 @@ if ($secretsFile === null) {
 $secrets = require $secretsFile;
 
 define('BOOMERANG_API_KEY',   $secrets['boomerang_api_key']   ?? '');
+// Demo-Karten der Nischen laufen im Sub-Account 287445 (demo.bonuskarte.digital).
+// Döner bleibt bewusst im bisherigen Agentur-Konto (Daniel, 04.12.2026).
+define('BOOMERANG_DEMO_API_KEY', $secrets['boomerang_demo_api_key'] ?? '');
 define('SALESFLARE_API_KEY',  $secrets['salesflare_api_key']  ?? '');
 // Telegram Lead-Alert (eigener Bot @bonuskarte_leads_bot)
 define('TELEGRAM_BOT_TOKEN',  $secrets['telegram_bot_token']  ?? '');
@@ -60,20 +63,34 @@ const BOOMERANG_BASE   = 'https://api.digitalwallet.cards';
 const SALESFLARE_BASE  = 'https://api.salesflare.com';
 const MAILERCLOUD_BASE = 'https://email-api.mailercloud.com';
 
-// Add new niche template IDs here as you create them in Boomerang
-const TEMPLATE_IDS = [
-    'cafe'       => 1046392, // Kölner Kaffee Laden — active ✅
-    'doener'     => 1115375, // active ✅
-    'pizza'      => 1115406, // active ✅
-    'restaurant' => 1115409, // active ✅
-    'eiscafe'    => 1060441, // Eiscafé — active ✅
-    'baeckerei'  => 1115411, // active ✅
-    'friseur'    => 1115412, // active ✅
-    'fitnessstudio' => 1115413, // active ✅
-    'yoga'          => 1115414, // active ✅
-    'blumenladen'   => 1115415, // active ✅
+// Altkonto (fuerte.digital, 4061) — nur noch Döner.
+const OLD_TEMPLATE_IDS = [
+    'cafe'       => 1046392,
+    'doener'     => 1115375,
+    'pizza'      => 1115406,
+    'restaurant' => 1115409,
+    'eiscafe'    => 1060441,
+    'baeckerei'  => 1115411,
+    'friseur'    => 1115412,
+    'fitnessstudio' => 1115413,
+    'yoga'          => 1115414,
+    'blumenladen'   => 1115415,
 ];
-const TEMPLATE_FALLBACK = 1046392; // used if niche has no template yet
+const OLD_TEMPLATE_FALLBACK = 1046392;
+
+// Demo-Sub-Account 287445 (demo.bonuskarte.digital) — 1:1-Kopien vom 04.12.2026.
+const DEMO_TEMPLATE_IDS = [
+    'cafe'       => 1415436,
+    'pizza'      => 1415437,
+    'restaurant' => 1415438,
+    'baeckerei'  => 1415439,
+    'friseur'    => 1415440,
+    'fitnessstudio' => 1415441,
+    'yoga'          => 1415442,
+    'blumenladen'   => 1415443,
+    'eiscafe'       => 1415444,
+];
+const DEMO_TEMPLATE_FALLBACK = 1415436;
 
 // ── Extract fields ────────────────────────────────────────────────────────────
 $firstName = trim($body['vorname']   ?? $body['firstName'] ?? '');
@@ -151,11 +168,11 @@ function apiRequest(string $method, string $baseUrl, string $path, array $header
 }
 
 // ── Boomerang API helper ──────────────────────────────────────────────────────
-function boomerang(string $method, string $path, array $data = []): array
+function boomerang(string $method, string $path, array $data = [], ?string $apiKey = null): array
 {
     return apiRequest($method, BOOMERANG_BASE, $path, [
         'Content-Type: application/json',
-        'X-API-Key: ' . BOOMERANG_API_KEY,
+        'X-API-Key: ' . ($apiKey ?? BOOMERANG_API_KEY),
     ], $data);
 }
 
@@ -558,17 +575,22 @@ $leadPage = str_replace('-', '/', ($utm['utm_campaign'] ?? ''));
 logToSheets($firstName, $phone, $email, $instagram, $niche, $reqCity, $leadPage, $mode ?: 'demo');
 
 // ── Step 1: Create customer ───────────────────────────────────────────────────
+// Döner läuft weiter über das Altkonto; alle anderen Nischen über den Demo-Sub-Account.
+$isDoener = ($niche === 'doener');
+$useDemo  = !$isDoener && BOOMERANG_DEMO_API_KEY !== '';
+$apiKey   = $useDemo ? BOOMERANG_DEMO_API_KEY : BOOMERANG_API_KEY;
+
 $customerPayload = ['firstName' => $firstName];
 if ($surname)  $customerPayload['surname'] = $surname;
 if ($email)    $customerPayload['email']   = $email;
 if ($phone)    $customerPayload['phone']   = $phone;
 
-$customerRes = boomerang('POST', '/api/v2/customers', $customerPayload);
+$customerRes = boomerang('POST', '/api/v2/customers', $customerPayload, $apiKey);
 
 // If customer already exists (409), try to find them
 if ($customerRes['code'] === 409) {
     $filter = $email ? "?email={$email}" : "?phone={$phone}";
-    $findRes = boomerang('GET', '/api/v2/customers' . $filter);
+    $findRes = boomerang('GET', '/api/v2/customers' . $filter, [], $apiKey);
     $customerId = $findRes['body']['data'][0]['id'] ?? null;
 } elseif ($customerRes['code'] === 201) {
     $customerId = $customerRes['body']['data']['id'] ?? null;
@@ -583,12 +605,16 @@ if (!$customerId) {
 }
 
 // ── Step 2: Create card ───────────────────────────────────────────────────────
-$templateId = TEMPLATE_IDS[$niche] ?? TEMPLATE_FALLBACK;
+if ($useDemo) {
+    $templateId = DEMO_TEMPLATE_IDS[$niche] ?? DEMO_TEMPLATE_FALLBACK;
+} else {
+    $templateId = OLD_TEMPLATE_IDS[$niche] ?? OLD_TEMPLATE_FALLBACK;
+}
 
 $cardRes = boomerang('POST', '/api/v2/cards', [
     'templateId' => $templateId,
     'customerId' => $customerId,
-]);
+], $apiKey);
 
 if ($cardRes['code'] !== 201 || empty($cardRes['body']['data'])) {
     http_response_code(500);
