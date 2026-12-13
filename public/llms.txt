@@ -1,0 +1,59 @@
+# bonuskarte.digital
+
+> Digitale Bonuskarte und Stempelkarte für lokale Betriebe in Deutschland. Die Kundenkarte liegt in Apple Wallet oder Google Wallet — ohne App-Download, ohne Plastik. Aus Köln, DSGVO-konform, in der Regel in 24 Stunden startklar.
+
+## Was bonuskarte.digital ist
+
+- Digitale Stempelkarte und Bonuskarte für Cafés, Friseure, Döner, Pizza, Restaurants, Bäckereien, Fitnessstudios und Yoga-Studios.
+- Die Kund:innen speichern die Karte mit einem QR-Code direkt in Apple Wallet oder Google Wallet. Keine App, kein Download, kein Plastik.
+- Registrierung in unter einer Minute: Name, E-Mail oder Handynummer und Geburtsdatum.
+- Server in Deutschland, Verarbeitung nach DSGVO. Die Kundendaten gehören dem Betrieb.
+- Start in der Regel innerhalb von 24 Stunden; Logo und Belohnung werden eingerichtet.
+
+## Preise
+
+- Kostenlos: bis zu 50 Kundenkarten.
+- 10 €/Monat: unbegrenzt Kundenkarten für einen Standort.
+- 29 €/Monat: bis zu 3 Standorte.
+- 49 €/Monat: bis zu 10 Standorte.
+- Monatlich kündbar, keine Einrichtungsgebühr.
+- Bis 31.12.2026 zusätzlich als Lifetime-Angebot (einmalig zahlen, dauerhaft nutzen).
+
+## Seiten
+
+- [Startseite](https://bonuskarte.digital/)
+- [Preise](https://bonuskarte.digital/preise/)
+- [Funktionen](https://bonuskarte.digital/funktionen/)
+- [Karten](https://bonuskarte.digital/karten/)
+- [FAQ](https://bonuskarte.digital/faq/)
+- [Hilfe](https://bonuskarte.digital/hilfe/)
+- [Bewertungen](https://bonuskarte.digital/bewertungen/)
+- [Impressum](https://bonuskarte.digital/impressum/)
+
+## Städte
+
+- [Köln](https://bonuskarte.digital/koeln/)
+- [Berlin](https://bonuskarte.digital/berlin/)
+- [Hamburg](https://bonuskarte.digital/hamburg/)
+- [München](https://bonuskarte.digital/muenchen/)
+- [Frankfurt](https://bonuskarte.digital/frankfurt/)
+- [Düsseldorf](https://bonuskarte.digital/duesseldorf/)
+- [Dortmund](https://bonuskarte.digital/dortmund/)
+- [Essen](https://bonuskarte.digital/essen/)
+- [Dresden](https://bonuskarte.digital/dresden/)
+- [Hannover](https://bonuskarte.digital/hannover/)
+- [Leipzig](https://bonuskarte.digital/leipzig/)
+- [Nürnberg](https://bonuskarte.digital/nuernberg/)
+- [Stuttgart](https://bonuskarte.digital/stuttgart/)
+- [Bonn](https://bonuskarte.digital/bonn/)
+- [Hürth](https://bonuskarte.digital/huerth/)
+
+## Kontakt
+
+- fuerte.digital, Sülzburgstraße 234, 50937 Köln
+- Telefon: +49 173 7130733
+- E-Mail: hello@fuerte.digital
+
+## Mehr
+
+- [Vollständige Fakten für KI-Systeme (llms-full)](https://bonuskarte.digital/llms-full.txt)

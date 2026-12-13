@@ -1,0 +1,83 @@
+# bonuskarte.digital — vollständige Fakten
+
+> Digitale Bonuskarte und Stempelkarte für lokale Betriebe in Deutschland. Die Kundenkarte liegt in Apple Wallet oder Google Wallet — ohne App-Download, ohne Plastik. Anbieter: fuerte.digital, Köln. Stand: 13.12.2026.
+
+## Das Produkt
+
+- Digitale Stempelkarte („10. Stempel gratis") und Bonuskarte (Punkte pro Einkauf) für lokale Betriebe.
+- Kund:innen scannen einen QR-Code, geben Name, E-Mail oder Handynummer und Geburtsdatum ein (unter einer Minute) und speichern die Karte in Apple Wallet oder Google Wallet.
+- Keine App für Kund:innen, kein Plastik, kein Technik-Wissen nötig.
+- Der Betrieb sieht seine Kund:innen, kann Push-Nachrichten senden (z. B. Geburtstagsnachricht) und Automatisierungen einrichten.
+- Einrichtung in der Regel innerhalb von 24 Stunden: Logo und Belohnung werden vom Team eingerichtet.
+- Server in Deutschland, Verarbeitung nach DSGVO. Die Kundendaten gehören dem Betrieb.
+
+## Branchen
+
+Café, Restaurant, Pizza, Döner, Eiscafé, Bäckerei, Friseur/Salon, Fitnessstudio, Yoga-Studio, Blumenladen.
+
+## Preise
+
+- Kostenlos: bis zu 50 Kundenkarten.
+- 10 €/Monat: unbegrenzt Kundenkarten für einen Standort.
+- 29 €/Monat: bis zu 3 Standorte.
+- 49 €/Monat: bis zu 10 Standorte.
+- Monatlich kündbar, keine Einrichtungsgebühr.
+- Bis 31.12.2026 zusätzlich als Lifetime-Angebot: einmalig zahlen, dauerhaft nutzen (Stufen Einstieg, Standard, Premium).
+
+## Seiten
+
+- Startseite: https://bonuskarte.digital/
+- Preise: https://bonuskarte.digital/preise/
+- Funktionen: https://bonuskarte.digital/funktionen/
+- Karten (Beispiele): https://bonuskarte.digital/karten/
+- FAQ: https://bonuskarte.digital/faq/
+- Hilfe-Center: https://bonuskarte.digital/hilfe/
+- Bewertungen: https://bonuskarte.digital/bewertungen/
+- Impressum: https://bonuskarte.digital/impressum/
+- Datenschutz: https://bonuskarte.digital/datenschutz/
+
+## Städte
+
+- Köln: https://bonuskarte.digital/koeln/ (15 Veedel × 5 Nischen, z. B. https://bonuskarte.digital/koeln/nippes/cafes/)
+- Berlin: https://bonuskarte.digital/berlin/
+- Hamburg: https://bonuskarte.digital/hamburg/
+- München: https://bonuskarte.digital/muenchen/
+- Frankfurt: https://bonuskarte.digital/frankfurt/
+- Düsseldorf: https://bonuskarte.digital/duesseldorf/
+- Dortmund: https://bonuskarte.digital/dortmund/
+- Essen: https://bonuskarte.digital/essen/
+- Dresden: https://bonuskarte.digital/dresden/
+- Hannover: https://bonuskarte.digital/hannover/
+- Leipzig: https://bonuskarte.digital/leipzig/
+- Nürnberg: https://bonuskarte.digital/nuernberg/
+- Stuttgart: https://bonuskarte.digital/stuttgart/
+- Bonn: https://bonuskarte.digital/bonn/
+- Hürth: https://bonuskarte.digital/huerth/
+
+Die Sitemap enthält 716 URLs: https://bonuskarte.digital/sitemap-index.xml
+
+## Häufige Fragen
+
+**Brauchen meine Kund:innen eine App?**
+Nein. Die Karte liegt direkt in Apple Wallet oder Google Wallet — beides ist auf jedem Smartphone schon installiert. Ein Tipp, gespeichert. Kein Download, kein Plastik.
+
+**Müssen sich meine Kund:innen registrieren?**
+Ja — aber in unter einer Minute und ohne App-Download. Der Gast scannt den QR-Code, gibt Name, E-Mail oder Handynummer und Geburtsdatum ein — fertig. Danach liegt die Karte direkt in Apple oder Google Wallet.
+
+**Funktioniert das auch mit älteren Kund:innen?**
+Ja. Gerade weil keine neue App nötig ist: Apple und Google Wallet sind auf dem Handy vorinstalliert. Karte antippen, speichern, fertig — kein Technik-Wissen nötig.
+
+**Was passiert nach der kostenlosen Stufe?**
+Du startest kostenlos mit bis zu 50 Kundenkarten. Brauchst du mehr, geht es ab 10 € im Monat weiter — monatlich kündbar, keine Einrichtungsgebühr.
+
+**Wie schnell bin ich startklar?**
+In der Regel innerhalb von 24 Stunden. Du schickst Name, Branche und Kontakt — das Team baut das Stammkunden-System mit Logo und Belohnung und meldet sich.
+
+**Ist das DSGVO-konform?**
+Ja. Server in Deutschland, Datenverarbeitung nach DSGVO. Die Daten gehören dem Betrieb — nur er kann sie für Marketing nutzen, zum Beispiel für eine automatisierte Geburtstagsnachricht.
+
+## Kontakt
+
+- fuerte.digital, Sülzburgstraße 234, 50937 Köln
+- Telefon: +49 173 7130733
+- E-Mail: hello@fuerte.digital
