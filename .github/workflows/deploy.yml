@@ -107,6 +107,12 @@ jobs:
           [ -n "$KEY" ] || { echo "kein IndexNow-Schluessel"; exit 0; }
           URLS=$(curl -s "https://bonuskarte.digital/sitemap-0.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' | python3 -c 'import json,sys;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
           echo "IndexNow: $(echo "$URLS" | python3 -c 'import json,sys;print(len(json.load(sys.stdin)))') URLs"
-          curl -s -o /dev/null -w 'IndexNow: HTTP %{http_code}\n' -X POST https://api.indexnow.org/indexnow \
-            -H 'Content-Type: application/json; charset=utf-8' \
-            -d "{\"host\":\"bonuskarte.digital\",\"key\":\"$KEY\",\"keyLocation\":\"https://bonuskarte.digital/$KEY.txt\",\"urlList\":$URLS}"
+          # 403 = Schluesseldatei noch nicht abrufbar (Deploy gerade erst durch). Bis zu 5x.
+          for i in 1 2 3 4 5; do
+            CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+              -H 'Content-Type: application/json; charset=utf-8' \
+              -d "{\"host\":\"bonuskarte.digital\",\"key\":\"$KEY\",\"keyLocation\":\"https://bonuskarte.digital/$KEY.txt\",\"urlList\":$URLS}")
+            echo "IndexNow: HTTP $CODE (Versuch $i/5)"
+            case "$CODE" in 200|202) exit 0;; esac
+            sleep 20
+          done
